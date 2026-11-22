@@ -1,0 +1,220 @@
+# Source log: every outside fact in the posts
+
+Checked 2026-10-08. Read this before publishing.
+
+**How strong is each source?** I cannot promise "100% true," and nobody honestly can. What I can do is show where each fact came from and how well it was checked.
+
+- **A. Tool data.** Semrush output pulled in this session. Reliable as an estimate, not an exact count.
+- **B. Your own data.** Facts you gave me or that sit in RankLogic's own files.
+- **C. Web search summaries.** I could not open most pages directly because this environment blocks them, so these rest on search-result summaries of the pages. Reasonable, but a person should confirm the starred (\*) items on the official page before publishing.
+
+## Semrush figures (A)
+
+US database, 2026-10-08. Volumes are monthly estimates.
+
+| Phrase | Volume | Avg CPC | Difficulty |
+|---|---|---|---|
+| window replacement near me | 33,100 | $30.60 | 51 |
+| seo for contractors | 3,600 | $13.08 | 19 |
+| local seo for contractors | 1,600 | $12.93 | 19 |
+| florida product approval | 4,400 | $2.23 | 40 |
+| wind mitigation inspection | 3,600 | $6.81 | 22 |
+| miami dade noa | 1,000 | $0 | 22 |
+| hurricane windows cost | 1,000 | $7.14 | 25 |
+| impact windows florida | 720 | $15.76 | 46 |
+| impact windows cost | 720 | $7.40 | 24 |
+| impact window installation | 720 | $20.08 | 5 |
+| wind mitigation form | 320 | $1.27 | 20 |
+| window contractor marketing | 320 | $0 | 9 |
+| window company marketing | 140 | $0 | 8 |
+| window replacement leads | 90 | $22.57 | 4 |
+| google business profile for contractors | 70 | $0 | 19 |
+| seo for window companies | 40 | $0 | 4 |
+
+**Trend data.** Semrush's twelve-month series for "impact windows florida," "hurricane windows cost," "impact windows cost," "impact window installation," and "window replacement near me" moves up and down with no single clear seasonal peak, and every month is above zero. That is why the posts do not claim searches spike during storms.
+
+## Your data (B)
+
+- Wayne's Roofing Co., Ocean County, NJ: "331+ Google Reviews" and "#1 rated roofing company in Ocean County, NJ." Source: `ranklogic-site/src/lib/clients.ts` ("Real client data. Never embellish these numbers").
+- Business name, phone, address, sister-company relationship: your message of 2026-06-15.
+
+## Florida facts (C)
+
+| Claim in posts | Where it came from | Status |
+|---|---|---|
+| Atlantic hurricane season runs June 1 to November 30 | Multiple news and government pages in search results | Widely stated. Confirm on noaa.gov if you want a citation. |
+| Florida Statute 627.0629 requires insurers to provide discounts, credits, or other rate differentials for construction techniques that reduce windstorm damage | Search summary of s. 627.0629(1) and Rule 69O-170.017 | \*Confirm current text at leg.state.fl.us. |
+| Opening protection and window/door strength are among covered features | Same summary | \*Confirm in the statute and rule. |
+| Homeowners document features on the Uniform Mitigation Verification Inspection Form, OIR-B1-1802 | Citizens Property Insurance page and law-firm summaries | Confirm the current version at floir.gov. A revised version (Rev. 04/26) was reported effective April 1, 2026. The posts avoid version details on purpose. |
+| State law lists which licensed professionals may sign the form | Summary of s. 627.711 | \*Confirm at leg.state.fl.us. The posts do not list names. |
+| The High Velocity Hurricane Zone is Miami-Dade and Broward counties | Several engineering and code sources | \*Confirm in the Florida Building Code, Chapter 2. |
+| Products installed in the HVHZ generally need a Miami-Dade NOA | Several vendor and engineering sources | \*Confirm with Miami-Dade Product Control. |
+| Florida Product Approval is the statewide system run through the Florida Building Commission, and the state keeps a database | Vendor and engineering sources | \*Confirm at floridabuilding.org or DBPR. |
+| A statewide approval does not automatically satisfy a local building official | A Florida Building Commission declaratory statement, as summarized in search results | \*Confirm the statement text. |
+
+## Google facts (C)
+
+| Claim in posts | Where it came from | Status |
+|---|---|---|
+| The business name should reflect the real-world name, with no taglines, phone numbers, URLs, or unnecessary descriptors; extras can lead to suspension | Google's "Guidelines for representing your business on Google" (support.google.com/business/answer/3038177), via search | Official page. Re-read the live version before publishing. |
+| Virtual offices are not eligible for a profile | Same guidelines, quoted in third-party sources | Re-read the live guidelines. |
+| Service-area businesses can hide their address | Same guidelines | Re-read the live guidelines. |
+| Only one Business Profile per business; duplicates may be hidden | Google's "Resolve duplicate profiles" page (support.google.com/business/answer/12756178) | Official page. |
+| Incentivized reviews are prohibited | Google's review policy, via multiple sources | Re-read the live policy. |
+| Links bought to manipulate rankings violate Google's guidelines | Google's 2013 Webmaster Central post on selling links, plus secondary summaries of the current spam policy | \*Confirm the current wording on Google Search Central. |
+
+## Claims I removed because I could not support them
+
+- "Searches rise when a storm is in the forecast." The Semrush trend data does not show it.
+- "Window installation service" as a Google category name. I could not confirm the exact wording.
+- "Miami-Dade has stricter rules than most of the country."
+- "Most of those searchers call one of the first three businesses."
+- "Most profiles we see are half filled out."
+- "Speed to first reply wins jobs."
+- "Small mismatches confuse Google."
+- "Buying links is the fastest way to a penalty."
+- Any promised timeline, such as "about 90 days to steady calls." Day 90 is now a checkpoint, not a prediction.
+
+## Advice, not fact
+
+Recommendations such as "ask for reviews within a day or two," "post regularly," and "recheck approvals quarterly" are suggestions. They are not claims that these steps produce a particular result.
+
+---
+
+# Day 2 additions (checked 2026-11-11)
+
+**Tools available this session:** WebSearch only. Semrush was **not** available, so the two new posts carry no search-volume or difficulty figures, and the topics were picked without demand data. Direct page fetches were blocked (support.google.com did not resolve from this environment), so every fact below is strength **C** (search-result summaries of the pages). Re-read the official pages before publishing.
+
+## Review request post (`google-review-request-wording-window-companies`)
+
+| Claim in post | Where it came from | Status |
+|---|---|---|
+| Google's policy lets merchants solicit reviews that reflect a genuine experience, as long as no incentives are offered | Google Maps user contributed content policy, "Prohibited and restricted content" / fake engagement (support.google.com/contributionpolicy/answer/7400114; support.google.com/local-guides/answer/2622994), via search summary | C. Re-read the live policy. |
+| Incentives are prohibited for posting, revising, or removing reviews | Same policy, via search summary; blusharkdigital.com coverage of the removal-incentive update | C. Re-read the live policy. |
+| Merchants may not discourage negative reviews or selectively solicit positive ones (review gating) | Same policy; seroundtable.com coverage of the October 2022 update | C. Re-read the live policy. |
+| Policy lists requiring staff to solicit a certain number of reviews, and asking for specific content such as a staff member's name | Same policy; ppc.land coverage tying it to an April 17, 2026 update | \*C. Newer clause, secondhand date. Confirm the wording on the live policy. The post does not state the date. |
+| Owners and employees should not review their own business (conflict of interest) | Google Maps policy, quoted in searchengineland.com and other coverage (mostly 2017 to 2018) | \*C. Confirm current wording. |
+| Business Profile offers a review link and a downloadable QR code under reviews, "Get more reviews"; QR codes only from a computer browser; Google suggests sharing in thank-you emails and receipts | "Create a Google link or QR code to request reviews" (support.google.com/business/answer/16816815), via search summary; searchengineland.com, seroundtable.com | C. Menu names may change. The post describes the path loosely on purpose. |
+| FTC consumer review rule took effect October 2024; bars buying fake reviews, paying or incentivizing reviews of a particular sentiment, and undisclosed insider reviews; civil penalties for knowing violations | FTC press release (ftc.gov, August 2024) and law-firm summaries (Morgan Lewis, Goodwin, WSGR) | C. Multiple consistent sources. The post gives no penalty dollar figure because it is inflation-adjusted. |
+| Yelp is widely reported to discourage businesses from asking for reviews at all | searchengineland.com, practicalecommerce.com, Yelp outreach manager Q&A in jlconline.com | \*C. Third-party sources. The post words it as "widely reported." Confirm in Yelp's current guidelines. |
+
+## Negative review post (`reply-to-negative-reviews-window-companies`)
+
+| Claim in post | Where it came from | Status |
+|---|---|---|
+| Replies are public; Google recommends keeping them positive and relevant | Google Business Profile help, "Manage customer reviews" (support.google.com/business/answer/3474050) and "Read & reply to reviews" (answer/9075681), via search summary | C. Re-read the live page. |
+| For negative reviews, Google advises protecting the reviewer's privacy and avoiding personal attacks | Same pages, via search summary | C. |
+| The reviewer is notified when you reply and can update the review | Same pages, via search summary | C. |
+| Reviews Management Tool lets owners check status of reported reviews and, in some cases, appeal | "Remove reviews from your Business Profile" (support.google.com/business/answer/4596773), via search summary | \*C. The search summary also mentions a one-time appeal of up to 10 reviews; the post does not repeat those details. |
+| Google's policy prohibits incentives for revising or removing reviews | Google contribution policy, via search summary (same as above) | C. |
+| FTC rule bars unfounded legal threats, intimidation, or certain false public accusations to prevent or remove a negative review | FTC 2025 warning-letter template (ftc.gov), law-firm summaries of 16 CFR 465.7 (JD Supra, Venable) | \*C. Confirm the text of 16 CFR 465.7 at ecfr.gov. |
+
+## Claims considered and left out (could not verify well enough)
+
+- How long Google takes to evaluate a reported review. Third-party figures ranged from 3 to 14 days and conflicted.
+- Any statement that replying to reviews improves rankings. Not supported by an official source found today.
+- The exact FTC civil penalty amount. It is adjusted for inflation each year and the figure found was from 2024.
+- Whether Google requires a verified profile to reply to reviews. Only a third-party blog said so.
+- Any search-volume figure for "how to ask for google reviews" or "how to respond to negative reviews." Semrush was not available.
+
+---
+
+# Day 3 additions (checked 2026-11-12)
+
+**Tools available this session:** Semrush (A), WebSearch (C), and Firecrawl page scraping, used in place of WebFetch to open official pages directly. Where a row says "opened," the official page text was read in this session.
+
+## Semrush figures (A)
+
+US database, 2026-11-12, `phrase_these`. Monthly estimates.
+
+| Phrase | Volume | Avg CPC | Difficulty |
+|---|---|---|---|
+| dynamic number insertion | 880 | $20.96 | 17 |
+| location pages seo | 480 | $9.14 | 21 |
+| call tracking numbers | 390 | $14.28 | 21 |
+| local landing pages | 390 | $6.70 | 20 |
+| location pages | 390 | $14.24 | 21 |
+| doorway pages | 590 | $0 | 39 |
+| city landing pages | 90 | $8.94 | 4 |
+| call tracking for small business | 70 | $0 | 14 |
+| call tracking seo | 70 | $0 | 10 |
+| seo for window and door companies | 170 | $0 | 2 |
+
+Checked and not used as primaries: "seo for door companies" and "door installation marketing" returned 0; "google business profile photos" 30; "how to read google search console" 20. "seo for window and door companies" (170, KD 2) was skipped because it would compete with the existing `seo-for-window-companies` post.
+
+## City pages post (`city-pages-for-window-companies`)
+
+| Claim in post | Where it came from | Status |
+|---|---|---|
+| Google defines doorway abuse as pages created to rank for specific, similar queries that lead to intermediate pages less useful than the destination; examples include pages targeted at specific regions or cities that funnel users to one page, and substantially similar pages closer to search results than a browseable hierarchy | Google Search Central, "Spam policies for Google web search" (developers.google.com/search/docs/essentials/spam-policies) | Opened, quoted directly. Strong C. |
+| Scaled content abuse: many pages generated mainly to manipulate rankings and not help users, no matter how created; examples include using generative AI to generate many pages without adding value | Same page | Opened, quoted directly. |
+| These behaviors can lead to a page or a whole site ranking lower or being omitted | Same page (page description) | Opened. |
+
+## Call tracking post (`call-tracking-for-window-companies`)
+
+| Claim in post | Where it came from | Status |
+|---|---|---|
+| GBP guidelines: number must connect to the individual business location; use a local number instead of a central call center helpline when possible; no numbers that redirect or refer users to numbers other than the actual business; number must be under the business's direct control; additional numbers can be used | "Guidelines for representing your business on Google" (support.google.com/business/answer/3038177), Website & phone section | Opened, quoted directly. |
+| The guideline text does not mention call tracking numbers by name | Same page, as read today | Opened. Re-check, Google edits this page. |
+| Vendors commonly recommend the tracking number as primary and the main number as additional | 800.com support, Convirza, WhatConverts, CallTrackingMetrics (citing Sterling Sky), via search | \*C. Vendor sources, not Google. Post labels it as a vendor recommendation. |
+| Florida law makes interception lawful when all parties have given prior consent (s. 934.03(2)(d)) | Reporters Committee for Freedom of the Press Florida guide (rcfp.org), dmlp.org, law-firm pages, via search. The leg.state.fl.us statute page loaded but returned no readable text. | \*C. Confirm the statute text at leg.state.fl.us. The post gives no legal advice and sends readers to an attorney. |
+
+## Claims considered and left out (Day 3)
+
+- Whether Google penalizes or flags tracking numbers on profiles. Only a weak, unverified source said so; vendors say the opposite. Left out both ways.
+- How long Google takes to review a phone number edit ("2 to 3 business days"). Only in a search summary, not on an official page.
+- Florida's business-extension or ordinary-course exceptions to the recording law. No source covered them.
+- Criminal and civil penalties for illegal recording in Florida. Found only in search summaries; not needed for the post.
+- Any claim that city pages or call tracking improve rankings.
+- A recommended number of city pages. No source; the post says there is no set number.
+
+---
+
+# Run 2026-11-12 (second run, unattended)
+
+**Tools:** Semrush (A), WebSearch (C), Firecrawl page reads in place of WebFetch (official pages marked "opened"). Gmail connector failed to authenticate. No Drive share tool.
+
+## Google quality guidance checked today
+
+- "Creating helpful, reliable, people-first content" (developers.google.com/search/docs/fundamentals/creating-helpful-content): opened, page last updated 2026-10-05. Notable for this project: Who/How/Why questions; deceptive authorship (made-up names, false credentials) is a low-quality signal; AI or automation disclosures are useful where readers would expect them; do not change page dates without substantial changes.
+- "Spam policies for Google web search": opened, last updated 2026-08-28. Link spam examples include buying or selling links, excessive link exchanges, guest posts or press releases with paid ranking-passing links, and low-quality directory or bookmark links. Site reputation abuse and scaled content abuse definitions unchanged from what earlier runs relied on.
+- Change noticed vs earlier runs: the changelog also lists a new spam policy for "back button hijacking" and a clarification that Google may use spam reports for manual action. Neither affects these posts.
+
+## Semrush (A), US, 2026-11-12
+
+| Phrase | Volume | CPC | KD |
+|---|---|---|---|
+| faq schema | 2,400 | $13.85 | 22 |
+| local business schema | 590 | $4.04 | 60 |
+| localbusiness schema | 260 | $5.42 | 54 |
+| google search console performance report | 140 | $8.16 | 48 |
+| service area business google | 90 | $11.76 | 40 |
+| schema markup for local business | 70 | $1.49 | 43 |
+
+## New post (`faq-schema-for-contractors`)
+
+| Claim | Source | Status |
+|---|---|---|
+| FAQ rich result "will no longer appear in Google Search starting May 7, 2026" | Google Search Central documentation updates page, entry "Deprecating the FAQ rich result feature" (developers.google.com/search/updates) | Opened, quoted. |
+| Google removed the FAQ rich result documentation | Same page, entry "Removing documentation for the FAQ rich result feature"; the old FAQPage doc URL now redirects to that entry | Opened. |
+| August 8, 2023: FAQ rich results limited to well-known, authoritative government and health sites; no need to proactively remove markup; unused structured data does not cause problems and has no visible effects | Google Search Central Blog, "Changes to HowTo and FAQ rich results" | Opened, quoted. Post attributes the "no need to remove" statement to 2023. |
+| LocalBusiness: name and address required; telephone, url, openingHoursSpecification, geo among recommended; review markup described for sites capturing reviews about other businesses | developers.google.com/search/docs/appearance/structured-data/local-business (updated 2026-09-08) | Opened. |
+| Structured data must be a true representation of page content; do not mark up invisible, irrelevant, or misleading content such as fake reviews; provide up-to-date info; structured data issues can cause a manual action that removes rich result eligibility and does not affect web ranking | General structured data guidelines, sd-policies (updated 2026-07-10) | Opened. |
+
+Left out: secondary-source claims that Google still uses FAQPage markup to understand pages, that the FAQ Search Console report was removed in June 2026, and that API support ended in August 2026. Not on an official page read today.
+
+Observation for the owner: build.py still emits FAQPage JSON-LD on every post. Per Google's 2023 statement this is harmless but produces no rich result. Kept, because the run instructions require it.
+
+## Refresh (`city-pages-for-window-companies`)
+
+- Spam policy doorway and scaled-content wording re-checked on the live page today (opened). Unchanged.
+- Changes: 57-word direct answer, question-style H2s with short answers, Sources section, link to the new post. Date left at 2026-11-12 (same day).
+
+## GBP post rules
+
+- "Business Profile photos, videos & posts content policy" (support.google.com/business/answer/7213077): opened. Google may remove posts with unverified contact information including phone numbers, email addresses, and social handles; suggests a Call now button instead.
+- A third-party blog claimed phone numbers are now allowed if verified. Not followed; the post has no contact details.
+
+## Backlinks and outreach
+
+- Sortlist listing conditions (opened), Hotfrog add-business steps (opened), Brownbook (guides only, C), Hearth podcast page with guest email (opened). Details in day-04 packet and outreach file.
