@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "Rockland Window Covering \u2014 lead gen (regression test)",
+    "purpose": "lead-gen",
+    "style": "luxury-editorial",
+    "fps": 30,
+    "duration": 27.0,
+    "formats": [
+      "10x17"
+    ]
+  },
+  "brand": {
+    "name": "Rockland Window Covering",
+    "colors": {
+      "primary": "#16140F",
+      "accent": "#F2C14E",
+      "light": "#F6F1E7",
+      "accentDark": "#9A7413"
+    },
+    "fonts": {
+      "display": {
+        "family": "Playfair Display"
+      },
+      "body": {
+        "family": "Montserrat"
+      }
+    },
+    "logo": {
+      "src": "img/logo.jpg",
+      "card": "white"
+    }
+  },
+  "audio": {
+    "src": "mix.mp3"
+  },
+  "captions": {
+    "show": true,
+    "emphasis": [
+      "entire",
+      "room",
+      "motorized",
+      "thirty-five",
+      "years",
+      "rockland",
+      "window",
+      "covering",
+      "free",
+      "in-home"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "photo",
+      "start": 0,
+      "end": 4.3,
+      "enter": "none",
+      "src": "img/dining.jpg",
+      "pan": [
+        0.42,
+        0.78
+      ]
+    },
+    {
+      "type": "photo",
+      "start": 3.9,
+      "end": 7.6,
+      "enter": "fade",
+      "src": "img/bedroom.jpg",
+      "pan": [
+        0.28,
+        0.55
+      ]
+    },
+    {
+      "type": "photo",
+      "start": 7.2,
+      "end": 11.2,
+      "enter": "wipeUp",
+      "src": "img/bathroom.jpg",
+      "pan": [
+        0.32,
+        0.62
+      ]
+    },
+    {
+      "type": "photo",
+      "start": 10.8,
+      "end": 15.2,
+      "enter": "zoom",
+      "src": "img/showroom.jpg",
+      "pan": [
+        0.25,
+        0.85
+      ],
+      "zoom": [
+        1,
+        1.07
+      ],
+      "stat": {
+        "value": 35,
+        "suffix": "+",
+        "label": "YEARS",
+        "at": {
+          "word": "thirty-five"
+        }
+      },
+      "panBy": {
+        "wide": [
+          0.12,
+          0.3
+        ],
+        "square": [
+          0.2,
+          0.5
+        ]
+      }
+    },
+    {
+      "type": "kinetic",
+      "start": 14.8,
+      "end": 18.9,
+      "enter": "wipeLeft",
+      "eyebrow": {
+        "text": "SERVING",
+        "at": {
+          "word": "served",
+          "offset": -0.2
+        }
+      },
+      "lines": [
+        {
+          "text": "Homes",
+          "at": {
+            "word": "homes"
+          }
+        },
+        {
+          "text": "+",
+          "accent": true,
+          "italic": true,
+          "at": {
+            "word": "and",
+            "occurrence": 3
+          }
+        },
+        {
+          "text": "Businesses",
+          "at": {
+            "word": "businesses"
+          }
+        }
+      ],
+      "footer": {
+        "text": "New York & New Jersey",
+        "at": {
+          "word": "across"
+        }
+      }
+    },
+    {
+      "type": "cta",
+      "start": 18.5,
+      "end": 21.8,
+      "enter": "fade",
+      "src": "img/bedroom.jpg",
+      "pan": [
+        0.86,
+        0.62
+      ],
+      "label": {
+        "text": "Rockland Window Covering",
+        "at": {
+          "word": "get"
+        }
+      },
+      "lines": [
+        {
+          "text": "Free",
+          "accent": true,
+          "at": {
+            "word": "free"
+          }
+        },
+        {
+          "text": "In-Home",
+          "at": {
+            "word": "in-home"
+          }
+        },
+        {
+          "text": "Estimate",
+          "at": {
+            "word": "estimate"
+          }
+        }
+      ]
+    }
+  ],
+  "chips": [
+    {
+      "text": "Custom Window Treatments",
+      "at": 0.8,
+      "until": 3.9,
+      "slot": 0
+    },
+    {
+      "text": "Custom Shades",
+      "at": {
+        "word": "shades",
+        "offset": -0.05
+      },
+      "until": 7.5,
+      "slot": 0
+    },
+    {
+      "text": "Custom Drapery",
+      "at": {
+        "word": "drapery",
+        "offset": -0.05
+      },
+      "until": 7.5,
+      "slot": 1
+    },
+    {
+      "text": "Motorized Options",
+      "at": {
+        "word": "motorized",
+        "offset": -0.05
+      },
+      "until": 7.5,
+      "slot": 2
+    },
+    {
+      "text": "Professionally Measured",
+      "at": {
+        "word": "professionally",
+        "offset": -0.05
+      },
+      "until": 11.0,
+      "slot": 0
+    },
+    {
+      "text": "Expert Installation",
+      "at": {
+        "word": "expertly",
+        "offset": -0.05
+      },
+      "until": 11.0,
+      "slot": 1
+    },
+    {
+      "text": "Authorized Hunter Douglas Dealer",
+      "at": {
+        "word": "rockland",
+        "offset": -0.05
+      },
+      "until": 14.9,
+      "slot": 0
+    }
+  ],
+  "endCard": {
+    "start": 21.2,
+    "theme": "light",
+    "eyebrow": "Rockland Window Covering",
+    "headline": [
+      "Free In-Home",
+      "Estimate"
+    ],
+    "sub": "No obligation. Just experienced guidance for your project.",
+    "action": {
+      "label": "Call Today",
+      "primary": "555-201-4400",
+      "lines": [
+        "RocklandWindowCovering.com",
+        "hello@example.com"
+      ]
+    },
+    "checklist": [
+      "35+ Years of Experience",
+      "Residential + Commercial",
+      "Authorized Hunter Douglas Dealer"
+    ],
+    "rating": "5.0 on Google (example: show only if sourced)",
+    "footer": "Serving NY & NJ \u00b7 Lakewood \u00b7 Toms River \u00b7 Tri-State Area"
+  },
+  "fadeOut": 0.4
+}
