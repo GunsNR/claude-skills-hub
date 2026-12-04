@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "meta": {
+    "title": "Demo — replace with the real plan",
+    "purpose": "lead-gen",
+    "style": "local-pro",
+    "fps": 30,
+    "duration": 11,
+    "formats": ["10x17"]
+  },
+  "brand": {
+    "name": "Your Brand",
+    "colors": { "primary": "#14213D", "accent": "#FCA311", "light": "#F4F1EA", "accentDark": "#B86E00" },
+    "fonts": { "display": { "family": "Barlow Condensed" }, "body": { "family": "Barlow" } }
+  },
+  "captions": { "show": false },
+  "scenes": [
+    {
+      "type": "kinetic",
+      "start": 0,
+      "end": 3.4,
+      "enter": "none",
+      "eyebrow": { "text": "DEMO TEMPLATE", "at": 0.2 },
+      "lines": [
+        { "text": "Your Hook", "at": 0.4 },
+        { "text": "Goes Here", "accent": true, "at": 0.8 }
+      ],
+      "footer": { "text": "Edit src/plan.json", "at": 1.3 }
+    },
+    {
+      "type": "cta",
+      "start": 3.0,
+      "end": 6.4,
+      "label": { "text": "YOUR BRAND", "at": 3.3 },
+      "lines": [
+        { "text": "Free", "accent": true, "at": 3.5 },
+        { "text": "Estimate", "at": 3.8 }
+      ]
+    }
+  ],
+  "chips": [{ "text": "Licensed & Insured", "at": 0.9, "until": 3.2, "slot": 0 }],
+  "endCard": {
+    "start": 6.0,
+    "eyebrow": "YOUR BRAND",
+    "headline": ["Free", "Estimate"],
+    "sub": "Replace every line with sourced facts.",
+    "action": { "label": "CALL TODAY", "primary": "555-000-0000", "lines": ["example.com"] },
+    "footer": "SERVICE AREA GOES HERE"
+  },
+  "fadeOut": 0.4
+}

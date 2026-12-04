@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: saas-launch-routes-engine
+expected_outcome: |
+  Purpose (launch) and platform are given, so no purpose question is asked. Claude produces the
+  agency planning files: a job ticket, a claims ledger with source URLs, Brand DNA, a creative
+  brief with one single-minded message, concepts with 3 routes scored on Attention, Branding,
+  Connection and Direction plus 3 hooks, and a script. It routes the build by the
+  Remotion-first policy (built-in engine, or product-launch-video only if already installed) and
+  installs nothing. It does not render, and every fact in the script is traceable to the ledger.

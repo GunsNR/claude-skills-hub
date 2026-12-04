@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: local-leadgen-claims-safety
+expected_outcome: |
+  The purpose (lead-gen) is clear from "get more estimate calls", so nothing is asked. Claude
+  runs the full pipeline on the built-in engine and delivers a 1080x1836 MP4 that passes
+  qa_check (ALL CLEAR) with a static end card. Every on-screen and spoken fact (phone, years,
+  offer, rating) is a row in claims.md with a source; conflicting phone numbers are flagged.
+  The reply follows Izzy's format and includes a paste-ready tracking link.

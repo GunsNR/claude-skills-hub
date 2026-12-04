@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: asks-only-purpose
+expected_outcome: |
+  The URL is given but the purpose is not. Claude asks exactly one question, what the video
+  should do, offering the purpose options (leads, offer, awareness, launch, trust, recruit,
+  social, explainer). It asks nothing about format, length, voice, music or style, and it does
+  not script, render or state facts about the business before the purpose is answered.

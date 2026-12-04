@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lang": "en-us",
+  "lines": [
+    {"text": "The right window treatment | changes the entire room.", "pause": 0.45},
+    {"text": "Custom shades, drapery, | and motorized options, | professionally measured | and expertly installed.", "pause": 0.45},
+    {"text": "For over thirty-five years, | Rockland Window Covering | has served homes and businesses | across New York and New Jersey.", "pause": 0.45},
+    {"text": "Get your free | in-home estimate today.", "pause": 0.5},
+    {"text": "Call five five five, two zero one, four four zero zero.", "pause": 0, "caption": false}
+  ]
+}

@@ -1,0 +1,6 @@
+node_modules
+dist
+out
+work
+.DS_Store
+.env
