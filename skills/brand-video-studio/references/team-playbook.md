@@ -40,12 +40,12 @@ Approval gates hit:  <none | spending | publishing | …>
 Due:                 this session
 ```
 
-**Deliverables tiers.** Default to Single. Go up a tier only when Izzy asks ("campaign", "ad pack", "A/B", "all sizes") or says it is for paid ads.
+**Deliverables tiers.** Default to Single. Go up a tier only when Izzy asks ("campaign", "ad pack", "A/B", "all sizes") or says it is for paid ads. On a paid OneTake order, anything above Single is an add-on: confirm it is sold first.
 
 | Tier | What ships |
 |---|---|
-| **Single** (default) | 1 master in the requested format (10:17 if none) |
-| **Social set** | the master in 10:17 + 9:16 + 1:1 (+ 16:9 if YouTube or a website is named) |
+| **Single** (default; = OneTake Starter) | 1 master in the requested format (9:16 if none) |
+| **Social set** | the master in 9:16 + 10:17 + 1:1 (+ 16:9 if YouTube or a website is named) |
 | **Ad test pack** | Social set + 2 hook variants of the master (3 hooks in total) + a 15 s cutdown |
 
 **Hook variants.** Copy the project folder (skip `node_modules` and `out`), change only the first script line and the scenes it covers, then rerun phases 6-9. **Cutdown.** Same method: keep the hook, the best proof beat and the CTA.
@@ -87,6 +87,12 @@ Due:                 this session
 Rules:
 - Paraphrasing is fine, but the meaning must not grow. "Over 35 years" can become "35+ years"; it can never become "40 years".
 - Mark conflicts with FLAG.
+
+**Two registers (OneTake rule):**
+- **Reference register:** competitor ads and inspiration you study. Never shipped.
+- **Production-asset register:** everything that goes in the video (`work/assets-register.md`).
+
+Site images count as client-supplied. Note the page they came from.
 
 **research.md:**
 - 5-line business summary;
@@ -142,7 +148,7 @@ Single-minded message: ONE sentence the viewer should remember
 Reasons to believe: 2-4 claim numbers from claims.md
 Offer + CTA:        exact offer wording + exact action (call / WhatsApp / visit / book)
 Mandatories:        logo, phone, site, licence numbers, disclaimers
-Format / length:    10:17, 27 s (21.6 s story + 5 s end card hold + 0.4 s fade)
+Format / length:    9:16, 27 s (21.6 s story + 5 s end card hold + 0.4 s fade)
 Tracking (ROI):     how Izzy will know it worked — pick one: UTM link on the site URL
                     (?utm_source=whatsapp&utm_medium=video&utm_campaign=<name>), a call-tracking
                     number, a "mention this video" code, or WhatsApp click-to-chat link. Never invent results.
@@ -224,6 +230,11 @@ Fix and re-check until the contact sheet would pass a client review.
 - that the end card holds still.
 
 Run it on every engine's output.
+
+**OneTake gates (before the final render; see onetake-studio.md):**
+- [ ] Casting check passed for every asset, including backgrounds and crowds. Flagged shots go to Izzy; don't silently drop them.
+- [ ] Every shipped asset has a production-asset register row: origin, licence, credit, allowed use, casting.
+- [ ] Nothing from the reference register is in the video.
 
 **Brand compliance** (contact sheet and stills):
 - [ ] Brand name, phone, URL and email spelled exactly as in claims.md

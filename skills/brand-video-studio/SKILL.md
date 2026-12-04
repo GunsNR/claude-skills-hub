@@ -1,16 +1,20 @@
 ---
 name: brand-video-studio
-description: "Izzy's (OneTake) video ad agency in a box and front door to the whole video system. Paste any company's website URL and it runs a top-tier agency process: research, claims ledger, Brand DNA, creative brief, 3 scored creative routes, 3 hooks, script, storyboard, style frames, brand/legal QA and a tracking plan. It then builds with the best engine available: the GitHub video collection (HyperFrames workflows like product-launch-video, faceless-explainer, music-to-video, motion-graphics, talking-head-recut) or the built-in free Remotion engine (natural voiceover, word-synced subtitles, brand-matched style, info end card; WhatsApp 10:17 default, plus 9:16, 4:5, 1:1, 16:9). Use whenever Izzy asks to create, make or produce a video, ad, commercial, promo, reel, short, story or launch video for a website, URL, company, brand or client (e.g. 'create a video for example.com', 'OneTake video for acme.com'), even without the words brand or style. If the purpose is missing, ask only that."
+description: "Izzy's OneTake Video Ads agency in a box and front door to the video system. Paste any company's website URL and it runs a top-tier agency process: research, claims ledger, Brand DNA, creative brief, 3 scored creative routes, 3 hooks, script, storyboard, style frames, casting and asset-rights checks, brand/legal QA and a tracking link per version. It builds with Remotion: inside the OneTake studio it uses the studio's own compositions and ad-recut skill; anywhere else it uses its built-in free engine (natural voiceover, word-synced subtitles, brand-matched style, info end card; 9:16 default, plus 10:17 WhatsApp, 4:5, 1:1, 16:9). Use whenever Izzy asks to create, make or produce a video, ad, commercial, promo, reel, short, story or launch video for a website, URL, company, brand or client (e.g. 'create a video for example.com', 'OneTake video for acme.com'), even without the words brand or style. If the purpose is missing, ask only that."
 ---
 
 # brand-video-studio
 
-Website URL in, finished on-brand ad video out, for any company. Claude runs the team of a top-tier video ad agency, one role at a time. Each role writes one short file, and then the best available engine builds the video. The same agency process sits in front of every engine, so quality doesn't depend on which tool renders it.
+Website URL in, finished on-brand ad video out, for any company. This is the production system for **OneTake Video Ads**, Izzy's video-ad business. Claude runs the team of a top-tier video ad agency, one role at a time. Each role writes one short file, and then Remotion builds the video:
+- inside the OneTake studio (on Izzy's PC), with the studio's own compositions;
+- anywhere else, with this skill's built-in engine.
+
+The same agency process and OneTake rules apply either way.
 
 ```
 URL ─► AGENCY LAYER (always) ─► ENGINE ROUTER ─► BUILD ─► FINISHING + QA + DELIVERY (always)
-       research · brand · brief     engine-routing.md    HyperFrames workflow  audio · encode · qa_check
-       concepts · hooks · script                         or built-in Remotion  clearance · tracking
+       research · brand · brief     engine-routing.md    OneTake studio        audio · encode · qa_check
+       concepts · hooks · script                         or built-in Remotion  casting · rights · tracking
 ```
 
 The built-in engine has been tested end to end. It produced Izzy's approved Rockland Window Covering ad (Nov 2026). It is free: local voice, local captions and local upscaling, with no paid APIs.
@@ -45,10 +49,10 @@ What to ask:
 
 | Item | Default |
 |---|---|
-| Format | 10:17 WhatsApp (1080x1836). Add others if asked, or if the platform named needs them (`platform-specs.md`) |
+| Format | 9:16 (1080x1920): Reels, TikTok, Shorts, WhatsApp Status, and the studio's format. Use 10:17 (1080x1836) when Izzy says WhatsApp chat or 10:17. Add others only if asked (each extra format is an add-on on paid orders) |
 | Tier | Single master. Social set or Ad test pack only when asked or for paid ads (team-playbook §0) |
 | Length | Set by the purpose (`purposes.md`). Lead-gen: about 21 s story + 5 s end card |
-| Voice | Natural male `am_michael`, speed 1.0, at Izzy's approved level (voice x0.65). `af_heart` if a female voice is asked for |
+| Voice | Male. In the studio: MiniMax `English_Trustworth_Man` at 1.05 (about 2-3¢ per ad; say the price first). Elsewhere: free local `am_michael` at 1.0, mixed at Izzy's approved level (voice x0.65) |
 | Music | Izzy's attached or licensed track. Otherwise voice-only, and offer music at delivery |
 | End card | Static 5-second info hold: logo, offer, phone, site, up to 3 proof points, service area |
 | Captions | On, word-synced, with brand emphasis words |
@@ -64,7 +68,7 @@ What to ask:
 | 5 | Copywriter | `script.json` (or `script.md` for HyperFrames) | script-rules.md |
 | 6 | Director / editor | `storyboard.md`, then the engine build | team-playbook §6, engine-routing.md |
 | 7 | Art director | style-frame review (stills) | team-playbook §7 |
-| 8 | QA, brand & legal | QA and clearance checklist | team-playbook §8, platform-specs.md |
+| 8 | QA, brand & legal | casting check, asset register, QA and clearance checklist | team-playbook §8, onetake-studio.md |
 | 9 | Performance lead | tracking links, test plan, learning log | team-playbook §9 |
 | 10 | Producer | `delivery.md` and the hand-over | team-playbook §10 |
 
@@ -72,7 +76,10 @@ Read only the reference for the phase you are in. Each one is short.
 
 ## Procedure
 0. **Job ticket and surface check (Account lead).**
-   - Run `python scripts/detect_engines.py` (`python3` on Mac/Linux). It reports FULL PRODUCTION or PLAN-ONLY, and which engines are installed.
+   - Run `python scripts/detect_engines.py` (`python3` on Mac/Linux). It reports one of three modes:
+     - **STUDIO:** you're inside the OneTake studio. Read `references/onetake-studio.md` and the studio's `ad-recut` skill now, and record each phase in the studio's 8 steps.
+     - **FULL PRODUCTION:** the built-in engine.
+     - **PLAN-ONLY:** no tools to render.
    - Write `work/job.md`.
    - In plan-only mode (no shell, e.g. desktop chat), do phases 1-6 as documents only. Then hand off (`engine-routing.md` § Plan-only).
    - Done when: job.md names the purpose, tier, mode and planned engine.
@@ -135,7 +142,12 @@ Read only the reference for the phase you are in. Each one is short.
    - Hook variants and cutdowns are copies of the project with one change each.
 
    Done when: every MP4 exists in `out/`.
-9. **QA and clearance.** Run `qa_check.py` on every MP4; it must print ALL CLEAR. Then run the brand, legal and accessibility checklist (team-playbook §8). Done when: every box is ticked, or the item is cut or flagged.
+9. **QA and clearance.**
+   - **Before the final render (phase 8):** every asset must pass the OneTake casting check and have a production-asset register row (`onetake-studio.md` § House rules).
+   - **After rendering:** run `qa_check.py` on every MP4; it must print ALL CLEAR. Then run the brand, legal and accessibility checklist (team-playbook §8).
+   - **Paid orders:** nothing goes to the client until Izzy releases it.
+
+   Done when: every box is ticked, or the item is cut or flagged.
 10. **Measure (Performance lead).**
     - Write the exact UTM or click-to-chat link.
     - Write the test plan (Ad test pack only).
@@ -155,7 +167,7 @@ Read only the reference for the phase you are in. Each one is short.
 - **Stop and ask** (beyond the purpose) only when there are no usable visuals at all, or when the end-card offer or phone is contradictory and the sources don't settle it. Otherwise proceed and label assumptions.
 - **Images:** prefer real project photos over stock. Never use a competitor's photos. If a person's face is the hero, flag it.
 - **Downloads blocked:** try a fetch tool, then a Firecrawl screenshot, then ask Izzy for 4-8 photos. Never invent visuals.
-- **Fewer than 4 images:** use more kinetic-type scenes and stat badges, not repeated photos. Or route to `faceless-explainer` if it is installed.
+- **Fewer than 4 images:** use more kinetic-type scenes and stat badges, not repeated photos.
 - **Music:** never pull it from the web. AI music, voice or image generators spend credits, so ask first.
 - **No unverifiable superlatives** ("best", "#1"). Quote ratings and review counts exactly, from a visible source.
 - **One CTA.** Show it, say it and repeat it on the end card.
@@ -167,9 +179,18 @@ Read only the reference for the phase you are in. Each one is short.
 **Risks + mitigations.**
 **Assumptions** (the defaults used) · **Files** (MP4 paths, project folder, delivery.md) · **Offer next** (the alternative route and hooks 2-3).
 
+## OneTake house rules (always)
+Full text in `references/onetake-studio.md`. In short:
+- **Casting check** on every asset before render.
+- **Asset-rights register;** references are never shipped.
+- **Starter scope:** $150 for one 15-30 s ad, one concept, one aspect ratio, captions, one revision.
+- **A tracked link per version.**
+- **No invented evidence.**
+- **Keep Rank Logic separate.**
+
 ## Permission gates
 Ask and wait for a clear yes before any of these:
-- spending money or credits (AI image, video, music or voice generators; paid HyperFrames providers);
+- spending money or credits: AI image, video, music or voice generators (including MiniMax and Lyria through treg; say the price first), and paid HyperFrames providers;
 - posting or publishing anywhere;
 - emailing or sending the video to anyone else;
 - installing skills or tools on Izzy's own computer;
@@ -189,7 +210,8 @@ Scraping the public website Izzy named and rendering locally need no extra appro
 
 ## Files in this skill
 - `references/team-playbook.md`: each role's checklist and templates (job ticket, claims, Brand DNA, brief, concepts, storyboard, style frames, clearance, measurement, delivery).
-- `references/engine-routing.md`: which engine builds what, the HyperFrames hand-off `BRIEF.md`, fallback and plan-only mode.
+- `references/onetake-studio.md`: OneTake studio mode, its 8-step mapping, voice/music/master settings, and the house rules (casting, rights, package, attribution).
+- `references/engine-routing.md`: which engine builds what (Remotion first), the optional HyperFrames hand-off, fallback and plan-only mode.
 - `references/style-library.md`: 6 styles plus the selection matrix.
 - `references/purposes.md`: the beat structure, length and CTA for each purpose; the hook menu.
 - `references/script-rules.md`: voiceover writing for natural text-to-speech; the voice list.

@@ -6,27 +6,22 @@ Run `python scripts/detect_engines.py` (use `python3` on Mac/Linux) to see which
 
 ## Routing table (first match wins)
 
-| # | The job looks like… | Engine | Where it lives |
-|---|---|---|---|
-| 1 | Izzy attached a **reference video** and said "like this" | `video-style-recreator` (then this skill finishes QA and delivery) | Claude desktop skill / GunsNR/codex-skills |
-| 2 | Izzy attached **talking-head footage** (founder, testimonial, interview) | `talking-head-recut` for graphic overlays, `embedded-captions` for captions only | GunsNR/codex-skills |
-| 3 | **Software, app or SaaS** product: launch, feature reveal, demo, site tour | `product-launch-video` (HyperFrames; it captures the site and animates the real UI) | GunsNR/codex-skills |
-| 4 | **Explainer** with no usable photos or footage | `faceless-explainer` (HyperFrames) | GunsNR/codex-skills |
-| 5 | **Music-led** piece with no voiceover (beat-cut promo, lyric or event teaser) | `music-to-video` (HyperFrames) | GunsNR/codex-skills |
-| 6 | **Under 10 s** motion only: logo sting, bumper, stat hit, animated title | `motion-graphics` (HyperFrames) | GunsNR/codex-skills |
-| 7 | **Everything else**, especially a local or service business ad from site photos with voiceover, subtitles and an info end card (lead-gen, offer, trust, recruit, awareness) | **Built-in Remotion engine** (this skill's `assets/remotion-template`) | Bundled. Always available, offline, free |
+OneTake policy: **Remotion is the main engine.** A second engine doubles what has to be maintained, so HyperFrames workflows are optional extras. Use one only when it is already installed and clearly the better fit, and never install it without Izzy's yes.
 
-**Fallback rule.** If the matched engine is not installed, or its setup fails, build with the built-in Remotion engine. Say so in one line: *"product-launch-video isn't installed here, so I used the built-in engine."* Install hint for next time:
+| # | The job looks like… | Engine |
+|---|---|---|
+| 1 | You are **inside the OneTake studio** (detect_engines.py says so) | The studio's own Remotion compositions and its `ad-recut` skill. See `onetake-studio.md` |
+| 2 | Izzy attached a **reference video** and said "make it like this" | `video-style-recreator`, then this skill does QA and delivery. The reference is study-only: never copy footage, script or a distinctive sequence |
+| 3 | **Client footage** (product, job site, founder) | Studio `AdRecut`, or the built-in engine's `video` scenes. Overlays/captions only on talking-head footage: `talking-head-recut` / `embedded-captions` if installed |
+| 4 | **3D product reveal** | `@remotion/three` inside the studio (needs the `angle` GL setting). Blender only with Izzy's approval. The built-in template has no 3D, so flag it |
+| 5 | **Software/SaaS UI** walkthrough, and `product-launch-video` is already installed | That HyperFrames workflow (hand-off below). Otherwise use the built-in engine with screenshots as photo scenes |
+| 6 | **Everything else**: a URL-only ad from site photos with voiceover, subtitles and an info end card | **Built-in Remotion engine** (`assets/remotion-template`). Always available, offline, free |
 
-```bash
-npx skills add GunsNR/codex-skills --skill product-launch-video -a claude-code -g
-```
-
-Read the `skills` CLI help before running that: it changes Izzy's machine, so ask first.
+**Fallback rule.** If the matched engine is missing or its setup fails, build with the built-in Remotion engine. Say so in one line: *"product-launch-video isn't installed here, so I used the built-in engine."* Don't install anything on Izzy's machine without a yes.
 
 **Never mix engines inside one video.** Finishing tools (the audio mix, the WhatsApp-safe encode, `qa_check.py`) can run on any engine's output.
 
-## Hand-off to a HyperFrames workflow (rows 3-6)
+## Hand-off to a HyperFrames workflow (row 5, optional)
 
 HyperFrames workflows read a `BRIEF.md` at the project root. Write it first, and they skip their own interview (it is their "no-repeat token"). Steps:
 

@@ -51,8 +51,24 @@ def find_skill(name):
     return None
 
 
+STUDIO_MARKERS = [".claude/skills/ad-recut/SKILL.md", "remotion/recut/AdRecut.tsx", "src/lib/workflow.ts"]
+
+
+def find_studio():
+    """The OneTake studio (see references/onetake-studio.md): this folder or a parent."""
+    here = Path.cwd().resolve()
+    for folder in [here, *here.parents]:
+        hits = [m for m in STUDIO_MARKERS if (folder / m).is_file()]
+        if len(hits) >= 2 or (hits and hits[0].endswith("ad-recut/SKILL.md")):
+            return folder
+    return None
+
+
 def main():
-    print("Video engines")
+    studio = find_studio()
+    print("OneTake studio")
+    print(f"  {'YES' if studio else ' - '}  {studio or 'not in this folder (portable mode)'}")
+    print("\nVideo engines")
     found = []
     for name in ENGINES:
         where = find_skill(name)
@@ -84,8 +100,10 @@ def main():
     print("\nSummary")
     if missing:
         print("  Mode: PLAN-ONLY until these are installed: " + ", ".join(missing))
+    elif studio:
+        print("  Mode: STUDIO (build with the studio's compositions; read its ad-recut skill first)")
     else:
-        print("  Mode: FULL PRODUCTION")
+        print("  Mode: FULL PRODUCTION (portable: built-in engine)")
     print("  Engines available: built-in" + (", " + ", ".join(found) if found else ""))
     if "hyperframes" not in found and any(e in found for e in ENGINES[:5]):
         print("  Note: HyperFrames workflows also need the 'hyperframes' skill; fall back to built-in if setup fails.")

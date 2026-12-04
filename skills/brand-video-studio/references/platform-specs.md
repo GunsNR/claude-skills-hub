@@ -7,8 +7,8 @@ All five formats are registered in the template as compositions `Ad-<format>`. T
 
 | Format | Pixels | Use | Layout notes |
 |---|---|---|---|
-| `10x17` | 1080×1836 | **WhatsApp** chat and Status (Izzy's default) | fills most phones with no crop; subtitles at 16% from the bottom |
-| `9x16` | 1080×1920 | Reels, TikTok, Shorts, Stories | keep text out of the top 14% and bottom 20% (app UI) |
+| `10x17` | 1080×1836 | **WhatsApp chat** (used for the Rockland ad) | fills most phones with no crop; subtitles at 16% from the bottom |
+| `9x16` | 1080×1920 | **Default.** Reels, TikTok, Shorts, Stories, WhatsApp Status; the OneTake studio's format | keep text out of the top 14% and bottom 20% (app UI) |
 | `4x5` | 1080×1350 | Instagram / Facebook feed | square layout; checklist hidden on the end card |
 | `1x1` | 1080×1080 | square feed, LinkedIn, marketplaces | compact end card |
 | `16x9` | 1920×1080 | YouTube, website hero, TV | two-column end card; use `panBy.wide` for portrait photos |

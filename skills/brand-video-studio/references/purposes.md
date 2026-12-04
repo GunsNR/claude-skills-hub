@@ -1,6 +1,6 @@
 # Purposes: structure, length and CTA
 
-Ask the purpose only when Izzy hasn't stated it (see the SKILL.md intake question). Each purpose sets the beat structure the copywriter and director follow. Times are for the default 10:17 WhatsApp cut. The **end card hold** is a static info page; the voice may read the phone number over it.
+Ask the purpose only when Izzy hasn't stated it (see the SKILL.md intake question). Each purpose sets the beat structure the copywriter and director follow. Times are for a single vertical master (9:16 or 10:17). OneTake's Starter package is 15-30 s, so lead-gen and other long beats compress toward 30 s on Starter orders. The **end card hold** is a static info page; the voice may read the phone number over it.
 
 **Word budget:** about 2.4 spoken words per second (measured with `am_michael` at speed 1.0, with 0.45 s pauses). A 21 s story therefore holds about 45-50 words, plus 8-10 words read over the end card.
 
