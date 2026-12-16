@@ -89,6 +89,11 @@ SSH to Cloudways is a different path and may not work through the environment's 
 
 ## Daily run log
 
+**2026-12-16 (second, parallel run).** 0 posts, 3 backlink targets. Nothing published or submitted.
+- A second session ran this routine by hand at the same time and chose the same topic. Its post was not committed, so the site does not get two competing service-area articles. `service-area-business-window-companies` above is the one to review.
+- Kept: backlink packet `../impactwindowsseo-backlinks/daily/day-06-2026-12-16.md` (Alignable, TechBehemoths, ChamberofCommerce.com), sources in `SOURCES.md`. Found that BrightLocal's Agency Directory has been retired.
+- Digest: `digests/2026-12-16-run2.txt` (same post, day-06 packet). NOT emailed; no Drive tools. No WordPress draft: `IWS_WP_*` missing.
+
 **2026-12-16 (manual run of the Tue/Thu routine).** 1 new post, 3 backlink targets. Nothing published or submitted.
 - New: `service-area-business-window-companies` (about 1,200 words): quick-steps box, pull quote, navy Key takeaways box, author line, 4 FAQs, links to 3 earlier posts (one of them published). Every Google fact was quoted from Google's own help pages opened today.
 - Graphics: 1 featured image (`images/service-area-featured.png`, 1200x630, upload as the WordPress featured image) and 3 in-body illustrations, inlined by `build.py` so the pasted HTML needs no uploads. `build.py` now also fails if a post image lacks alt text or an "illustration" label, and has styles for `.iws-steps`, `.iws-quote`, `.iws-takeaways`, `.iws-author` (gold `--gold:#c9a227`).

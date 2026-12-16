@@ -1,0 +1,248 @@
+IMPACT WINDOWS SEO: DAILY CONTENT, 2026-12-16-run2
+
+Drafts and prepared packets only. Nothing here is published or submitted unless a line says so.
+Starred (*) facts in SOURCES.md (repo: impactwindowsseo-content) need a human check before publishing.
+
+============================================================
+PART 1: NEW BLOG POSTS
+============================================================
+
+TITLE: Service Areas on Google: A Setup Guide for Window Installers
+SLUG: service-area-business-window-companies
+META DESCRIPTION: Should your window company show its address or list service areas on Google? Google's own rules, the 20-area limit, the 2-hour guideline, and a setup checklist.
+PRIMARY KEYWORD: service area business google
+WORDPRESS DRAFT: not created yet
+FEATURED IMAGE: images/service-area-featured.png (in impactwindowsseo-content/)
+
+Most window and door installers never sell from a showroom. The estimator drives to the house, the crew drives to the house, and the office is a desk where nobody walks in. Yet plenty of these companies still show a street address on Google, or list towns they would never send a truck to.
+
+Google has specific rules for this. Get them right and your profile tells homeowners, accurately, where you work. Get them wrong and you can end up with a profile that does not match how Google expects a business like yours to be set up. Semrush's US data from November 2026 shows about 90 searches a month for "service area business google," so owners are asking.
+
+Quick steps
+
+- Decide your type: do customers come to a staffed address, or do you go to them?
+
+- If nobody is served at your address, remove it from your profile.
+
+- Add up to 20 service areas by city, postal code, or other area.
+
+- Keep the overall area to about 2 hours of driving from where you are based.
+
+- Match your website's service area page to the same list.
+
+## What is a service-area business on Google?
+
+Google Business Profile Help defines two setups that fit most window companies:
+
+- Service-area business: "A business that visits or delivers to customers directly but doesn't serve customers at their business address."
+
+- Hybrid business: "A business that serves customers at its business address but also directly visits or delivers to them."
+
+An installer that works from a home office or a warehouse with no customer area is usually the first kind. A company with a staffed showroom where homeowners come to see samples, and that also installs at homes, is usually the second.
+
+[Graphic 1: Illustration of a decision flow: if customers come to a staffed address, set up a hybrid profile that shows the address and lists service areas; if not, remove the address and list service areas. P.O. boxes, remote mailboxes and unstaffed virtual offices are not eligible.]
+
+## Should a window company hide its address?
+
+If customers do not come to you, yes. Google's guidelines for representing your business say: "If you're a service-area business, you should hide your business address from customers." The service area help page puts it as an instruction: if you don't serve customers at your business address, remove your address from your Business Profile.
+
+If you do serve customers at your address, keep it. Google says hybrid businesses can show their storefront address and designate a service area, and that the location should be staffed by your team and able to receive customers during its stated hours. If you are changing from a storefront setup and still serve customers at your address, Google's advice is to enter both your address and your service area.
+
+Your profile should describe how your business actually works. If no homeowner ever walks through your door, Google asks you not to show the door.
+
+## What addresses does Google not accept?
+
+Google's guidelines rule out a few setups that contractors sometimes try:
+
+- "P.O. boxes or mailboxes located at remote locations aren't acceptable."
+
+- A rented mailing address you do not operate from is not eligible for a Business Profile.
+
+- Service-area businesses "can't list a 'virtual' office unless that office is staffed during business hours."
+
+Google also says it determines how best to display your business address, so what appears in Maps may not look exactly like what you typed.
+
+## How many service areas can you add?
+
+Up to 20. Google's help page says you can specify them by city, postal code, or another type of area, and that you can't set your service area as a radius distance around your business.
+
+The same page sets an outer limit: the boundaries of your overall area shouldn't be more than about 2 hours of driving time from where your business is based. Google's guidelines add that for some businesses, larger service areas may be appropriate.
+
+[Graphic 2: Illustration of a checklist of Google's service area rules: up to 20 service areas, cities or postal codes or other areas, no radius, an overall area of about 2 hours of driving, and remove the address if customers are not served there.]
+
+Twenty is a ceiling, not a target. List the places where you actually install and would be glad to send a crew on a Monday morning. A list padded with towns you rarely serve tells homeowners something that is not true.
+
+## Does your service area change where you rank?
+
+Google does not say it does. The service area help page says setting a service area "helps people find your Business Profile," and stops there.
+
+Google's page on local ranking says local results are mainly based on relevance, distance, and how well known a business is (the section is titled "Prominence"). It also says "There's no way to request or pay for a better local ranking on Google," and that businesses with complete and accurate info are more likely to show up in local search results. Treat your service area as part of that complete and accurate information, not as a ranking dial. Anyone who promises a ranking change from editing service areas is guessing.
+
+## How to set or edit your service areas
+
+Google's current steps, from Business Profile Help:
+
+- Go to your Business Profile and select Edit profile, then Location.
+
+- Next to "Service area," select Edit.
+
+- Select a suggested area or type one in. To remove one, take it off the "Selected service areas" list.
+
+- Select Save.
+
+[Graphic 3: Illustration of five steps to edit service areas: open your Business Profile, select Edit profile, select Location, select Edit next to Service area, then add or remove areas and save.]
+
+Google changes its menus from time to time. If yours look different, follow the current help page linked in the sources below.
+
+## What about more than one location?
+
+Google's guidelines say a service-area business should have one profile for its central office or location, with a designated service area. If you run separate locations, each with its own staff, the guidelines allow one profile for each location. They also say: "Do not create more than one page for each location of your business."
+
+## Make your website match
+
+Your profile and your website should tell the same story. If your profile lists eight service areas, your service-area page should list the same eight, and any city pages should cover cities from that list. Our guide to city pages for window companies explains how to build those pages without copy-paste content.
+
+The service area is one field among many. For the rest of the profile, use our Google Business Profile checklist for window companies, and once your details are right, start asking happy customers for reviews with wording that stays inside Google's rules.
+
+Key takeaways
+
+- If customers do not come to your address, Google asks you to remove it and list service areas instead.
+
+- Keep a showroom address only if it is staffed and able to receive customers during your stated hours.
+
+- You can add up to 20 areas, by city, postal code, or other area. No radius.
+
+- Keep the overall area to about 2 hours of driving from where you are based.
+
+- P.O. boxes, remote mailboxes, and unstaffed virtual offices are not acceptable addresses.
+
+- Google does not say service areas change rankings. Set them for accuracy.
+
+Written by Impact Windows SEO, a Fort Lauderdale SEO agency for window and door companies and a sister company of RankLogic SEO. Google's rules quoted here were checked on December 16, 2026. Google updates its help pages, so check the current versions before making changes.
+
+## Sources
+
+- Google Business Profile Help: Manage your service areas for service-area & hybrid businesses
+
+- Google Business Profile Help: Guidelines for representing your business on Google
+
+- Google Business Profile Help: Tips to improve your local ranking on Google
+
+## Frequently asked questions
+
+Q: Should a window installer hide its address on Google?
+A: If customers do not come to your address, yes. Google's guidelines say a service-area business should hide its business address, and its help page says to remove the address if you do not serve customers there.
+
+Q: How many service areas can I add to my Google Business Profile?
+A: Up to 20. You can add them by city, postal code, or another type of area, but not as a radius around your business.
+
+Q: How far can my service area reach?
+A: Google says the boundaries of your overall area should not be more than about 2 hours of driving time from where your business is based, and that larger areas may be appropriate for some businesses.
+
+Q: Will adding more service areas help me rank in more cities?
+A: Google does not say that. It says service areas help people find your profile, that local results are mainly based on relevance, distance, and prominence, and that you cannot pay for a better local ranking. List only areas you actually serve.
+
+------------------------------------------------------------
+
+============================================================
+PART 2: BACKLINK TARGETS (prepared, not submitted)
+============================================================
+
+Backlink batch: Day 6 (2026-12-16, second run)
+
+Status: prepared, not submitted. Nothing below is live. This packet came from a second, parallel run of the routine on 2026-12-16 and does not repeat the day-05 targets (Techreviewer, Semrush Agency Partners, Bark). No account was created and no form was submitted.
+
+Use the exact text in ../business-profile.txt on every form.
+
+How these were checked. WebSearch plus direct reads of official pages where they loaded (marked "opened"), 2026-12-16. Several official help pages blocked direct reading (HTTP 403); those details rest on search summaries and are marked "not confirmed on the official page."
+
+Read this first. Google's spam policies list "low-quality directory or bookmark site links" as link spam (checked in the 2026-11-12 run). ChamberofCommerce.com is a general directory: treat it as a place to keep your business details consistent, not as a ranking link. Alignable and TechBehemoths are more relevant: one is a local small-business referral network, the other a directory of agencies and IT service firms.
+
+| # | Target | Cost | Acceptance | Why this one |
+|---|---|---|---|---|
+| 1 | Alignable | Free to join (opened); paid Member plan $29/month or $23/month billed yearly (opened) | Business email sign-up; may require SMS or manual verification; US or Canada only (search summary) | Referral network where local contractors and small-business owners connect |
+| 2 | TechBehemoths | Free profile reported, with paid CORE and PRO tiers (search summary) | Account and company profile; verification steps not confirmed | Directory of agencies and IT service firms; relevant category for an SEO agency |
+| 3 | ChamberofCommerce.com | Price not stated on homepage (opened); third parties say basic listing is free, premium from $179/year | "Add Your Business" link on homepage (opened); verification not described | Large general business directory; consistent NAP |
+
+---
+
+1. Alignable
+
+- Start: alignable.com, "Join Free" (opened).
+- Confirmed on the official site (opened): "Free to join. No credit card needed." A paid Member plan is offered at $29 per month, or $23 per month billed yearly. Contractors and marketers are among the business types the homepage says it is for.
+- From Alignable's help center (search summaries; the pages blocked direct reading): sign up from the Sign Up button with a business email, then describe yourself and the business. You may be asked to verify you are a real person by SMS or manual verification. Only businesses located and operating in the United States or Canada can join.
+- Not confirmed: whether the profile's website link is followed or nofollowed; exact verification requirements. Some user complaints (BBB, unverified) mention ID photo requests; decide whether you are comfortable with that before starting.
+- Do not: buy the paid plan as part of this task. Do not post recommendations or endorsements that are not real.
+
+2. TechBehemoths
+
+- Start: techbehemoths.com, company sign-up (exact page not opened; the site returned 403 to direct reading).
+- From TechBehemoths' own knowledge-base pages (search summaries): a free company profile includes basic company information, reviews, up to 5 services, and 2 locations. Paid CORE and PRO memberships appear above free listings. Services are edited under My Company, then Edit Company. The site suggests a description of at least 1,700 characters and portfolio projects.
+- Conflict to check: one knowledge-base article says contact details are locked when a membership lapses; another page calls the free profile "free forever." Read the current terms before relying on either.
+- Not confirmed: sign-up steps, verification, link attributes.
+- Do not: add portfolio projects or reviews that are not real client work you are allowed to show. Use the business-profile description; do not pad it with claims to reach 1,700 characters.
+
+3. ChamberofCommerce.com
+
+- Start: chamberofcommerce.com, "Add Your Business" (link seen on the homepage, opened).
+- Confirmed on the homepage (opened): basic listings show other businesses like yours and ads on your page; Premium membership removes them. The homepage does not state a price.
+- From third-party reviews (search summaries): basic listing free; premium plans from $179 per year.
+- Not a chamber membership. This is a commercial directory site, not the Greater Fort Lauderdale Chamber (prepared earlier) or any local chamber.
+- Not confirmed: claim and verification steps, link attributes. Use the free basic listing only.
+
+---
+
+Considered and not used today
+
+- BrightLocal Agency Directory. Search results show BrightLocal has retired it; the claim page returned 404.
+- Agency Vista. Free-profile and pricing details conflict across sources; no first-party pricing page found.
+- Agency Spotter. Still unclear whether a free agency listing exists (same as the 2026-11-12 run).
+
+After you submit
+
+| # | Target | Date submitted | Status | Live URL |
+|---|---|---|---|---|
+| 1 | Alignable | | prepared, not submitted | |
+| 2 | TechBehemoths | | prepared, not submitted | |
+| 3 | ChamberofCommerce.com | | prepared, not submitted | |
+
+Sources (2026-12-16)
+
+- Alignable: alignable.com homepage (opened); support.alignable.com articles 6422411508109 and 21752699281805 via search.
+- TechBehemoths: techbehemoths.com knowledge-base pages (membership-core-and-pro, editing-your-profile, locations) via search.
+- ChamberofCommerce.com: chamberofcommerce.com homepage (opened); practicalecommerce.com, smallbiztrends.com, yext.com via search.
+- BrightLocal: brightlocal.com/agency-directory pages via search; claim page 404.
+
+
+============================================================
+BUSINESS DETAILS TO USE ON EVERY FORM
+============================================================
+
+IMPACT WINDOWS SEO: MASTER NAP PROFILE
+Use this EXACT data on every directory. Keep it identical everywhere.
+========================================================================
+
+BUSINESS NAME:      Impact Windows SEO
+PHONE:              (954) 706-6785
+ADDRESS:            5840 Lakeshore Drive, Fort Lauderdale, FL 33312
+WEBSITE:            https://impactwindowsseo.com
+EMAIL:              [enter your business email]
+HOURS:              [NOT PROVIDED. Enter real hours or leave blank.]
+CATEGORY:           SEO Agency. (Pick the closest option from each platform's own category list.)
+
+Only facts you gave me are used below. No guarantees, no exclusivity claims, no
+performance promises, no list of cities served. Add anything else only if it is true.
+
+DESCRIPTION: SHORT (about 35 words)
+Impact Windows SEO is a Fort Lauderdale, Florida SEO agency for impact window
+contractors and window and door installation companies. It is a sister company of
+RankLogic SEO.
+
+DESCRIPTION: MEDIUM (about 50 words)
+Impact Windows SEO is an SEO agency based in Fort Lauderdale, Florida. We work with
+impact window contractors and window and door installation companies on local search
+engine optimization, including Google Business Profile, website pages, and reviews.
+It is a sister company of RankLogic SEO.
+
+[CONFIRM] The medium description names three services (Google Business Profile,
+website pages, reviews). You did not list services, so delete any that do not apply.

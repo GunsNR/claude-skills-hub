@@ -263,3 +263,18 @@ Left out: any claim that service areas affect ranking, any claim about verificat
 - Semrush Agency Partners: semrush.com/kb/1078 opened ($90/month Lead Generation add-on).
 - Bark: bark.com category page opened (SEO Specialists category exists); cost and credit model from Bark help center via search summary (C). Help pages blocked direct reads.
 - TechBehemoths, Alignable, Agency Vista, Builders Association of South Florida: considered; official pages blocked or details not confirmed. Not used.
+
+## Second run 2026-12-16 (parallel session): backlink packet day-06
+
+A second run of the routine fired by hand at the same time as the run above. It picked the same blog topic; its duplicate post was **not** committed, to avoid two competing articles. Only its three backlink targets were kept.
+
+
+| Target | What was confirmed | How | Strength |
+|---|---|---|---|
+| Alignable | "Free to join. No credit card needed."; paid Member plan $29/month or $23/month billed yearly | alignable.com homepage (opened) | Opened |
+| Alignable | Sign up with a business email; may be asked to verify by SMS or manual verification; US or Canada businesses only | support.alignable.com articles via search (pages returned 403 to direct fetch) | C * |
+| TechBehemoths | Free profile with limits (up to 5 services, 2 locations); paid CORE and PRO memberships rank above free | techbehemoths.com knowledge-base pages via search (403 to direct fetch) | C * |
+| ChamberofCommerce.com | Homepage has "Add Your Business"; basic listings show other businesses and ads; Premium removes them; price of basic listing not stated | chamberofcommerce.com homepage (opened) | Opened |
+| ChamberofCommerce.com | Basic listing free; premium from $179/year | third-party reviews via search | C * |
+| BrightLocal Agency Directory | **Retired** per BrightLocal page in search results. Not used. | WebSearch; claim page returned 404 | C |
+| Agency Vista, Agency Spotter | Free listing terms conflict across sources. Not used. | WebSearch | C |
