@@ -55,9 +55,14 @@ def main():
            "", "=" * 60, "PART 1: NEW BLOG POSTS", "=" * 60]
     for s in slugs:
         p = by_slug[s]
+        body = p["body"]
+        for i, img in enumerate(p.get("images", [])):
+            body = body.replace("{{IMAGE:%d}}" % (i + 1), "<p>[Graphic %d: %s]</p>" % (i + 1, img["alt"]))
         out += ["", "TITLE: " + p["title"], "SLUG: " + s, "META DESCRIPTION: " + p["meta"],
                 "PRIMARY KEYWORD: " + p["primary_kw"],
-                "WORDPRESS DRAFT: " + links.get(s, "not created yet"), "", to_text(p["body"]),
+                "WORDPRESS DRAFT: " + links.get(s, "not created yet"),
+                "FEATURED IMAGE: " + (p.get("featured_image") or {}).get("src", "none") + " (in impactwindowsseo-content/)",
+                "", to_text(body),
                 "", "## Frequently asked questions"]
         for q, ans in p["faq"]:
             out += ["", "Q: " + q, "A: " + ans]

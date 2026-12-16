@@ -915,4 +915,126 @@ POSTS = [
              "LocalBusiness markup with accurate name and address, plus recommended details such as telephone, url, and opening hours, all matching your Google Business Profile. Follow Google's general structured data guidelines."),
         ],
     },
+    # ------------------------------------------------------------------ 14 (Run 2026-12-16)
+    {
+        "slug": "service-area-business-window-companies",
+        "date": "2026-12-16",
+        "kicker": "Google Business Profile",
+        "title": "Service Areas on Google: A Setup Guide for Window Installers",
+        "meta": "Should your window company show its address or list service areas on Google? Google's own rules, the 20-area limit, the 2-hour guideline, and a setup checklist.",
+        "primary_kw": "service area business google",
+        "secondary_kw": ["google business profile service area", "hide address google business profile", "hybrid business google"],
+        "alt_titles": [
+            "Hide Your Address or Show It? Google Service Areas for Window Companies",
+            "Google Service Area Rules Every Window Installer Should Know",
+            "How to Set Your Service Area on Google Without Breaking the Rules",
+        ],
+        "images": [
+            {"src": "images/service-area-decision.svg",
+             "alt": "Illustration of a decision flow: if customers come to a staffed address, set up a hybrid profile that shows the address and lists service areas; if not, remove the address and list service areas. P.O. boxes, remote mailboxes and unstaffed virtual offices are not eligible.",
+             "caption": "Illustration: which profile type fits. Based on Google Business Profile Help, checked December 16, 2026."},
+            {"src": "images/service-area-rules.svg",
+             "alt": "Illustration of a checklist of Google's service area rules: up to 20 service areas, cities or postal codes or other areas, no radius, an overall area of about 2 hours of driving, and remove the address if customers are not served there.",
+             "caption": "Illustration: Google's service area rules at a glance."},
+            {"src": "images/service-area-steps.svg",
+             "alt": "Illustration of five steps to edit service areas: open your Business Profile, select Edit profile, select Location, select Edit next to Service area, then add or remove areas and save.",
+             "caption": "Illustration of the editing steps. Not a screenshot of Google."},
+        ],
+        "featured_image": {
+            "src": "images/service-area-featured.png",
+            "alt": "Illustration: a home base pin surrounded by city and ZIP code service areas inside a dashed ring marking about two hours of driving, with the headline Set Up Your Service Area the Right Way.",
+        },
+        "body": """
+<p>Most window and door installers never sell from a showroom. The estimator drives to the house, the crew drives to the house, and the office is a desk where nobody walks in. Yet plenty of these companies still show a street address on Google, or list towns they would never send a truck to.</p>
+<p>Google has specific rules for this. Get them right and your profile tells homeowners, accurately, where you work. Get them wrong and you can end up with a profile that does not match how Google expects a business like yours to be set up. Semrush's US data from November 2026 shows about 90 searches a month for "service area business google," so owners are asking.</p>
+<aside class="iws-steps"><strong>Quick steps</strong>
+<ol>
+<li>Decide your type: do customers come to a staffed address, or do you go to them?</li>
+<li>If nobody is served at your address, remove it from your profile.</li>
+<li>Add up to 20 service areas by city, postal code, or other area.</li>
+<li>Keep the overall area to about 2 hours of driving from where you are based.</li>
+<li>Match your website's service area page to the same list.</li>
+</ol></aside>
+
+<h2>What is a service-area business on Google?</h2>
+<p>Google Business Profile Help defines two setups that fit most window companies:</p>
+<ul>
+<li><strong>Service-area business:</strong> "A business that visits or delivers to customers directly but doesn't serve customers at their business address."</li>
+<li><strong>Hybrid business:</strong> "A business that serves customers at its business address but also directly visits or delivers to them."</li>
+</ul>
+<p>An installer that works from a home office or a warehouse with no customer area is usually the first kind. A company with a staffed showroom where homeowners come to see samples, and that also installs at homes, is usually the second.</p>
+{{IMAGE:1}}
+
+<h2>Should a window company hide its address?</h2>
+<p>If customers do not come to you, yes. Google's guidelines for representing your business say: "If you're a service-area business, you should hide your business address from customers." The service area help page puts it as an instruction: if you don't serve customers at your business address, remove your address from your Business Profile.</p>
+<p>If you do serve customers at your address, keep it. Google says hybrid businesses can show their storefront address and designate a service area, and that the location should be staffed by your team and able to receive customers during its stated hours. If you are changing from a storefront setup and still serve customers at your address, Google's advice is to enter both your address and your service area.</p>
+<p class="iws-quote"><strong>Your profile should describe how your business actually works. If no homeowner ever walks through your door, Google asks you not to show the door.</strong></p>
+
+<h2>What addresses does Google not accept?</h2>
+<p>Google's guidelines rule out a few setups that contractors sometimes try:</p>
+<ul>
+<li>"P.O. boxes or mailboxes located at remote locations aren't acceptable."</li>
+<li>A rented mailing address you do not operate from is not eligible for a Business Profile.</li>
+<li>Service-area businesses "can't list a 'virtual' office unless that office is staffed during business hours."</li>
+</ul>
+<p>Google also says it determines how best to display your business address, so what appears in Maps may not look exactly like what you typed.</p>
+
+<h2>How many service areas can you add?</h2>
+<p>Up to 20. Google's help page says you can specify them by city, postal code, or another type of area, and that you can't set your service area as a radius distance around your business.</p>
+<p>The same page sets an outer limit: the boundaries of your overall area shouldn't be more than about 2 hours of driving time from where your business is based. Google's guidelines add that for some businesses, larger service areas may be appropriate.</p>
+{{IMAGE:2}}
+<p>Twenty is a ceiling, not a target. List the places where you actually install and would be glad to send a crew on a Monday morning. A list padded with towns you rarely serve tells homeowners something that is not true.</p>
+
+<h2>Does your service area change where you rank?</h2>
+<p>Google does not say it does. The service area help page says setting a service area "helps people find your Business Profile," and stops there.</p>
+<p>Google's page on local ranking says local results are mainly based on relevance, distance, and how well known a business is (the section is titled "Prominence"). It also says "There's no way to request or pay for a better local ranking on Google," and that businesses with complete and accurate info are more likely to show up in local search results. Treat your service area as part of that complete and accurate information, not as a ranking dial. Anyone who promises a ranking change from editing service areas is guessing.</p>
+
+<h2>How to set or edit your service areas</h2>
+<p>Google's current steps, from Business Profile Help:</p>
+<ol>
+<li>Go to your Business Profile and select <strong>Edit profile</strong>, then <strong>Location</strong>.</li>
+<li>Next to "Service area," select <strong>Edit</strong>.</li>
+<li>Select a suggested area or type one in. To remove one, take it off the "Selected service areas" list.</li>
+<li>Select <strong>Save</strong>.</li>
+</ol>
+{{IMAGE:3}}
+<p>Google changes its menus from time to time. If yours look different, follow the current help page linked in the sources below.</p>
+
+<h2>What about more than one location?</h2>
+<p>Google's guidelines say a service-area business should have one profile for its central office or location, with a designated service area. If you run separate locations, each with its own staff, the guidelines allow one profile for each location. They also say: "Do not create more than one page for each location of your business."</p>
+
+<h2>Make your website match</h2>
+<p>Your profile and your website should tell the same story. If your profile lists eight service areas, your service-area page should list the same eight, and any city pages should cover cities from that list. Our guide to <a href="{{LINK:city-pages-for-window-companies}}">city pages for window companies</a> explains how to build those pages without copy-paste content.</p>
+<p>The service area is one field among many. For the rest of the profile, use our <a href="{{LINK:google-business-profile-for-window-companies}}">Google Business Profile checklist for window companies</a>, and once your details are right, start asking happy customers for reviews with <a href="{{LINK:google-review-request-wording-window-companies}}">wording that stays inside Google's rules</a>.</p>
+
+<aside class="iws-takeaways"><strong>Key takeaways</strong>
+<ul>
+<li>If customers do not come to your address, Google asks you to remove it and list service areas instead.</li>
+<li>Keep a showroom address only if it is staffed and able to receive customers during your stated hours.</li>
+<li>You can add up to 20 areas, by city, postal code, or other area. No radius.</li>
+<li>Keep the overall area to about 2 hours of driving from where you are based.</li>
+<li>P.O. boxes, remote mailboxes, and unstaffed virtual offices are not acceptable addresses.</li>
+<li>Google does not say service areas change rankings. Set them for accuracy.</li>
+</ul></aside>
+
+<p class="iws-author">Written by Impact Windows SEO, a Fort Lauderdale SEO agency for window and door companies and a sister company of RankLogic SEO. Google's rules quoted here were checked on December 16, 2026. Google updates its help pages, so check the current versions before making changes.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/9157481">Google Business Profile Help: Manage your service areas for service-area &amp; hybrid businesses</a></li>
+<li><a href="https://support.google.com/business/answer/3038177">Google Business Profile Help: Guidelines for representing your business on Google</a></li>
+<li><a href="https://support.google.com/business/answer/7091">Google Business Profile Help: Tips to improve your local ranking on Google</a></li>
+</ul>
+""",
+        "faq": [
+            ("Should a window installer hide its address on Google?",
+             "If customers do not come to your address, yes. Google's guidelines say a service-area business should hide its business address, and its help page says to remove the address if you do not serve customers there."),
+            ("How many service areas can I add to my Google Business Profile?",
+             "Up to 20. You can add them by city, postal code, or another type of area, but not as a radius around your business."),
+            ("How far can my service area reach?",
+             "Google says the boundaries of your overall area should not be more than about 2 hours of driving time from where your business is based, and that larger areas may be appropriate for some businesses."),
+            ("Will adding more service areas help me rank in more cities?",
+             "Google does not say that. It says service areas help people find your profile, that local results are mainly based on relevance, distance, and prominence, and that you cannot pay for a better local ranking. List only areas you actually serve."),
+        ],
+    },
 ]

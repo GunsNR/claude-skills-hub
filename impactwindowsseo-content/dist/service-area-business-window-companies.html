@@ -1,0 +1,346 @@
+<style>
+article.iws-post{--ink:#0e1726;--muted:#5b6678;--line:#e3e8ef;--navy:#0b2545;--blue:#1565d8;--accent:#1565d8;--accent-ink:#ffffff;--gold:#c9a227;--soft:#f5f8fc;
+  max-width:760px;margin:0 auto;color:var(--ink);font-size:18px;line-height:1.7;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+article.iws-post *{box-sizing:border-box}
+article.iws-post p,article.iws-post li{color:var(--ink)}
+article.iws-post a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+article.iws-post a:hover{text-decoration-thickness:2px}
+.iws-progress{position:fixed;top:0;left:0;right:0;height:4px;z-index:9999;background:transparent;pointer-events:none}
+.iws-progress span{display:block;height:4px;background:var(--accent);transform:scaleX(0);transform-origin:0 50%}
+.iws-hero{padding:8px 0 28px;border-bottom:1px solid var(--line);margin-bottom:32px}
+.iws-kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:#e8f0fd;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+article.iws-post h1{font-size:clamp(32px,5vw,46px);line-height:1.12;letter-spacing:-.02em;margin:0 0 14px;color:var(--navy);font-weight:800}
+.iws-meta{color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 18px}
+article.iws-post h2{font-size:clamp(24px,3.4vw,30px);line-height:1.25;letter-spacing:-.01em;color:var(--navy);margin:48px 0 14px;font-weight:750;scroll-margin-top:80px}
+article.iws-post h2::before{content:"";display:block;width:44px;height:4px;border-radius:4px;background:var(--accent);margin-bottom:14px}
+article.iws-post h3{font-size:20px;color:var(--navy);margin:28px 0 8px}
+article.iws-post ul,article.iws-post ol{padding-left:1.3em}
+article.iws-post li{margin:6px 0}
+article.iws-post li::marker{color:var(--blue);font-weight:700}
+.iws-tldr{display:block;position:relative;background:var(--soft);border:1px solid #d6e3f7;border-radius:16px;padding:22px 24px 22px 26px;margin:28px 0;box-shadow:0 1px 0 rgba(14,23,38,.03),0 12px 32px -18px rgba(21,101,216,.35)}
+.iws-tldr::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:4px;background:var(--accent)}
+.iws-tldr strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.iws-toc{border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:8px 0 8px;background:#fff}
+.iws-toc b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.iws-toc ol{margin:0;padding-left:1.2em;display:grid;grid-template-columns:1fr 1fr;gap:2px 32px}
+.iws-toc li{font-size:15.5px;margin:4px 0}
+.iws-toc a{text-decoration:none}
+article.iws-post table{border-collapse:separate;border-spacing:0;width:100%;margin:24px 0;font-size:16px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+article.iws-post th{background:var(--navy);color:#fff;text-align:left;padding:12px 14px;font-weight:650}
+article.iws-post td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
+article.iws-post tr:nth-child(even) td{background:var(--soft)}
+.iws-figure{margin:28px 0}
+.iws-figure img{width:100%;height:auto;border-radius:16px;display:block;box-shadow:0 18px 40px -24px rgba(14,23,38,.45)}
+.iws-figure figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.iws-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:28px 0;background:#fff;box-shadow:0 24px 48px -30px rgba(14,23,38,.4)}
+.iws-card-top{height:96px;background:linear-gradient(135deg,#dfe9f8,#f6efe9)}
+.iws-card-body{padding:18px 22px 20px}
+.iws-card-name{font-size:22px;font-weight:750;color:var(--navy);margin:0}
+.iws-card-cat{color:var(--muted);font-size:15px;margin:2px 0 14px}
+.iws-card-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.iws-card-actions span{border:1px solid #c9d6ea;color:var(--blue);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.iws-card-rows{display:grid;gap:8px;font-size:15px}
+.iws-card-rows div{display:flex;gap:10px}
+.iws-card-rows i{font-style:normal;color:var(--muted);min-width:96px}
+.iws-card-note{font-size:13px;color:var(--muted);padding:10px 22px;border-top:1px solid var(--line);background:var(--soft)}
+.iws-steps{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:20px 24px;margin:28px 0}
+.iws-steps strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
+.iws-steps ol{margin:0}
+article.iws-post .iws-quote{margin:36px 0;padding:6px 0 6px 24px;border-left:5px solid var(--gold);font-size:clamp(21px,2.6vw,25px);line-height:1.45;font-weight:750;color:var(--navy)}
+article.iws-post .iws-takeaways{background:var(--navy);border-radius:18px;padding:24px 26px;margin:40px 0}
+article.iws-post .iws-takeaways strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+article.iws-post .iws-takeaways li{color:#eef3fa}
+article.iws-post .iws-takeaways li::marker{color:var(--gold)}
+article.iws-post .iws-author{font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:32px}
+.iws-faq{margin-top:48px}
+.iws-faq details{border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin:10px 0;background:#fff;transition:box-shadow .2s}
+.iws-faq details[open]{box-shadow:0 14px 30px -22px rgba(14,23,38,.45)}
+.iws-faq summary{cursor:pointer;list-style:none;font-weight:650;color:var(--navy);padding:14px 28px 14px 0;position:relative}
+.iws-faq summary::-webkit-details-marker{display:none}
+.iws-faq summary::after{content:"+";position:absolute;right:0;top:10px;font-size:24px;color:var(--blue);transition:transform .2s}
+.iws-faq details[open] summary::after{transform:rotate(45deg)}
+.iws-faq details p{margin:0 0 16px;color:var(--muted)}
+.iws-sources{font-size:15px;background:var(--soft);border-radius:14px;padding:16px 20px 16px 2.2em}
+article.iws-post .iws-cta{position:relative;overflow:hidden;display:block;background:var(--navy);color:#fff;padding:44px 32px;border-radius:22px;margin:56px 0 24px;text-align:center}
+article.iws-post .iws-cta::after{content:"";position:absolute;width:320px;height:320px;right:-120px;top:-140px;border-radius:50%;background:radial-gradient(circle,rgba(21,101,216,.55),transparent 70%);pointer-events:none}
+article.iws-post .iws-cta-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:0;max-width:560px;margin:0 auto}
+article.iws-post .iws-cta h2{color:#fff;margin:0 0 12px;text-align:center}
+article.iws-post .iws-cta h2::before{margin:0 auto 14px;background:#fff;opacity:.5}
+article.iws-post .iws-cta p{display:block;float:none;width:auto;margin:0 0 20px;color:#dbe6f5;text-align:center}
+article.iws-post .iws-cta-actions{display:flex;flex-direction:column;align-items:center;gap:12px;margin:4px 0 22px}
+article.iws-post .iws-cta a.iws-btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:15px 32px;border-radius:999px;font-weight:750;text-decoration:none;line-height:1.2;box-shadow:0 12px 26px -12px rgba(0,0,0,.6);transition:transform .2s,box-shadow .2s}
+article.iws-post .iws-cta a.iws-btn:hover{transform:translateY(-2px)}
+article.iws-post .iws-cta-or{color:#dbe6f5;font-size:16px}
+article.iws-post .iws-cta a.iws-tel{color:#fff;font-weight:700}
+article.iws-post .iws-cta-addr{font-size:14px;color:#a9bbd6;margin:0;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);width:100%}
+.iws-js .iws-reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.iws-js .iws-reveal.is-in{opacity:1;transform:none}
+@media (max-width:640px){article.iws-post{font-size:17px}.iws-toc ol{grid-template-columns:1fr}article.iws-post .iws-cta{padding:34px 20px}article.iws-post table{display:block;overflow-x:auto}}
+@media (prefers-reduced-motion:reduce){.iws-js .iws-reveal{opacity:1;transform:none;transition:none}.iws-progress{display:none}}
+</style>
+<article class="iws-post">
+<div class="iws-progress" aria-hidden="true"><span></span></div>
+<header class="iws-hero">
+<span class="iws-kicker">Google Business Profile</span>
+<h1>Service Areas on Google: A Setup Guide for Window Installers</h1>
+<div class="iws-meta"><span>By Impact Windows SEO</span><span>Updated December 16, 2026</span><span>5 min read</span></div>
+</header>
+<p>Most window and door installers never sell from a showroom. The estimator drives to the house, the crew drives to the house, and the office is a desk where nobody walks in. Yet plenty of these companies still show a street address on Google, or list towns they would never send a truck to.</p>
+<p>Google has specific rules for this. Get them right and your profile tells homeowners, accurately, where you work. Get them wrong and you can end up with a profile that does not match how Google expects a business like yours to be set up. Semrush's US data from November 2026 shows about 90 searches a month for "service area business google," so owners are asking.</p>
+<aside class="iws-steps"><strong>Quick steps</strong>
+<ol>
+<li>Decide your type: do customers come to a staffed address, or do you go to them?</li>
+<li>If nobody is served at your address, remove it from your profile.</li>
+<li>Add up to 20 service areas by city, postal code, or other area.</li>
+<li>Keep the overall area to about 2 hours of driving from where you are based.</li>
+<li>Match your website's service area page to the same list.</li>
+</ol></aside>
+
+<nav class="iws-toc" aria-label="In this guide"><b>In this guide</b><ol><li><a href="#what-is-a-service-area-business-on-google">What is a service-area business on Google?</a></li><li><a href="#should-a-window-company-hide-its-address">Should a window company hide its address?</a></li><li><a href="#what-addresses-does-google-not-accept">What addresses does Google not accept?</a></li><li><a href="#how-many-service-areas-can-you-add">How many service areas can you add?</a></li><li><a href="#does-your-service-area-change-where-you-rank">Does your service area change where you rank?</a></li><li><a href="#how-to-set-or-edit-your-service-areas">How to set or edit your service areas</a></li><li><a href="#what-about-more-than-one-location">What about more than one location?</a></li><li><a href="#make-your-website-match">Make your website match</a></li></ol></nav>
+<section class="iws-reveal">
+<h2 id="what-is-a-service-area-business-on-google">What is a service-area business on Google?</h2>
+<p>Google Business Profile Help defines two setups that fit most window companies:</p>
+<ul>
+<li><strong>Service-area business:</strong> "A business that visits or delivers to customers directly but doesn't serve customers at their business address."</li>
+<li><strong>Hybrid business:</strong> "A business that serves customers at its business address but also directly visits or delivers to them."</li>
+</ul>
+<p>An installer that works from a home office or a warehouse with no customer area is usually the first kind. A company with a staffed showroom where homeowners come to see samples, and that also installs at homes, is usually the second.</p>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDc2MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNzYwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogZGVjaXNpb24gZmxvdy4gSWYgY3VzdG9tZXJzIGNvbWUgdG8gYSBzdGFmZmVkIGFkZHJlc3MsIHNldCB1cCBhIGh5YnJpZCBwcm9maWxlIHdpdGggYWRkcmVzcyBhbmQgc2VydmljZSBhcmVhcy4gSWYgbm90LCByZW1vdmUgdGhlIGFkZHJlc3MgYW5kIGxpc3Qgc2VydmljZSBhcmVhcy4gUC5PLiBib3hlcyBhbmQgdW5zdGFmZmVkIHZpcnR1YWwgb2ZmaWNlcyBhcmUgbm90IGVsaWdpYmxlLiIgZm9udC1mYW1pbHk9IkludGVyLCAnU2Vnb2UgVUknLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiPgo8dGl0bGU+SWxsdXN0cmF0aW9uOiBkZWNpc2lvbiBmbG93LiBJZiBjdXN0b21lcnMgY29tZSB0byBhIHN0YWZmZWQgYWRkcmVzcywgc2V0IHVwIGEgaHlicmlkIHByb2ZpbGUgd2l0aCBhZGRyZXNzIGFuZCBzZXJ2aWNlIGFyZWFzLiBJZiBub3QsIHJlbW92ZSB0aGUgYWRkcmVzcyBhbmQgbGlzdCBzZXJ2aWNlIGFyZWFzLiBQLk8uIGJveGVzIGFuZCB1bnN0YWZmZWQgdmlydHVhbCBvZmZpY2VzIGFyZSBub3QgZWxpZ2libGUuPC90aXRsZT4KCjxkZWZzPjxtYXJrZXIgaWQ9ImFoIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG1hcmtlcldpZHRoPSI3IiBtYXJrZXJIZWlnaHQ9IjciIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAgMEwxMCA1TDAgMTB6IiBmaWxsPSIjMGIyNTQ1Ii8+PC9tYXJrZXI+PC9kZWZzPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI3NjAiIGZpbGw9IiNmZmZmZmYiLz4KPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iOCIgZmlsbD0iI2M5YTIyNyIvPgo8dGV4dCB4PSI2MCIgeT0iNzAiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNjOWEyMjciIGxldHRlci1zcGFjaW5nPSIyIj5ERUNJU0lPTiBHVUlERTwvdGV4dD4KPHRleHQgeD0iNjAiIHk9IjEwOCIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iIzBiMjU0NSI+V2hpY2ggcHJvZmlsZSB0eXBlIGZpdHMgeW91ciB3aW5kb3cgY29tcGFueT88L3RleHQ+CjxyZWN0IHg9IjMwMCIgeT0iMTUwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjExMCIgcng9IjE4IiBmaWxsPSIjMGIyNTQ1IiBzdHJva2U9IiMwYjI1NDUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYwMCIgeT0iMTk1IiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EbyBjdXN0b21lcnMgY29tZSB0byB5b3VyIGFkZHJlc3MsPC90ZXh0Pjx0ZXh0IHg9IjYwMCIgeT0iMjI5IiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5hbmQgaXMgaXQgc3RhZmZlZCBkdXJpbmcgeW91ciBzdGF0ZWQgaG91cnM/PC90ZXh0Pgo8cGF0aCBkPSJNNDIwIDI2MiBMMjUwIDM3MiIgc3Ryb2tlPSIjMGIyNTQ1IiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIG1hcmtlci1lbmQ9InVybCgjYWgpIi8+PHJlY3QgeD0iMjc1IiB5PSIzMDAiIHdpZHRoPSI3MCIgaGVpZ2h0PSIzMiIgcng9IjE2IiBmaWxsPSIjYzlhMjI3Ii8+PHRleHQgeD0iMzEwIiB5PSIzMjIiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPllFUzwvdGV4dD4KPHBhdGggZD0iTTc4MCAyNjIgTDk1MCAzNzIiIHN0cm9rZT0iIzBiMjU0NSIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBtYXJrZXItZW5kPSJ1cmwoI2FoKSIvPjxyZWN0IHg9Ijg1NSIgeT0iMzAwIiB3aWR0aD0iNzAiIGhlaWdodD0iMzIiIHJ4PSIxNiIgZmlsbD0iI2M5YTIyNyIvPjx0ZXh0IHg9Ijg5MCIgeT0iMzIyIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5OTzwvdGV4dD4KPHJlY3QgeD0iNjAiIHk9IjM4MCIgd2lkdGg9IjQ4MCIgaGVpZ2h0PSIxNzAiIHJ4PSIxOCIgZmlsbD0iI2Y1ZjhmYyIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMDAiIHk9IjQzOSIgZm9udC1zaXplPSIyNyIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SHlicmlkIGJ1c2luZXNzPC90ZXh0Pjx0ZXh0IHg9IjMwMCIgeT0iNDcyIiBmb250LXNpemU9IjIxIiBmb250LXdlaWdodD0iNTAwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TaG93IHlvdXIgYWRkcmVzczwvdGV4dD48dGV4dCB4PSIzMDAiIHk9IjUwNSIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+YW5kIGFkZCB5b3VyIHNlcnZpY2UgYXJlYXM8L3RleHQ+CjxyZWN0IHg9IjY2MCIgeT0iMzgwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjE3MCIgcng9IjE4IiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjkwMCIgeT0iNDM5IiBmb250LXNpemU9IjI3IiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TZXJ2aWNlLWFyZWEgYnVzaW5lc3M8L3RleHQ+PHRleHQgeD0iOTAwIiB5PSI0NzIiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI1MDAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJlbW92ZSB0aGUgYWRkcmVzczwvdGV4dD48dGV4dCB4PSI5MDAiIHk9IjUwNSIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9IjUwMCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+YW5kIGxpc3QgeW91ciBzZXJ2aWNlIGFyZWFzPC90ZXh0Pgo8cmVjdCB4PSI2MCIgeT0iNTkwIiB3aWR0aD0iMTA4MCIgaGVpZ2h0PSIxMTAiIHJ4PSIxOCIgZmlsbD0iI2Y2ZWNjOSIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iOTAiIHk9IjYzMiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iIzBiMjU0NSI+Tm90IGVsaWdpYmxlIGFzIGEgYnVzaW5lc3MgYWRkcmVzczo8L3RleHQ+Cjx0ZXh0IHg9IjkwIiB5PSI2NzAiIGZvbnQtc2l6ZT0iMTkiIGZpbGw9IiMwZTE3MjYiPlAuTy4gYm94ZXMsIHJlbW90ZSBtYWlsYm94ZXMsIGFuZCB2aXJ0dWFsIG9mZmljZXMgdGhhdCBhcmUgbm90IHN0YWZmZWQgZHVyaW5nIGJ1c2luZXNzIGhvdXJzLjwvdGV4dD4KPGc+PHJlY3QgeD0iMTAwMCIgeT0iNDYiIHdpZHRoPSIxNTAiIGhlaWdodD0iMjYiIHJ4PSIxMyIgZmlsbD0iIzBiMjU0NSIgb3BhY2l0eT0iLjkiLz48dGV4dCB4PSIxMDc1IiB5PSI2MyIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgbGV0dGVyLXNwYWNpbmc9IjEuMiI+SUxMVVNUUkFUSU9OPC90ZXh0PjwvZz4KPHRleHQgeD0iNjAiIHk9Ijc0MCIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzViNjY3OCI+QmFzZWQgb24gR29vZ2xlIEJ1c2luZXNzIFByb2ZpbGUgSGVscDogc2VydmljZSBhcmVhcyBhbmQgZ3VpZGVsaW5lcyBmb3IgcmVwcmVzZW50aW5nIHlvdXIgYnVzaW5lc3MsIGNoZWNrZWQgRGVjZW1iZXIgMTYsIDIwMjYuPC90ZXh0PgoKPC9zdmc+Cg==" alt="Illustration of a decision flow: if customers come to a staffed address, set up a hybrid profile that shows the address and lists service areas; if not, remove the address and list service areas. P.O. boxes, remote mailboxes and unstaffed virtual offices are not eligible." loading="lazy" decoding="async"><figcaption>Illustration: which profile type fits. Based on Google Business Profile Help, checked December 16, 2026.</figcaption></figure>
+
+</section>
+<section class="iws-reveal">
+<h2 id="should-a-window-company-hide-its-address">Should a window company hide its address?</h2>
+<p>If customers do not come to you, yes. Google's guidelines for representing your business say: "If you're a service-area business, you should hide your business address from customers." The service area help page puts it as an instruction: if you don't serve customers at your business address, remove your address from your Business Profile.</p>
+<p>If you do serve customers at your address, keep it. Google says hybrid businesses can show their storefront address and designate a service area, and that the location should be staffed by your team and able to receive customers during its stated hours. If you are changing from a storefront setup and still serve customers at your address, Google's advice is to enter both your address and your service area.</p>
+<p class="iws-quote"><strong>Your profile should describe how your business actually works. If no homeowner ever walks through your door, Google asks you not to show the door.</strong></p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="what-addresses-does-google-not-accept">What addresses does Google not accept?</h2>
+<p>Google's guidelines rule out a few setups that contractors sometimes try:</p>
+<ul>
+<li>"P.O. boxes or mailboxes located at remote locations aren't acceptable."</li>
+<li>A rented mailing address you do not operate from is not eligible for a Business Profile.</li>
+<li>Service-area businesses "can't list a 'virtual' office unless that office is staffed during business hours."</li>
+</ul>
+<p>Google also says it determines how best to display your business address, so what appears in Maps may not look exactly like what you typed.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="how-many-service-areas-can-you-add">How many service areas can you add?</h2>
+<p>Up to 20. Google's help page says you can specify them by city, postal code, or another type of area, and that you can't set your service area as a radius distance around your business.</p>
+<p>The same page sets an outer limit: the boundaries of your overall area shouldn't be more than about 2 hours of driving time from where your business is based. Google's guidelines add that for some businesses, larger service areas may be appropriate.</p>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDcyMCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNzIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogY2hlY2tsaXN0IG9mIEdvb2dsZSdzIHNlcnZpY2UgYXJlYSBydWxlcy4gVXAgdG8gMjAgc2VydmljZSBhcmVhczsgdXNlIGNpdGllcywgcG9zdGFsIGNvZGVzLCBvciBvdGhlciBhcmVhczsgbm8gcmFkaXVzOyBvdmVyYWxsIGFyZWEgYWJvdXQgMiBob3VycyBvZiBkcml2aW5nOyByZW1vdmUgdGhlIGFkZHJlc3MgaWYgY3VzdG9tZXJzIGFyZSBub3Qgc2VydmVkIHRoZXJlLiIgZm9udC1mYW1pbHk9IkludGVyLCAnU2Vnb2UgVUknLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiPgo8dGl0bGU+SWxsdXN0cmF0aW9uOiBjaGVja2xpc3Qgb2YgR29vZ2xlJ3Mgc2VydmljZSBhcmVhIHJ1bGVzLiBVcCB0byAyMCBzZXJ2aWNlIGFyZWFzOyB1c2UgY2l0aWVzLCBwb3N0YWwgY29kZXMsIG9yIG90aGVyIGFyZWFzOyBubyByYWRpdXM7IG92ZXJhbGwgYXJlYSBhYm91dCAyIGhvdXJzIG9mIGRyaXZpbmc7IHJlbW92ZSB0aGUgYWRkcmVzcyBpZiBjdXN0b21lcnMgYXJlIG5vdCBzZXJ2ZWQgdGhlcmUuPC90aXRsZT4KCjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjcyMCIgZmlsbD0iI2ZmZmZmZiIvPgo8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI4IiBmaWxsPSIjYzlhMjI3Ii8+Cjx0ZXh0IHg9IjYwIiB5PSI3MCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgbGV0dGVyLXNwYWNpbmc9IjIiPkNIRUNLTElTVDwvdGV4dD4KPHRleHQgeD0iNjAiIHk9IjExMCIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iIzBiMjU0NSI+R29vZ2xlJ3Mgc2VydmljZSBhcmVhIHJ1bGVzIGF0IGEgZ2xhbmNlPC90ZXh0Pgo8cmVjdCB4PSI2MCIgeT0iMTcwIiB3aWR0aD0iMTA4MCIgaGVpZ2h0PSI4NiIgcng9IjE2IiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiLz48Y2lyY2xlIGN4PSIxMTIiIGN5PSIyMTMiIHI9IjI0IiBmaWxsPSIjMGIyNTQ1Ii8+PHBhdGggZD0iTTEwMSAyMTMgbDggOCBsMTUgLTE2IiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNC41IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIxNjAiIHk9IjIwOCIgZm9udC1zaXplPSIyMyIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSI+VXAgdG8gMjAgc2VydmljZSBhcmVhczwvdGV4dD48dGV4dCB4PSIxNjAiIHk9IjIzOCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzViNjY3OCI+R29vZ2xlJ3MgbGltaXQgcGVyIHByb2ZpbGUuPC90ZXh0PjxyZWN0IHg9IjYwIiB5PSIyNzIiIHdpZHRoPSIxMDgwIiBoZWlnaHQ9Ijg2IiByeD0iMTYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2RmZTVlZSIvPjxjaXJjbGUgY3g9IjExMiIgY3k9IjMxNSIgcj0iMjQiIGZpbGw9IiMwYjI1NDUiLz48cGF0aCBkPSJNMTAxIDMxNSBsOCA4IGwxNSAtMTYiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSI0LjUiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjE2MCIgeT0iMzEwIiBmb250LXNpemU9IjIzIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1Ij5DaXRpZXMsIHBvc3RhbCBjb2Rlcywgb3Igb3RoZXIgYXJlYXM8L3RleHQ+PHRleHQgeD0iMTYwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiM1YjY2NzgiPlBpY2sgZnJvbSBuYW1lZCBwbGFjZXMsIG5vdCBhIGRyYXduIGNpcmNsZS48L3RleHQ+PHJlY3QgeD0iNjAiIHk9IjM3NCIgd2lkdGg9IjEwODAiIGhlaWdodD0iODYiIHJ4PSIxNiIgZmlsbD0iI2Y1ZjhmYyIgc3Ryb2tlPSIjZGZlNWVlIi8+PGNpcmNsZSBjeD0iMTEyIiBjeT0iNDE3IiByPSIyNCIgZmlsbD0iIzBiMjU0NSIvPjxwYXRoIGQ9Ik0xMDEgNDE3IGw4IDggbDE1IC0xNiIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iMTYwIiB5PSI0MTIiIGZvbnQtc2l6ZT0iMjMiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMwYjI1NDUiPk5vIHJhZGl1czwvdGV4dD48dGV4dCB4PSIxNjAiIHk9IjQ0MiIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzViNjY3OCI+WW91IGNhbid0IHNldCB0aGUgYXJlYSBhcyBhIGRpc3RhbmNlIGFyb3VuZCB5b3VyIGJ1c2luZXNzLjwvdGV4dD48cmVjdCB4PSI2MCIgeT0iNDc2IiB3aWR0aD0iMTA4MCIgaGVpZ2h0PSI4NiIgcng9IjE2IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNkZmU1ZWUiLz48Y2lyY2xlIGN4PSIxMTIiIGN5PSI1MTkiIHI9IjI0IiBmaWxsPSIjMGIyNTQ1Ii8+PHBhdGggZD0iTTEwMSA1MTkgbDggOCBsMTUgLTE2IiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNC41IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIxNjAiIHk9IjUxNCIgZm9udC1zaXplPSIyMyIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSI+QWJvdXQgMiBob3VycyBvZiBkcml2aW5nPC90ZXh0Pjx0ZXh0IHg9IjE2MCIgeT0iNTQ0IiBmb250LXNpemU9IjE4IiBmaWxsPSIjNWI2Njc4Ij5PdmVyYWxsIGJvdW5kYXJ5IGZyb20gd2hlcmUgeW91IGFyZSBiYXNlZC4gR29vZ2xlIHNheXMgbGFyZ2VyIGFyZWFzIG1heSBzdWl0IHNvbWUgYnVzaW5lc3Nlcy48L3RleHQ+PHJlY3QgeD0iNjAiIHk9IjU3OCIgd2lkdGg9IjEwODAiIGhlaWdodD0iODYiIHJ4PSIxNiIgZmlsbD0iI2Y1ZjhmYyIgc3Ryb2tlPSIjZGZlNWVlIi8+PGNpcmNsZSBjeD0iMTEyIiBjeT0iNjIxIiByPSIyNCIgZmlsbD0iIzBiMjU0NSIvPjxwYXRoIGQ9Ik0xMDEgNjIxIGw4IDggbDE1IC0xNiIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjQuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iMTYwIiB5PSI2MTYiIGZvbnQtc2l6ZT0iMjMiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMwYjI1NDUiPlJlbW92ZSB0aGUgYWRkcmVzcyBpZiBubyBvbmUgdmlzaXRzPC90ZXh0Pjx0ZXh0IHg9IjE2MCIgeT0iNjQ2IiBmb250LXNpemU9IjE4IiBmaWxsPSIjNWI2Njc4Ij5LZWVwIGl0IG9ubHkgaWYgY3VzdG9tZXJzIGFyZSBzZXJ2ZWQgdGhlcmUuPC90ZXh0Pgo8Zz48cmVjdCB4PSIxMDAwIiB5PSI0NiIgd2lkdGg9IjE1MCIgaGVpZ2h0PSIyNiIgcng9IjEzIiBmaWxsPSIjMGIyNTQ1IiBvcGFjaXR5PSIuOSIvPjx0ZXh0IHg9IjEwNzUiIHk9IjYzIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMS4yIj5JTExVU1RSQVRJT048L3RleHQ+PC9nPgo8dGV4dCB4PSI2MCIgeT0iNzAwIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNWI2Njc4Ij5Tb3VyY2U6IEdvb2dsZSBCdXNpbmVzcyBQcm9maWxlIEhlbHAsICJNYW5hZ2UgeW91ciBzZXJ2aWNlIGFyZWFzIGZvciBzZXJ2aWNlLWFyZWEgJmFtcDsgaHlicmlkIGJ1c2luZXNzZXMsIiBjaGVja2VkIERlY2VtYmVyIDE2LCAyMDI2LjwvdGV4dD4KCjwvc3ZnPgo=" alt="Illustration of a checklist of Google&#x27;s service area rules: up to 20 service areas, cities or postal codes or other areas, no radius, an overall area of about 2 hours of driving, and remove the address if customers are not served there." loading="lazy" decoding="async"><figcaption>Illustration: Google&#x27;s service area rules at a glance.</figcaption></figure>
+<p>Twenty is a ceiling, not a target. List the places where you actually install and would be glad to send a crew on a Monday morning. A list padded with towns you rarely serve tells homeowners something that is not true.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="does-your-service-area-change-where-you-rank">Does your service area change where you rank?</h2>
+<p>Google does not say it does. The service area help page says setting a service area "helps people find your Business Profile," and stops there.</p>
+<p>Google's page on local ranking says local results are mainly based on relevance, distance, and how well known a business is (the section is titled "Prominence"). It also says "There's no way to request or pay for a better local ranking on Google," and that businesses with complete and accurate info are more likely to show up in local search results. Treat your service area as part of that complete and accurate information, not as a ranking dial. Anyone who promises a ranking change from editing service areas is guessing.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="how-to-set-or-edit-your-service-areas">How to set or edit your service areas</h2>
+<p>Google's current steps, from Business Profile Help:</p>
+<ol>
+<li>Go to your Business Profile and select <strong>Edit profile</strong>, then <strong>Location</strong>.</li>
+<li>Next to "Service area," select <strong>Edit</strong>.</li>
+<li>Select a suggested area or type one in. To remove one, take it off the "Selected service areas" list.</li>
+<li>Select <strong>Save</strong>.</li>
+</ol>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDUyMCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogZml2ZSBzdGVwcyB0byBlZGl0IHNlcnZpY2UgYXJlYXMuIE9wZW4geW91ciBCdXNpbmVzcyBQcm9maWxlLCBzZWxlY3QgRWRpdCBwcm9maWxlLCBzZWxlY3QgTG9jYXRpb24sIHNlbGVjdCBFZGl0IG5leHQgdG8gU2VydmljZSBhcmVhLCBhZGQgb3IgcmVtb3ZlIGFyZWFzIGFuZCBzYXZlLiIgZm9udC1mYW1pbHk9IkludGVyLCAnU2Vnb2UgVUknLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiPgo8dGl0bGU+SWxsdXN0cmF0aW9uOiBmaXZlIHN0ZXBzIHRvIGVkaXQgc2VydmljZSBhcmVhcy4gT3BlbiB5b3VyIEJ1c2luZXNzIFByb2ZpbGUsIHNlbGVjdCBFZGl0IHByb2ZpbGUsIHNlbGVjdCBMb2NhdGlvbiwgc2VsZWN0IEVkaXQgbmV4dCB0byBTZXJ2aWNlIGFyZWEsIGFkZCBvciByZW1vdmUgYXJlYXMgYW5kIHNhdmUuPC90aXRsZT4KCjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjUyMCIgZmlsbD0iI2ZmZmZmZiIvPgo8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI4IiBmaWxsPSIjYzlhMjI3Ii8+Cjx0ZXh0IHg9IjYwIiB5PSI3MCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgbGV0dGVyLXNwYWNpbmc9IjIiPlNURVAgQlkgU1RFUDwvdGV4dD4KPHRleHQgeD0iNjAiIHk9IjExMCIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iIzBiMjU0NSI+SG93IHRvIGVkaXQgeW91ciBzZXJ2aWNlIGFyZWFzPC90ZXh0Pgo8cmVjdCB4PSI2MCIgeT0iMTkwIiB3aWR0aD0iMTkyIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjE1NiIgY3k9IjE5MCIgcj0iMzQiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHRleHQgeD0iMTU2IiB5PSIyMDEiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNjOWEyMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PHRleHQgeD0iMTU2IiB5PSIyODUiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiM1YjY2NzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk9wZW4geW91cjwvdGV4dD48dGV4dCB4PSIxNTYiIHk9IjMxNyIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QnVzaW5lc3MgUHJvZmlsZTwvdGV4dD48cGF0aCBkPSJNMjU4IDI5MCBsMTggMCIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjI4MiIgeT0iMTkwIiB3aWR0aD0iMTkyIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjM3OCIgY3k9IjE5MCIgcj0iMzQiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHRleHQgeD0iMzc4IiB5PSIyMDEiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNjOWEyMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI8L3RleHQ+PHRleHQgeD0iMzc4IiB5PSIyODUiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiM1YjY2NzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNlbGVjdDwvdGV4dD48dGV4dCB4PSIzNzgiIHk9IjMxNyIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RWRpdCBwcm9maWxlPC90ZXh0PjxwYXRoIGQ9Ik00ODAgMjkwIGwxOCAwIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iNTA0IiB5PSIxOTAiIHdpZHRoPSIxOTIiIGhlaWdodD0iMjAwIiByeD0iMjAiIGZpbGw9IiNmNWY4ZmMiIHN0cm9rZT0iI2RmZTVlZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iNjAwIiBjeT0iMTkwIiByPSIzNCIgZmlsbD0iIzBiMjU0NSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjUiLz48dGV4dCB4PSI2MDAiIHk9IjIwMSIgZm9udC1zaXplPSIzMCIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2M5YTIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MzwvdGV4dD48dGV4dCB4PSI2MDAiIHk9IjI4NSIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzViNjY3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U2VsZWN0PC90ZXh0Pjx0ZXh0IHg9IjYwMCIgeT0iMzE3IiBmb250LXNpemU9IjIxIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Mb2NhdGlvbjwvdGV4dD48cGF0aCBkPSJNNzAyIDI5MCBsMTggMCIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjcyNiIgeT0iMTkwIiB3aWR0aD0iMTkyIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjgyMiIgY3k9IjE5MCIgcj0iMzQiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHRleHQgeD0iODIyIiB5PSIyMDEiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNjOWEyMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQ8L3RleHQ+PHRleHQgeD0iODIyIiB5PSIyODUiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiM1YjY2NzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNlcnZpY2UgYXJlYTo8L3RleHQ+PHRleHQgeD0iODIyIiB5PSIzMTciIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnNlbGVjdCBFZGl0PC90ZXh0PjxwYXRoIGQ9Ik05MjQgMjkwIGwxOCAwIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iOTQ4IiB5PSIxOTAiIHdpZHRoPSIxOTIiIGhlaWdodD0iMjAwIiByeD0iMjAiIGZpbGw9IiNmNWY4ZmMiIHN0cm9rZT0iI2RmZTVlZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTA0NCIgY3k9IjE5MCIgcj0iMzQiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHRleHQgeD0iMTA0NCIgeT0iMjAxIiBmb250LXNpemU9IjMwIiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0Pjx0ZXh0IHg9IjEwNDQiIHk9IjI4NSIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzViNjY3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VXBkYXRlIGFyZWFzLDwvdGV4dD48dGV4dCB4PSIxMDQ0IiB5PSIzMTciIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnRoZW4gU2F2ZTwvdGV4dD4KPHRleHQgeD0iNjAiIHk9IjQ1MCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzBlMTcyNiI+TWVudSBuYW1lcyBjYW4gY2hhbmdlLiBJZiB5b3VycyBsb29rIGRpZmZlcmVudCwgZm9sbG93IHRoZSBjdXJyZW50IHN0ZXBzIGluIEdvb2dsZSBCdXNpbmVzcyBQcm9maWxlIEhlbHAuPC90ZXh0Pgo8Zz48cmVjdCB4PSIxMDAwIiB5PSI0NiIgd2lkdGg9IjE1MCIgaGVpZ2h0PSIyNiIgcng9IjEzIiBmaWxsPSIjMGIyNTQ1IiBvcGFjaXR5PSIuOSIvPjx0ZXh0IHg9IjEwNzUiIHk9IjYzIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMS4yIj5JTExVU1RSQVRJT048L3RleHQ+PC9nPgo8dGV4dCB4PSI2MCIgeT0iNDk1IiBmb250LXNpemU9IjE0IiBmaWxsPSIjNWI2Njc4Ij5TdGVwcyBmcm9tIEdvb2dsZSBCdXNpbmVzcyBQcm9maWxlIEhlbHAsIGNoZWNrZWQgRGVjZW1iZXIgMTYsIDIwMjYuIE5vdCBhIHNjcmVlbnNob3Qgb2YgR29vZ2xlLjwvdGV4dD4KCjwvc3ZnPgo=" alt="Illustration of five steps to edit service areas: open your Business Profile, select Edit profile, select Location, select Edit next to Service area, then add or remove areas and save." loading="lazy" decoding="async"><figcaption>Illustration of the editing steps. Not a screenshot of Google.</figcaption></figure>
+<p>Google changes its menus from time to time. If yours look different, follow the current help page linked in the sources below.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="what-about-more-than-one-location">What about more than one location?</h2>
+<p>Google's guidelines say a service-area business should have one profile for its central office or location, with a designated service area. If you run separate locations, each with its own staff, the guidelines allow one profile for each location. They also say: "Do not create more than one page for each location of your business."</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="make-your-website-match">Make your website match</h2>
+<p>Your profile and your website should tell the same story. If your profile lists eight service areas, your service-area page should list the same eight, and any city pages should cover cities from that list. Our guide to <a href="https://impactwindowsseo.com/city-pages-for-window-companies/">city pages for window companies</a> explains how to build those pages without copy-paste content.</p>
+<p>The service area is one field among many. For the rest of the profile, use our <a href="https://impactwindowsseo.com/google-business-profile-for-window-companies/">Google Business Profile checklist for window companies</a>, and once your details are right, start asking happy customers for reviews with <a href="https://impactwindowsseo.com/google-review-request-wording-window-companies/">wording that stays inside Google's rules</a>.</p>
+
+<aside class="iws-takeaways"><strong>Key takeaways</strong>
+<ul>
+<li>If customers do not come to your address, Google asks you to remove it and list service areas instead.</li>
+<li>Keep a showroom address only if it is staffed and able to receive customers during your stated hours.</li>
+<li>You can add up to 20 areas, by city, postal code, or other area. No radius.</li>
+<li>Keep the overall area to about 2 hours of driving from where you are based.</li>
+<li>P.O. boxes, remote mailboxes, and unstaffed virtual offices are not acceptable addresses.</li>
+<li>Google does not say service areas change rankings. Set them for accuracy.</li>
+</ul></aside>
+
+<p class="iws-author">Written by Impact Windows SEO, a Fort Lauderdale SEO agency for window and door companies and a sister company of RankLogic SEO. Google's rules quoted here were checked on December 16, 2026. Google updates its help pages, so check the current versions before making changes.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="sources">Sources</h2>
+<ul class="iws-sources">
+<li><a href="https://support.google.com/business/answer/9157481">Google Business Profile Help: Manage your service areas for service-area &amp; hybrid businesses</a></li>
+<li><a href="https://support.google.com/business/answer/3038177">Google Business Profile Help: Guidelines for representing your business on Google</a></li>
+<li><a href="https://support.google.com/business/answer/7091">Google Business Profile Help: Tips to improve your local ranking on Google</a></li>
+</ul></section>
+
+<section class="iws-faq iws-reveal">
+<h2 id="faq">Frequently asked questions</h2>
+<details open><summary>Should a window installer hide its address on Google?</summary>
+<p>If customers do not come to your address, yes. Google&#x27;s guidelines say a service-area business should hide its business address, and its help page says to remove the address if you do not serve customers there.</p></details>
+<details><summary>How many service areas can I add to my Google Business Profile?</summary>
+<p>Up to 20. You can add them by city, postal code, or another type of area, but not as a radius around your business.</p></details>
+<details><summary>How far can my service area reach?</summary>
+<p>Google says the boundaries of your overall area should not be more than about 2 hours of driving time from where your business is based, and that larger areas may be appropriate for some businesses.</p></details>
+<details><summary>Will adding more service areas help me rank in more cities?</summary>
+<p>Google does not say that. It says service areas help people find your profile, that local results are mainly based on relevance, distance, and prominence, and that you cannot pay for a better local ranking. List only areas you actually serve.</p></details>
+</section>
+<section class="iws-cta iws-reveal"><div class="iws-cta-inner">
+<h2>Want to see where your window company stands?</h2>
+<p>Request a free SEO audit. We review your Google Business Profile, your website, and your top local competitors, then send you a written report.</p>
+<div class="iws-cta-actions"><a class="iws-btn" href="https://impactwindowsseo.com/contact/">Request my free audit</a><span class="iws-cta-or">Or call <a class="iws-tel" href="tel:+19547066785">(954) 706-6785</a></span></div>
+<p class="iws-cta-addr">Impact Windows SEO &middot; 5840 Lakeshore Drive, Fort Lauderdale, FL 33312</p>
+</div></section>
+</article>
+<script>
+(function(){
+  var a=document.querySelector('article.iws-post'); if(!a) return;
+  a.classList.add('iws-js');
+  var items=a.querySelectorAll('.iws-reveal');
+  var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(still||!('IntersectionObserver' in window)){for(var i=0;i<items.length;i++){items[i].classList.add('is-in');}}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    for(var j=0;j<items.length;j++){io.observe(items[j]);}}
+  var bar=a.querySelector('.iws-progress span');
+  function prog(){if(!bar)return;var r=a.getBoundingClientRect();var h=r.height-window.innerHeight;var v=h>0?Math.min(1,Math.max(0,-r.top/h)):1;bar.style.transform='scaleX('+v+')';}
+  window.addEventListener('scroll',prog,{passive:true}); prog();
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://impactwindowsseo.com/#organization",
+      "name": "Impact Windows SEO",
+      "url": "https://impactwindowsseo.com/",
+      "telephone": "+1-954-706-6785",
+      "description": "SEO agency for impact window contractors and window and door installation companies.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5840 Lakeshore Drive",
+        "addressLocality": "Fort Lauderdale",
+        "addressRegion": "FL",
+        "postalCode": "33312",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "State",
+        "name": "Florida"
+      },
+      "knowsAbout": [
+        "Local SEO",
+        "Google Business Profile optimization",
+        "SEO for window and door contractors",
+        "Impact window marketing"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://impactwindowsseo.com/service-area-business-window-companies/#webpage",
+      "url": "https://impactwindowsseo.com/service-area-business-window-companies/",
+      "name": "Service Areas on Google: A Setup Guide for Window Installers",
+      "isPartOf": {
+        "@id": "https://impactwindowsseo.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://impactwindowsseo.com/service-area-business-window-companies/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://impactwindowsseo.com/service-area-business-window-companies/#article",
+      "mainEntityOfPage": {
+        "@id": "https://impactwindowsseo.com/service-area-business-window-companies/#webpage"
+      },
+      "headline": "Service Areas on Google: A Setup Guide for Window Installers",
+      "description": "Should your window company show its address or list service areas on Google? Google's own rules, the 20-area limit, the 2-hour guideline, and a setup checklist.",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "author": {
+        "@id": "https://impactwindowsseo.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://impactwindowsseo.com/#organization"
+      },
+      "inLanguage": "en-US",
+      "keywords": "service area business google, google business profile service area, hide address google business profile, hybrid business google"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://impactwindowsseo.com/service-area-business-window-companies/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://impactwindowsseo.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://impactwindowsseo.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Service Areas on Google: A Setup Guide for Window Installers",
+          "item": "https://impactwindowsseo.com/service-area-business-window-companies/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://impactwindowsseo.com/service-area-business-window-companies/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should a window installer hide its address on Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If customers do not come to your address, yes. Google's guidelines say a service-area business should hide its business address, and its help page says to remove the address if you do not serve customers there."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many service areas can I add to my Google Business Profile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Up to 20. You can add them by city, postal code, or another type of area, but not as a radius around your business."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far can my service area reach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google says the boundaries of your overall area should not be more than about 2 hours of driving time from where your business is based, and that larger areas may be appropriate for some businesses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will adding more service areas help me rank in more cities?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google does not say that. It says service areas help people find your profile, that local results are mainly based on relevance, distance, and prominence, and that you cannot pay for a better local ranking. List only areas you actually serve."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

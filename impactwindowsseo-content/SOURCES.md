@@ -218,3 +218,48 @@ Observation for the owner: build.py still emits FAQPage JSON-LD on every post. P
 ## Backlinks and outreach
 
 - Sortlist listing conditions (opened), Hotfrog add-business steps (opened), Brownbook (guides only, C), Hearth podcast page with guest email (opened). Details in day-04 packet and outreach file.
+
+---
+
+# Run 2026-12-16
+
+**Tools this run:** WebFetch (official Google help pages opened and quoted directly), WebSearch, direct page reads. **Semrush was not available**, so no new demand data was pulled. **Note:** the run prompt names two Dec 16 posts ("Google Business Profile Photos: A Shot List..." and "Search Console for Contractors...") as style models. Neither exists in `posts.py` or on any branch of this repo, so the latest posts were used as the model and both topics were avoided.
+
+## Demand (A, from an earlier session)
+
+| Phrase | Volume | CPC | KD | Pulled |
+|---|---|---|---|---|
+| service area business google | 90 | $11.76 | 40 | Semrush US, 2026-11-12 (not re-checked today) |
+
+## New post (`service-area-business-window-companies`)
+
+All rows below: official Google page opened and quoted today (stronger than C; not A because it is not tool data).
+
+| Claim | Source | Status |
+|---|---|---|
+| Definitions of service-area business and hybrid business (quoted) | support.google.com/business/answer/9157481 | Opened, quoted |
+| Up to 20 service areas; by city, postal code, or other type of area; no radius | same | Opened |
+| Overall area shouldn't be more than about 2 hours of driving from where the business is based | same, and answer/3038177 | Opened, quoted |
+| Larger service areas may be appropriate for some businesses | answer/3038177 | Opened, quoted |
+| If you don't serve customers at your address, remove it; if you do, enter both address and service area | answer/9157481 | Opened |
+| "If you're a service-area business, you should hide your business address from customers." | answer/3038177 | Opened, quoted |
+| Hybrid businesses can show storefront address and designate a service area; location should be staffed and able to receive customers during stated hours | answer/3038177 | Opened, quoted |
+| P.O. boxes or remote mailboxes not acceptable; rented mailing address you don't operate from not eligible; SAB can't list virtual office unless staffed | answer/3038177 | Opened, quoted |
+| Google determines how best to display the address | answer/3038177 | Opened, quoted |
+| One profile for the central office or location with a designated service area; "you're allowed one profile for each location"; "Do not create more than one page for each location of your business" | answer/3038177 | Opened, quoted. \* The exact conditions for multiple service-area locations (separate staff and service areas) came from a page summary; a person should reread that paragraph. |
+| Edit steps: Edit profile, Location, Edit next to Service area, add/remove, Save | answer/9157481 | Opened. Menus change. |
+| Service area "helps people find your Business Profile"; page does not say it affects ranking | answer/9157481 | Opened |
+| Local results "mainly based on relevance, distance, and popularity" (sentence); section heading "Prominence"; "There's no way to request or pay for a better local ranking"; complete, accurate info more likely to show | support.google.com/business/answer/7091 | Opened, quoted. The post avoids the popularity/prominence wording clash by describing the third factor and naming the heading. |
+
+Left out: any claim that service areas affect ranking, any claim about verification method for service-area businesses, and third-party advice on how many areas to list. None was on an official page read today.
+
+## Graphics
+
+`images/make_service_area_graphics.py` generates 4 original illustrations (featured PNG + SVG, and 3 in-body SVGs inlined by build.py as data URIs). Every fact on them is from the table above. Each is labeled "Illustration". No Google logo, screenshot, rating, or review.
+
+## Backlinks (day-05 packet)
+
+- Techreviewer: why-get-listed page opened (free profile, 4 steps, analyst review 3-5 business days).
+- Semrush Agency Partners: semrush.com/kb/1078 opened ($90/month Lead Generation add-on).
+- Bark: bark.com category page opened (SEO Specialists category exists); cost and credit model from Bark help center via search summary (C). Help pages blocked direct reads.
+- TechBehemoths, Alignable, Agency Vista, Builders Association of South Florida: considered; official pages blocked or details not confirmed. Not used.

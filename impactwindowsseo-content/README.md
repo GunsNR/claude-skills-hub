@@ -1,6 +1,6 @@
 # Impact Windows SEO: blog drafts and schema
 
-Thirteen posts for impactwindowsseo.com, written for window and door companies, each with BlogPosting, WebPage, BreadcrumbList, FAQPage, and ProfessionalService JSON-LD.
+Fourteen posts for impactwindowsseo.com, written for window and door companies, each with BlogPosting, WebPage, BreadcrumbList, FAQPage, and ProfessionalService JSON-LD.
 
 **Nothing here is published.** Some posts exist as WordPress drafts (see `publish-log.csv`); none are live. A person must review and publish each draft.
 
@@ -27,6 +27,7 @@ Thirteen posts for impactwindowsseo.com, written for window and door companies, 
 | `city-pages-for-window-companies.html` | location pages seo | 480 | 21 | Day 3*** |
 | `call-tracking-for-window-companies.html` | call tracking numbers | 390 | 21 | Day 3*** |
 | `faq-schema-for-contractors.html` | faq schema | 2,400 | 22 | Run 2026-11-12 (2)*** |
+| `service-area-business-window-companies.html` | service area business google | 90 | 40 | Run 2026-12-16*** |
 | `schema-sitewide.json` | Organization + WebSite for the homepage | n/a | n/a | |
 
 *Semrush US database, 2026-10-08, monthly estimates.
@@ -87,6 +88,15 @@ SSH to Cloudways is a different path and may not work through the environment's 
 - Drafts alone will not close the gap with competitors that have thousands of linking domains. See `LINK-GAP.md`.
 
 ## Daily run log
+
+**2026-12-16 (manual run of the Tue/Thu routine).** 1 new post, 3 backlink targets. Nothing published or submitted.
+- New: `service-area-business-window-companies` (about 1,200 words): quick-steps box, pull quote, navy Key takeaways box, author line, 4 FAQs, links to 3 earlier posts (one of them published). Every Google fact was quoted from Google's own help pages opened today.
+- Graphics: 1 featured image (`images/service-area-featured.png`, 1200x630, upload as the WordPress featured image) and 3 in-body illustrations, inlined by `build.py` so the pasted HTML needs no uploads. `build.py` now also fails if a post image lacks alt text or an "illustration" label, and has styles for `.iws-steps`, `.iws-quote`, `.iws-takeaways`, `.iws-author` (gold `--gold:#c9a227`).
+- Semrush not available: demand figure reused from 2026-11-12.
+- WordPress: `IWS_WP_URL`, `IWS_WP_USER`, `IWS_WP_APP_PASSWORD` all missing in this environment. No draft created.
+- Google Drive tools not available: digest NOT sent. It is in `digests/2026-12-16.txt`.
+- The two "Dec 16" model posts named in the routine prompt are not in this repo on any branch.
+- Backlinks: `../impactwindowsseo-backlinks/daily/day-05-2026-12-16.md`.
 
 **2026-11-12 (second run, unattended).** 1 new post (draft), 1 refresh (draft), 3 backlink targets, 1 outreach draft, 1 GBP post saved. Nothing published live.
 - New: `faq-schema-for-contractors` as WordPress draft 1023. It passed every content gate, but its internal links point to posts that are not live in WordPress, so it was held as a draft. No post on the site is live yet.

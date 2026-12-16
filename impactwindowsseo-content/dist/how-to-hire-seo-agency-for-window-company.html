@@ -1,5 +1,5 @@
 <style>
-article.iws-post{--ink:#0e1726;--muted:#5b6678;--line:#e3e8ef;--navy:#0b2545;--blue:#1565d8;--accent:#1565d8;--accent-ink:#ffffff;--soft:#f5f8fc;
+article.iws-post{--ink:#0e1726;--muted:#5b6678;--line:#e3e8ef;--navy:#0b2545;--blue:#1565d8;--accent:#1565d8;--accent-ink:#ffffff;--gold:#c9a227;--soft:#f5f8fc;
   max-width:760px;margin:0 auto;color:var(--ink);font-size:18px;line-height:1.7;
   font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 article.iws-post *{box-sizing:border-box}
@@ -44,6 +44,15 @@ article.iws-post tr:nth-child(even) td{background:var(--soft)}
 .iws-card-rows div{display:flex;gap:10px}
 .iws-card-rows i{font-style:normal;color:var(--muted);min-width:96px}
 .iws-card-note{font-size:13px;color:var(--muted);padding:10px 22px;border-top:1px solid var(--line);background:var(--soft)}
+.iws-steps{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:20px 24px;margin:28px 0}
+.iws-steps strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
+.iws-steps ol{margin:0}
+article.iws-post .iws-quote{margin:36px 0;padding:6px 0 6px 24px;border-left:5px solid var(--gold);font-size:clamp(21px,2.6vw,25px);line-height:1.45;font-weight:750;color:var(--navy)}
+article.iws-post .iws-takeaways{background:var(--navy);border-radius:18px;padding:24px 26px;margin:40px 0}
+article.iws-post .iws-takeaways strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+article.iws-post .iws-takeaways li{color:#eef3fa}
+article.iws-post .iws-takeaways li::marker{color:var(--gold)}
+article.iws-post .iws-author{font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:32px}
 .iws-faq{margin-top:48px}
 .iws-faq details{border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin:10px 0;background:#fff;transition:box-shadow .2s}
 .iws-faq details[open]{box-shadow:0 14px 30px -22px rgba(14,23,38,.45)}
