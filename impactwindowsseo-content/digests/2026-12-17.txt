@@ -1,0 +1,250 @@
+IMPACT WINDOWS SEO: DAILY CONTENT, 2026-12-17
+
+Drafts and prepared packets only. Nothing here is published or submitted unless a line says so.
+Starred (*) facts in SOURCES.md (repo: impactwindowsseo-content) need a human check before publishing.
+
+============================================================
+PART 1: NEW BLOG POSTS
+============================================================
+
+TITLE: Core Web Vitals for Window Companies: Find and Fix Slow Pages
+SLUG: core-web-vitals-window-company-websites
+META DESCRIPTION: What Google's Core Web Vitals report says about your window company website, the thresholds that count as good, and a simple loop for fixing slow pages.
+PRIMARY KEYWORD: core web vitals
+WORDPRESS DRAFT: not created yet
+FEATURED IMAGE: images/core-web-vitals-featured.png (in impactwindowsseo-content/)
+
+Picture a homeowner on the driveway, phone in hand, looking up impact windows after a storm warning. Your page starts loading. The big project photo arrives late, the text jumps down just as they reach for the call button, and they tap a gallery thumbnail instead. Nothing broke, exactly. The page was just slow and shifty at the moment it mattered.
+
+Google measures that experience with three numbers called Core Web Vitals. They are free to check, and Search Console already groups the trouble spots for you. This guide shows a window or door company owner how to read them and what usually needs fixing.
+
+Quick steps
+
+- Open the Core Web Vitals report in Search Console and start with mobile.
+
+- Pick the page group with the worst status.
+
+- Test one example URL from that group in PageSpeed Insights.
+
+- Fix the usual causes: oversized or late-loading images, images without set dimensions, long script tasks.
+
+- Click Start tracking in the report and give it the 28-day window.
+
+## What are Core Web Vitals?
+
+Google's Search Central documentation names three metrics:
+
+- Largest Contentful Paint (LCP) measures loading performance. Google says to "strive to have LCP occur within the first 2.5 seconds of the page starting to load."
+
+- Interaction to Next Paint (INP) measures responsiveness, meaning how quickly the page reacts when someone taps or clicks. Google's target is "an INP of less than 200 milliseconds." INP became a stable Core Web Vital in 2024.
+
+- Cumulative Layout Shift (CLS) measures visual stability, meaning how much the page jumps around while it loads. The target is "a CLS score of less than 0.1."
+
+Google's web.dev guidance says the number to judge is the 75th percentile of page loads, split across mobile and desktop. In plain terms, most of your visits, not just your best one, should hit the target.
+
+[Graphic 1: Illustration of a table of Core Web Vitals thresholds: LCP good at 2.5 seconds or less and poor over 4 seconds; INP good at 200 milliseconds or less and poor over 500 milliseconds; CLS good at 0.1 or less and poor over 0.25.]
+
+## Do Core Web Vitals affect rankings?
+
+They count, but they are not the whole story. Google's page experience documentation says "Core Web Vitals are used by our ranking systems." The same page also says good results in reports do not guarantee top rankings, and that "Google Search always seeks to show the most relevant content, even if the page experience is sub-par."
+
+A fast page with thin content will not beat a genuinely useful page. Speed is how you stop losing the homeowner you already earned.
+
+So treat Core Web Vitals as part of a sound website, alongside clear service pages and an accurate business profile. Nobody can honestly promise a ranking change from a speed fix.
+
+## Where to find your numbers
+
+There are two free places to look, and they answer different questions.
+
+### Search Console: which pages have a problem
+
+The Core Web Vitals report in Search Console uses real-visitor data from the Chrome UX Report. It groups URLs "into pages that have a similar user experience" and labels each group Good, Need improvement, or Poor, separately for mobile and desktop. A group takes the status of its worst metric, so good INP does not cancel out poor CLS.
+
+If your site is new or gets little traffic, the report may say "No data available." Google says a URL group needs enough data to appear, and URLs without it are left out. That is common for small contractor sites and does not mean anything is wrong.
+
+### PageSpeed Insights: why one page is slow
+
+PageSpeed Insights shows two kinds of data. Field data is real-user data from the Chrome UX Report over the previous 28-day collection period. Lab data comes from Lighthouse, which tests the page in a simulated environment and produces the familiar score: 90 or above is good, 50 to 89 needs improvement, below 50 is poor.
+
+[Graphic 2: Illustration comparing field data, which comes from real Chrome visitors over the previous 28 days and is judged at the 75th percentile, with lab data, which comes from one simulated Lighthouse test and produces the 0 to 100 score.]
+
+The pass or fail line at the top ("Core Web Vitals assessment") comes from real visits: a page passes when the 75th percentile of all three metrics is good. If a single page lacks enough visits, PageSpeed Insights falls back to data for your whole site, or shows no real-user data at all. Use the lab score to find what to fix, and the field data to judge whether visitors actually feel the difference.
+
+## The usual suspects on a window company site
+
+Window and door sites lean heavily on photos: before and after shots, product close-ups, project galleries. That makes images the first place to look.
+
+- Images without dimensions. Google's web.dev guide on layout shifts lists "images without dimensions" as a common cause of poor CLS. Its advice: "Always include width and height size attributes on your images and video elements," or reserve the space with CSS such as aspect-ratio.
+
+- Embeds and ads without reserved space. The same guide lists ads, embeds, and iframes without dimensions, which covers things like an embedded map or a video added to a page. Web fonts are on the list too.
+
+- The hero photo loading lazily. Lazy loading is useful further down a gallery, but web.dev's research on LCP suggests avoiding lazy loading for images that are above the fold. Your top project photo should load right away.
+
+- Long script tasks. For INP, web.dev explains that script work can create long tasks on the main thread that delay a page's response to a tap. Its general advice for interaction code is to "do as little work as possible." Review chat widgets, sliders, and plugins you no longer use with your web developer.
+
+None of these require a new website. Most are settings in your theme, image plugin, or page builder, and a developer can confirm which apply to your pages.
+
+## Check that the fix worked
+
+Once a fix is live, go back to the issue in the Core Web Vitals report and select Start tracking. Google describes this as starting "a 28-day monitoring session," and says that if the issue does not appear in any URLs during that window, it is considered fixed. Google also notes that starting tracking "does not trigger re-indexing or any other active behavior." It only watches. If the issue is still there, fix what is left and start a new validation.
+
+[Graphic 3: Illustration of a five-step repair loop: open the Core Web Vitals report, pick the worst page group, test an example URL in PageSpeed Insights, fix images, layout shifts and long script tasks, then click Start tracking for 28-day monitoring.]
+
+Google changes its menus from time to time. If the button names look different, follow the current Search Console Help page linked below.
+
+## Where speed fits in the bigger picture
+
+A fast page helps the visitor you already have. Getting more of them takes the basics covered in our guide to SEO for window companies, and if you are building location pages, check them against our advice on city pages without duplicate content. Once the site is in good shape, keep fresh proof coming with review requests that stay inside Google's rules.
+
+Key takeaways
+
+- Core Web Vitals are three numbers: LCP for loading, INP for responsiveness, CLS for visual stability.
+
+- Good means LCP within 2.5 seconds, INP under 200 milliseconds, and CLS under 0.1, at the 75th percentile of visits.
+
+- Google uses Core Web Vitals in ranking, but relevance comes first and good scores guarantee nothing.
+
+- Search Console shows which page groups struggle; PageSpeed Insights helps explain why one page is slow.
+
+- On photo-heavy contractor sites, start with image dimensions and a hero image that loads right away.
+
+- After a fix, Start tracking runs a 28-day check. It does not trigger re-indexing.
+
+Written by Impact Windows SEO, a Fort Lauderdale SEO agency for window and door companies and a sister company of RankLogic SEO. Google's guidance quoted here was checked on December 17, 2026. Google updates its documentation, so check the current versions before making changes.
+
+## Sources
+
+- Google Search Central: Understanding Core Web Vitals and Google search results
+
+- Google Search Central: Understanding page experience in Google Search results
+
+- Search Console Help: Core Web Vitals report
+
+- About PageSpeed Insights
+
+- web.dev: Web Vitals
+
+- web.dev: Optimize Cumulative Layout Shift
+
+- web.dev: The performance effects of too much lazy loading
+
+- web.dev: Optimize Interaction to Next Paint
+
+## Frequently asked questions
+
+Q: What is a good Core Web Vitals score?
+A: Google's targets are LCP within 2.5 seconds, INP under 200 milliseconds, and CLS under 0.1. Google's web.dev guidance says to measure them at the 75th percentile of page loads, separately for mobile and desktop.
+
+Q: Do Core Web Vitals affect Google rankings?
+A: Google says Core Web Vitals are used by its ranking systems, but also that good scores do not guarantee top rankings and that it always seeks to show the most relevant content, even when page experience is weaker.
+
+Q: Why does Search Console say no data available for my site?
+A: The report uses real-visitor data from the Chrome UX Report. If a site is new or a group of pages does not have enough visits, Google leaves those URLs out of the report.
+
+Q: How long does Search Console take to confirm a fix?
+A: Selecting Start tracking begins a 28-day monitoring session. If the issue does not appear in any URLs during that window, Google considers it fixed. Starting tracking does not trigger re-indexing.
+
+------------------------------------------------------------
+
+============================================================
+PART 2: BACKLINK TARGETS (prepared, not submitted)
+============================================================
+
+Backlink batch: Day 7 (2026-12-17)
+
+Status: prepared, not submitted. Nothing below is live. No account was created and no form was submitted. This packet does not repeat any earlier target (see ../backlink-log.csv, plus BBB Southeast Florida, UpCity, Greater Fort Lauderdale Alliance, FGIA and the Focus Digital list).
+
+Use the exact text in ../business-profile.txt on every form.
+
+How these were checked. WebFetch reads of each official page (marked "opened") and WebSearch, 2026-12-17. Anything that rests only on a search summary is marked "not confirmed on the official page."
+
+Read this first. One of these is an agency profile (G2). The other two are journalist-request services: you answer reporters' questions, and a reporter may or may not quote you or link to you. That is the "reporter requests" idea in ../../impactwindowsseo-content/LINK-GAP.md. Nothing here buys a link, and no link is promised. Answer only questions you can answer honestly from real experience.
+
+| # | Target | Cost | Acceptance | Why this one |
+|---|---|---|---|---|
+| 1 | G2 (Services profile) | Free plan exists (opened, G2 legal page); paid tiers not priced on the page | "Claim your profile" form (opened); verification not described | Large B2B marketplace that lists service providers, not only software |
+| 2 | Qwoted | Free "Basic" plan; Pro $149.99/month or $1,188/year (opened) | Free sign-up; verification steps not confirmed | Reporters post source requests; a fit for a niche expert voice on window and door marketing |
+| 3 | Featured.com | Free plan, "No credit card required"; paid from $29/month billed annually (opened) | Sign-up at /signup (opened); individual verification not described | Expert-quote platform; second channel for the same reporter-request approach |
+
+---
+
+1. G2 (Services profile)
+
+- Start: sell.g2.com/g2-for-services, "Claim your profile" (opened), which goes to sell.g2.com/claim-your-profile.
+- Confirmed on G2's "Free Plan for the G2 Profile" service description (opened, legal.g2.com): a profile may represent "a current business-to-business software, service, or open-sourced project." The free plan includes "Two profile Admins," use of awarded G2 Badges, and lead collection of "one per month for G2 Services Profile."
+- Review rules on the same page (opened): no automated, fraudulent or invalid reviews; do not solicit only reviewers expected to be positive or discourage negative ones; any reviewer incentive must be disclosed to G2 and cannot depend on what the review says. These match Google's and the FTC's direction already covered in our review posts.
+- Not confirmed: whether there is a specific "SEO services" category; how G2 verifies a new services company; whether the profile's website link is followed. A search summary says service providers need at least 10 client reviews to appear on a G2 Grid; not confirmed on an official page, and not needed for a basic profile.
+- Do not: buy a paid tier as part of this task, or ask anyone for a review who was not a real client.
+
+2. Qwoted
+
+- Start: qwoted.com, "Get Started Free" (opened, pricing page).
+- Confirmed on the pricing page (opened): free "Basic" plan with "2 pitches/month," a "2 hour pitch delivery delay," "Appear in reporter's expert database," "Daily opportunities email" and "Real-time alerts." Pro is "$149.99/mo" or "$1,188.00/yr" with "35 pitches/month."
+- From Qwoted's help center (search summaries): reporters post Source Requests; experts browse them and pitch; a complete, focused profile improves matching. Sending a high volume of requests quickly can trigger spam protection.
+- Not confirmed: how Qwoted verifies experts; whether published articles link to the source.
+- Profile tip: describe the expertise narrowly and truthfully, for example local SEO for window and door installers in South Florida. Do not list clients, results, or credentials that are not real.
+
+3. Featured.com
+
+- Start: featured.com, "Try Featured free," which goes to /signup (opened, pricing page).
+- Confirmed on the pricing page (opened): "Free" plan, "Free forever," "No credit card required," with a daily allowance suited to exploring "2–3 media opportunities per week." Lite is $29/month billed annually ($348/year) or $39/month; higher tiers cost more.
+- Not confirmed: identity or expertise verification for individual plans (the page mentions "domain verification" only as a Team feature); whether answers that get published include a link.
+- Note: Qwoted and Featured.com do the same job. If time is short, start with one and see which sends more relevant questions.
+
+---
+
+Considered and not used today
+
+- Expertise.com. Its selection process is research-led; search summaries of its own pages say review requests are currently limited to Legal and Home Improvement categories, and no free way for an SEO agency to apply was found.
+- Agency Spotter. Pricing page returned 403. Still unclear whether a free agency listing exists (third time unresolved; drop it unless the owner knows otherwise).
+- Window & Door Dealers Alliance. No first-party information on associate or supplier membership or dues found.
+
+After you submit
+
+| # | Target | Date submitted | Status | Live URL |
+|---|---|---|---|---|
+| 1 | G2 (Services profile) | | prepared, not submitted | |
+| 2 | Qwoted | | prepared, not submitted | |
+| 3 | Featured.com | | prepared, not submitted | |
+
+Sources (2026-12-17)
+
+- G2: legal.g2.com/g2-profile-free-service-description (opened); sell.g2.com/g2-for-services (opened); 10-review Grid minimum via search summary only.
+- Qwoted: qwoted.com/pricing (opened); intercom.help/qwoted articles via search.
+- Featured.com: featured.com/pricing (opened).
+- Expertise.com: expertise.com/our-selection-process and gappsy.com via search.
+- Agency Spotter: agencyspotter.com/pricing returned 403.
+
+
+============================================================
+BUSINESS DETAILS TO USE ON EVERY FORM
+============================================================
+
+IMPACT WINDOWS SEO: MASTER NAP PROFILE
+Use this EXACT data on every directory. Keep it identical everywhere.
+========================================================================
+
+BUSINESS NAME:      Impact Windows SEO
+PHONE:              (954) 706-6785
+ADDRESS:            5840 Lakeshore Drive, Fort Lauderdale, FL 33312
+WEBSITE:            https://impactwindowsseo.com
+EMAIL:              [enter your business email]
+HOURS:              [NOT PROVIDED. Enter real hours or leave blank.]
+CATEGORY:           SEO Agency. (Pick the closest option from each platform's own category list.)
+
+Only facts you gave me are used below. No guarantees, no exclusivity claims, no
+performance promises, no list of cities served. Add anything else only if it is true.
+
+DESCRIPTION: SHORT (about 35 words)
+Impact Windows SEO is a Fort Lauderdale, Florida SEO agency for impact window
+contractors and window and door installation companies. It is a sister company of
+RankLogic SEO.
+
+DESCRIPTION: MEDIUM (about 50 words)
+Impact Windows SEO is an SEO agency based in Fort Lauderdale, Florida. We work with
+impact window contractors and window and door installation companies on local search
+engine optimization, including Google Business Profile, website pages, and reviews.
+It is a sister company of RankLogic SEO.
+
+[CONFIRM] The medium description names three services (Google Business Profile,
+website pages, reviews). You did not list services, so delete any that do not apply.

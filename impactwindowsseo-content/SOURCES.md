@@ -278,3 +278,54 @@ A second run of the routine fired by hand at the same time as the run above. It 
 | ChamberofCommerce.com | Basic listing free; premium from $179/year | third-party reviews via search | C * |
 | BrightLocal Agency Directory | **Retired** per BrightLocal page in search results. Not used. | WebSearch; claim page returned 404 | C |
 | Agency Vista, Agency Spotter | Free listing terms conflict across sources. Not used. | WebSearch | C |
+
+---
+
+# Run 2026-12-17
+
+**Tools this run:** WebFetch (official Google pages opened and quoted directly) and WebSearch. **Semrush was not available**, so the new topic has no demand figure. **Google Drive tools were not available.** The two "Dec 16" model posts named in the routine prompt (GBP photos shot list; Search Console Performance report) are still not in `posts.py` or on any branch; the 2026-12-16 service-area post was used as the style model and both topics were avoided again.
+
+## Demand
+
+| Phrase | Volume | KD | Note |
+|---|---|---|---|
+| core web vitals | not checked | not checked | \*Semrush unavailable. Check demand and difficulty before promoting. Expect a broad, competitive head term; the post targets window company owners specifically. |
+
+## New post (`core-web-vitals-window-company-websites`)
+
+All rows: official Google page opened and quoted today (stronger than C; not A because it is not tool data).
+
+| Claim | Source | Status |
+|---|---|---|
+| LCP measures loading; "strive to have LCP occur within the first 2.5 seconds of the page starting to load" | developers.google.com/search/docs/appearance/core-web-vitals | Opened, quoted |
+| INP measures responsiveness; "strive to have an INP of less than 200 milliseconds" | same | Opened, quoted |
+| CLS measures visual stability; "strive to have a CLS score of less than 0.1" | same | Opened, quoted |
+| "Core Web Vitals are used by our ranking systems"; good results in reports don't guarantee top rankings; "Google Search always seeks to show the most relevant content, even if the page experience is sub-par" | developers.google.com/search/docs/appearance/page-experience | Opened, quoted |
+| 75th percentile of page loads, segmented across mobile and desktop; INP became a stable Core Web Vital in 2024 | web.dev/articles/vitals (updated 2024-10-31) | Opened, quoted |
+| Report data comes from CrUX; URLs grouped "into pages that have a similar user experience"; statuses Good / Need improvement / Poor per device; group status is its worst metric; URLs without enough data are omitted; "No data available" for new properties or insufficient data | support.google.com/webmasters/answer/9205520 | Opened, quoted |
+| Thresholds: LCP good at 2.5 s or less, poor over 4 s; INP good at 200 ms or less, poor over 500 ms; CLS good at 0.1 or less, poor over 0.25 | same | Opened (table) |
+| "Start tracking" begins "a 28-day monitoring session"; issue considered fixed if absent from all URLs in the window; "does not trigger re-indexing or any other active behavior"; "Start new validation" after a failed check | same | Opened, quoted. Button label changed from older "Validate fix" wording; the post uses "Start tracking" |
+| PSI shows lab (Lighthouse, simulated) and field (CrUX, previous 28-day collection period) data; falls back to origin-level data, or none; performance score 90+ good, 50-89 needs improvement, below 50 poor; assessment passes if 75th percentile of all three metrics is Good | developers.google.com/speed/docs/insights/v5/about | Opened, quoted |
+| Common CLS causes: images without dimensions; ads, embeds and iframes without dimensions; web fonts. "Always include width and height size attributes on your images and video elements," or reserve space with CSS aspect-ratio | web.dev/articles/optimize-cls (updated 2025-02-07) | Opened, quoted |
+| Avoid lazy loading images above the fold | web.dev/articles/lcp-lazy-loading | Opened. Post words it as "suggests" |
+| Script work can introduce long tasks on the main thread; "do as little work as possible" in event callbacks | web.dev/articles/optimize-inp (updated 2025-09-02) | Opened, quoted |
+
+Left out: any claim about how much Core Web Vitals weigh in ranking, any claim that third-party scripts or specific plugins cause poor INP (not on the page read), fetchpriority (not confirmed on a page read today), and any conversion or bounce-rate statistics.
+
+Advice, not fact: "start with mobile," reviewing chat widgets and sliders with a developer, and the opening driveway scenario (a hypothetical, not a client story).
+
+## Graphics
+
+`images/make_core_web_vitals_graphics.py` generates 4 original illustrations (featured PNG + SVG, and 3 in-body SVGs inlined by build.py). Every number on them is from the table above. Each is labeled "Illustration". No Google logo, screenshot, real-site score, rating or review.
+
+## Backlinks (day-07 packet)
+
+| Target | What was confirmed | How | Strength |
+|---|---|---|---|
+| G2 | Free plan for G2 Profile; profiles may represent a B2B service; free plan includes 2 admins, badges, 1 lead/month for a Services Profile; review-solicitation rules | legal.g2.com service description (opened); sell.g2.com/g2-for-services "Claim your profile" (opened) | Opened |
+| G2 | 10 client reviews needed for a services Grid | search summary | C \* |
+| Qwoted | Free Basic plan (2 pitches/month, 2-hour delay); Pro $149.99/month or $1,188/year | qwoted.com/pricing (opened) | Opened |
+| Qwoted | How Source Requests work; spam protection on high volume | intercom.help/qwoted via search | C |
+| Featured.com | Free plan, no credit card; Lite $29/month annual or $39/month | featured.com/pricing (opened) | Opened |
+| Expertise.com | Review requests limited to Legal and Home Improvement; not used | search summaries of its selection page | C |
+| Agency Spotter | Pricing page 403; not used | WebFetch | n/a |

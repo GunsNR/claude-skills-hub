@@ -1,6 +1,6 @@
 # Impact Windows SEO: blog drafts and schema
 
-Fourteen posts for impactwindowsseo.com, written for window and door companies, each with BlogPosting, WebPage, BreadcrumbList, FAQPage, and ProfessionalService JSON-LD.
+Fifteen posts for impactwindowsseo.com, written for window and door companies, each with BlogPosting, WebPage, BreadcrumbList, FAQPage, and ProfessionalService JSON-LD.
 
 **Nothing here is published.** Some posts exist as WordPress drafts (see `publish-log.csv`); none are live. A person must review and publish each draft.
 
@@ -28,11 +28,12 @@ Fourteen posts for impactwindowsseo.com, written for window and door companies, 
 | `call-tracking-for-window-companies.html` | call tracking numbers | 390 | 21 | Day 3*** |
 | `faq-schema-for-contractors.html` | faq schema | 2,400 | 22 | Run 2026-11-12 (2)*** |
 | `service-area-business-window-companies.html` | service area business google | 90 | 40 | Run 2026-12-16*** |
+| `core-web-vitals-window-company-websites.html` | core web vitals | not checked** | not checked** | Run 2026-12-17 |
 | `schema-sitewide.json` | Organization + WebSite for the homepage | n/a | n/a | |
 
 *Semrush US database, 2026-10-08, monthly estimates.
 
-**Semrush was not available in the 2026-11-11 session, so Day 2 topics have no demand data. Check them in Semrush before investing in promotion.
+**Semrush was not available in the 2026-11-11 and 2026-12-17 sessions, so those topics have no demand data. Check them in Semrush before investing in promotion.
 
 ***Semrush US database, 2026-11-12.
 
@@ -88,6 +89,14 @@ SSH to Cloudways is a different path and may not work through the environment's 
 - Drafts alone will not close the gap with competitors that have thousands of linking domains. See `LINK-GAP.md`.
 
 ## Daily run log
+
+**2026-12-17 (Thu routine).** 1 new post, 3 backlink targets. Nothing published or submitted.
+- New: `core-web-vitals-window-company-websites` (about 1,300 words): quick-steps box, pull quote, navy Key takeaways box, author line, 4 FAQs, links to 3 earlier posts (one published). Every Google fact quoted from Google's own pages (Search Central, Search Console Help, PageSpeed Insights docs, web.dev) opened today.
+- Graphics: featured image `images/core-web-vitals-featured.png` (1200x630) and 3 in-body illustrations (thresholds table, lab vs field data, repair loop), from `images/make_core_web_vitals_graphics.py`.
+- Semrush not available: no demand data for "core web vitals". Check it before promoting.
+- WordPress: `IWS_WP_URL`, `IWS_WP_USER`, `IWS_WP_APP_PASSWORD` all missing. No draft created.
+- Google Drive tools not available: digest NOT sent. It is in `digests/2026-12-17.txt`.
+- Backlinks: `../impactwindowsseo-backlinks/daily/day-07-2026-12-17.md` (G2 Services profile, Qwoted, Featured.com).
 
 **2026-12-16 (second, parallel run).** 0 posts, 3 backlink targets. Nothing published or submitted.
 - A second session ran this routine by hand at the same time and chose the same topic. Its post was not committed, so the site does not get two competing service-area articles. `service-area-business-window-companies` above is the one to review.

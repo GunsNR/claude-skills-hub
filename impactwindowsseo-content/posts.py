@@ -1037,4 +1037,124 @@ POSTS = [
              "Google does not say that. It says service areas help people find your profile, that local results are mainly based on relevance, distance, and prominence, and that you cannot pay for a better local ranking. List only areas you actually serve."),
         ],
     },
+    # ------------------------------------------------------------------ 15 (Run 2026-12-17)
+    {
+        "slug": "core-web-vitals-window-company-websites",
+        "date": "2026-12-17",
+        "kicker": "Website speed",
+        "title": "Core Web Vitals for Window Companies: Find and Fix Slow Pages",
+        "meta": "What Google's Core Web Vitals report says about your window company website, the thresholds that count as good, and a simple loop for fixing slow pages.",
+        "primary_kw": "core web vitals",
+        "secondary_kw": ["core web vitals report", "pagespeed insights", "largest contentful paint", "cumulative layout shift"],
+        "alt_titles": [
+            "Is Your Window Company Website Too Slow? Read Core Web Vitals in 10 Minutes",
+            "Core Web Vitals, Explained for Window and Door Installers",
+            "Fix the Pages That Make Homeowners Wait: A Core Web Vitals Guide",
+        ],
+        "images": [
+            {"src": "images/core-web-vitals-thresholds.svg",
+             "alt": "Illustration of a table of Core Web Vitals thresholds: LCP good at 2.5 seconds or less and poor over 4 seconds; INP good at 200 milliseconds or less and poor over 500 milliseconds; CLS good at 0.1 or less and poor over 0.25.",
+             "caption": "Illustration: Google's thresholds from Search Console Help, checked December 17, 2026."},
+            {"src": "images/core-web-vitals-lab-field.svg",
+             "alt": "Illustration comparing field data, which comes from real Chrome visitors over the previous 28 days and is judged at the 75th percentile, with lab data, which comes from one simulated Lighthouse test and produces the 0 to 100 score.",
+             "caption": "Illustration: the two kinds of data in PageSpeed Insights."},
+            {"src": "images/core-web-vitals-workflow.svg",
+             "alt": "Illustration of a five-step repair loop: open the Core Web Vitals report, pick the worst page group, test an example URL in PageSpeed Insights, fix images, layout shifts and long script tasks, then click Start tracking for 28-day monitoring.",
+             "caption": "Illustration of the repair loop. Not a screenshot of Google."},
+        ],
+        "featured_image": {
+            "src": "images/core-web-vitals-featured.png",
+            "alt": "Illustration: the three Core Web Vitals with Google's good thresholds, LCP 2.5 seconds, INP 200 milliseconds and CLS 0.1, next to the headline Core Web Vitals for Window Company Websites.",
+        },
+        "body": """
+<p>Picture a homeowner on the driveway, phone in hand, looking up impact windows after a storm warning. Your page starts loading. The big project photo arrives late, the text jumps down just as they reach for the call button, and they tap a gallery thumbnail instead. Nothing broke, exactly. The page was just slow and shifty at the moment it mattered.</p>
+<p>Google measures that experience with three numbers called Core Web Vitals. They are free to check, and Search Console already groups the trouble spots for you. This guide shows a window or door company owner how to read them and what usually needs fixing.</p>
+<aside class="iws-steps"><strong>Quick steps</strong>
+<ol>
+<li>Open the Core Web Vitals report in Search Console and start with mobile.</li>
+<li>Pick the page group with the worst status.</li>
+<li>Test one example URL from that group in PageSpeed Insights.</li>
+<li>Fix the usual causes: oversized or late-loading images, images without set dimensions, long script tasks.</li>
+<li>Click Start tracking in the report and give it the 28-day window.</li>
+</ol></aside>
+
+<h2>What are Core Web Vitals?</h2>
+<p>Google's Search Central documentation names three metrics:</p>
+<ul>
+<li><strong>Largest Contentful Paint (LCP)</strong> measures loading performance. Google says to "strive to have LCP occur within the first 2.5 seconds of the page starting to load."</li>
+<li><strong>Interaction to Next Paint (INP)</strong> measures responsiveness, meaning how quickly the page reacts when someone taps or clicks. Google's target is "an INP of less than 200 milliseconds." INP became a stable Core Web Vital in 2024.</li>
+<li><strong>Cumulative Layout Shift (CLS)</strong> measures visual stability, meaning how much the page jumps around while it loads. The target is "a CLS score of less than 0.1."</li>
+</ul>
+<p>Google's web.dev guidance says the number to judge is the 75th percentile of page loads, split across mobile and desktop. In plain terms, most of your visits, not just your best one, should hit the target.</p>
+{{IMAGE:1}}
+
+<h2>Do Core Web Vitals affect rankings?</h2>
+<p>They count, but they are not the whole story. Google's page experience documentation says "Core Web Vitals are used by our ranking systems." The same page also says good results in reports do not guarantee top rankings, and that "Google Search always seeks to show the most relevant content, even if the page experience is sub-par."</p>
+<p class="iws-quote"><strong>A fast page with thin content will not beat a genuinely useful page. Speed is how you stop losing the homeowner you already earned.</strong></p>
+<p>So treat Core Web Vitals as part of a sound website, alongside clear service pages and an accurate business profile. Nobody can honestly promise a ranking change from a speed fix.</p>
+
+<h2>Where to find your numbers</h2>
+<p>There are two free places to look, and they answer different questions.</p>
+<h3>Search Console: which pages have a problem</h3>
+<p>The Core Web Vitals report in Search Console uses real-visitor data from the Chrome UX Report. It groups URLs "into pages that have a similar user experience" and labels each group Good, Need improvement, or Poor, separately for mobile and desktop. A group takes the status of its worst metric, so good INP does not cancel out poor CLS.</p>
+<p>If your site is new or gets little traffic, the report may say "No data available." Google says a URL group needs enough data to appear, and URLs without it are left out. That is common for small contractor sites and does not mean anything is wrong.</p>
+<h3>PageSpeed Insights: why one page is slow</h3>
+<p>PageSpeed Insights shows two kinds of data. Field data is real-user data from the Chrome UX Report over the previous 28-day collection period. Lab data comes from Lighthouse, which tests the page in a simulated environment and produces the familiar score: 90 or above is good, 50 to 89 needs improvement, below 50 is poor.</p>
+{{IMAGE:2}}
+<p>The pass or fail line at the top ("Core Web Vitals assessment") comes from real visits: a page passes when the 75th percentile of all three metrics is good. If a single page lacks enough visits, PageSpeed Insights falls back to data for your whole site, or shows no real-user data at all. Use the lab score to find what to fix, and the field data to judge whether visitors actually feel the difference.</p>
+
+<h2>The usual suspects on a window company site</h2>
+<p>Window and door sites lean heavily on photos: before and after shots, product close-ups, project galleries. That makes images the first place to look.</p>
+<ul>
+<li><strong>Images without dimensions.</strong> Google's web.dev guide on layout shifts lists "images without dimensions" as a common cause of poor CLS. Its advice: "Always include width and height size attributes on your images and video elements," or reserve the space with CSS such as aspect-ratio.</li>
+<li><strong>Embeds and ads without reserved space.</strong> The same guide lists ads, embeds, and iframes without dimensions, which covers things like an embedded map or a video added to a page. Web fonts are on the list too.</li>
+<li><strong>The hero photo loading lazily.</strong> Lazy loading is useful further down a gallery, but web.dev's research on LCP suggests avoiding lazy loading for images that are above the fold. Your top project photo should load right away.</li>
+<li><strong>Long script tasks.</strong> For INP, web.dev explains that script work can create long tasks on the main thread that delay a page's response to a tap. Its general advice for interaction code is to "do as little work as possible." Review chat widgets, sliders, and plugins you no longer use with your web developer.</li>
+</ul>
+<p>None of these require a new website. Most are settings in your theme, image plugin, or page builder, and a developer can confirm which apply to your pages.</p>
+
+<h2>Check that the fix worked</h2>
+<p>Once a fix is live, go back to the issue in the Core Web Vitals report and select <strong>Start tracking</strong>. Google describes this as starting "a 28-day monitoring session," and says that if the issue does not appear in any URLs during that window, it is considered fixed. Google also notes that starting tracking "does not trigger re-indexing or any other active behavior." It only watches. If the issue is still there, fix what is left and start a new validation.</p>
+{{IMAGE:3}}
+<p>Google changes its menus from time to time. If the button names look different, follow the current Search Console Help page linked below.</p>
+
+<h2>Where speed fits in the bigger picture</h2>
+<p>A fast page helps the visitor you already have. Getting more of them takes the basics covered in our guide to <a href="{{LINK:seo-for-window-companies}}">SEO for window companies</a>, and if you are building location pages, check them against our advice on <a href="{{LINK:city-pages-for-window-companies}}">city pages without duplicate content</a>. Once the site is in good shape, keep fresh proof coming with <a href="{{LINK:google-review-request-wording-window-companies}}">review requests that stay inside Google's rules</a>.</p>
+
+<aside class="iws-takeaways"><strong>Key takeaways</strong>
+<ul>
+<li>Core Web Vitals are three numbers: LCP for loading, INP for responsiveness, CLS for visual stability.</li>
+<li>Good means LCP within 2.5 seconds, INP under 200 milliseconds, and CLS under 0.1, at the 75th percentile of visits.</li>
+<li>Google uses Core Web Vitals in ranking, but relevance comes first and good scores guarantee nothing.</li>
+<li>Search Console shows which page groups struggle; PageSpeed Insights helps explain why one page is slow.</li>
+<li>On photo-heavy contractor sites, start with image dimensions and a hero image that loads right away.</li>
+<li>After a fix, Start tracking runs a 28-day check. It does not trigger re-indexing.</li>
+</ul></aside>
+
+<p class="iws-author">Written by Impact Windows SEO, a Fort Lauderdale SEO agency for window and door companies and a sister company of RankLogic SEO. Google's guidance quoted here was checked on December 17, 2026. Google updates its documentation, so check the current versions before making changes.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/appearance/core-web-vitals">Google Search Central: Understanding Core Web Vitals and Google search results</a></li>
+<li><a href="https://developers.google.com/search/docs/appearance/page-experience">Google Search Central: Understanding page experience in Google Search results</a></li>
+<li><a href="https://support.google.com/webmasters/answer/9205520">Search Console Help: Core Web Vitals report</a></li>
+<li><a href="https://developers.google.com/speed/docs/insights/v5/about">About PageSpeed Insights</a></li>
+<li><a href="https://web.dev/articles/vitals">web.dev: Web Vitals</a></li>
+<li><a href="https://web.dev/articles/optimize-cls">web.dev: Optimize Cumulative Layout Shift</a></li>
+<li><a href="https://web.dev/articles/lcp-lazy-loading">web.dev: The performance effects of too much lazy loading</a></li>
+<li><a href="https://web.dev/articles/optimize-inp">web.dev: Optimize Interaction to Next Paint</a></li>
+</ul>
+""",
+        "faq": [
+            ("What is a good Core Web Vitals score?",
+             "Google's targets are LCP within 2.5 seconds, INP under 200 milliseconds, and CLS under 0.1. Google's web.dev guidance says to measure them at the 75th percentile of page loads, separately for mobile and desktop."),
+            ("Do Core Web Vitals affect Google rankings?",
+             "Google says Core Web Vitals are used by its ranking systems, but also that good scores do not guarantee top rankings and that it always seeks to show the most relevant content, even when page experience is weaker."),
+            ("Why does Search Console say no data available for my site?",
+             "The report uses real-visitor data from the Chrome UX Report. If a site is new or a group of pages does not have enough visits, Google leaves those URLs out of the report."),
+            ("How long does Search Console take to confirm a fix?",
+             "Selecting Start tracking begins a 28-day monitoring session. If the issue does not appear in any URLs during that window, Google considers it fixed. Starting tracking does not trigger re-indexing."),
+        ],
+    },
 ]
+

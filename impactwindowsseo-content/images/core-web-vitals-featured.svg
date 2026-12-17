@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Illustration: the three Core Web Vitals with Google's good thresholds, LCP 2.5 seconds, INP 200 milliseconds, CLS 0.1, beside the headline Core Web Vitals for Window Company Websites" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Illustration: the three Core Web Vitals with Google's good thresholds, LCP 2.5 seconds, INP 200 milliseconds, CLS 0.1, beside the headline Core Web Vitals for Window Company Websites</title>
+
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2545"/><stop offset="1" stop-color="#13315c"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<rect x="720" y="120" width="410" height="116" rx="20" fill="#ffffff" fill-opacity=".06" stroke="#c9a227" stroke-opacity=".7" stroke-width="2"/><text x="750" y="172" font-size="34" font-weight="800" fill="#ffffff">LCP</text><text x="750" y="206" font-size="18" fill="#a9bbd6">Loading</text><text x="1100" y="172" font-size="15" fill="#a9bbd6" text-anchor="end">good at or under</text><text x="1100" y="210" font-size="34" font-weight="800" fill="#c9a227" text-anchor="end">2.5 s</text><rect x="720" y="260" width="410" height="116" rx="20" fill="#ffffff" fill-opacity=".06" stroke="#c9a227" stroke-opacity=".7" stroke-width="2"/><text x="750" y="312" font-size="34" font-weight="800" fill="#ffffff">INP</text><text x="750" y="346" font-size="18" fill="#a9bbd6">Responsiveness</text><text x="1100" y="312" font-size="15" fill="#a9bbd6" text-anchor="end">good at or under</text><text x="1100" y="350" font-size="34" font-weight="800" fill="#c9a227" text-anchor="end">200 ms</text><rect x="720" y="400" width="410" height="116" rx="20" fill="#ffffff" fill-opacity=".06" stroke="#c9a227" stroke-opacity=".7" stroke-width="2"/><text x="750" y="452" font-size="34" font-weight="800" fill="#ffffff">CLS</text><text x="750" y="486" font-size="18" fill="#a9bbd6">Visual stability</text><text x="1100" y="452" font-size="15" fill="#a9bbd6" text-anchor="end">good at or under</text><text x="1100" y="490" font-size="34" font-weight="800" fill="#c9a227" text-anchor="end">0.1</text>
+<text x="925" y="560" font-size="14" fill="#c9a227" text-anchor="middle">Google's "good" thresholds, 75th percentile of visits</text>
+<rect x="72" y="92" width="64" height="5" rx="3" fill="#c9a227"/>
+<text x="72" y="140" font-size="18" font-weight="700" fill="#c9a227" letter-spacing="2">WEBSITE SPEED GUIDE</text>
+<text x="72" y="212" font-size="54" font-weight="800" fill="#ffffff">Core Web Vitals</text>
+<text x="72" y="278" font-size="54" font-weight="800" fill="#ffffff">for Window</text>
+<text x="72" y="344" font-size="54" font-weight="800" fill="#c9a227">Company Websites</text>
+<text x="72" y="404" font-size="22" fill="#dbe6f5">Read the report, find the slow pages,</text>
+<text x="72" y="436" font-size="22" fill="#dbe6f5">fix the usual suspects.</text>
+<text x="72" y="560" font-size="18" font-weight="700" fill="#ffffff">Impact Windows SEO</text>
+<text x="72" y="586" font-size="15" fill="#a9bbd6">Sister company of RankLogic SEO</text>
+<g><rect x="1010" y="40" width="150" height="26" rx="13" fill="#0b2545" opacity=".9"/><text x="1085" y="57" font-size="13" font-weight="700" fill="#c9a227" text-anchor="middle" letter-spacing="1.2">ILLUSTRATION</text></g>
+
+</svg>

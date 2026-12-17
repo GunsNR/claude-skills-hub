@@ -1,0 +1,339 @@
+<style>
+article.iws-post{--ink:#0e1726;--muted:#5b6678;--line:#e3e8ef;--navy:#0b2545;--blue:#1565d8;--accent:#1565d8;--accent-ink:#ffffff;--gold:#c9a227;--soft:#f5f8fc;
+  max-width:760px;margin:0 auto;color:var(--ink);font-size:18px;line-height:1.7;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+article.iws-post *{box-sizing:border-box}
+article.iws-post p,article.iws-post li{color:var(--ink)}
+article.iws-post a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+article.iws-post a:hover{text-decoration-thickness:2px}
+.iws-progress{position:fixed;top:0;left:0;right:0;height:4px;z-index:9999;background:transparent;pointer-events:none}
+.iws-progress span{display:block;height:4px;background:var(--accent);transform:scaleX(0);transform-origin:0 50%}
+.iws-hero{padding:8px 0 28px;border-bottom:1px solid var(--line);margin-bottom:32px}
+.iws-kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:#e8f0fd;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+article.iws-post h1{font-size:clamp(32px,5vw,46px);line-height:1.12;letter-spacing:-.02em;margin:0 0 14px;color:var(--navy);font-weight:800}
+.iws-meta{color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 18px}
+article.iws-post h2{font-size:clamp(24px,3.4vw,30px);line-height:1.25;letter-spacing:-.01em;color:var(--navy);margin:48px 0 14px;font-weight:750;scroll-margin-top:80px}
+article.iws-post h2::before{content:"";display:block;width:44px;height:4px;border-radius:4px;background:var(--accent);margin-bottom:14px}
+article.iws-post h3{font-size:20px;color:var(--navy);margin:28px 0 8px}
+article.iws-post ul,article.iws-post ol{padding-left:1.3em}
+article.iws-post li{margin:6px 0}
+article.iws-post li::marker{color:var(--blue);font-weight:700}
+.iws-tldr{display:block;position:relative;background:var(--soft);border:1px solid #d6e3f7;border-radius:16px;padding:22px 24px 22px 26px;margin:28px 0;box-shadow:0 1px 0 rgba(14,23,38,.03),0 12px 32px -18px rgba(21,101,216,.35)}
+.iws-tldr::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:4px;background:var(--accent)}
+.iws-tldr strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.iws-toc{border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:8px 0 8px;background:#fff}
+.iws-toc b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.iws-toc ol{margin:0;padding-left:1.2em;display:grid;grid-template-columns:1fr 1fr;gap:2px 32px}
+.iws-toc li{font-size:15.5px;margin:4px 0}
+.iws-toc a{text-decoration:none}
+article.iws-post table{border-collapse:separate;border-spacing:0;width:100%;margin:24px 0;font-size:16px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+article.iws-post th{background:var(--navy);color:#fff;text-align:left;padding:12px 14px;font-weight:650}
+article.iws-post td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
+article.iws-post tr:nth-child(even) td{background:var(--soft)}
+.iws-figure{margin:28px 0}
+.iws-figure img{width:100%;height:auto;border-radius:16px;display:block;box-shadow:0 18px 40px -24px rgba(14,23,38,.45)}
+.iws-figure figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.iws-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:28px 0;background:#fff;box-shadow:0 24px 48px -30px rgba(14,23,38,.4)}
+.iws-card-top{height:96px;background:linear-gradient(135deg,#dfe9f8,#f6efe9)}
+.iws-card-body{padding:18px 22px 20px}
+.iws-card-name{font-size:22px;font-weight:750;color:var(--navy);margin:0}
+.iws-card-cat{color:var(--muted);font-size:15px;margin:2px 0 14px}
+.iws-card-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.iws-card-actions span{border:1px solid #c9d6ea;color:var(--blue);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.iws-card-rows{display:grid;gap:8px;font-size:15px}
+.iws-card-rows div{display:flex;gap:10px}
+.iws-card-rows i{font-style:normal;color:var(--muted);min-width:96px}
+.iws-card-note{font-size:13px;color:var(--muted);padding:10px 22px;border-top:1px solid var(--line);background:var(--soft)}
+.iws-steps{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:20px 24px;margin:28px 0}
+.iws-steps strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
+.iws-steps ol{margin:0}
+article.iws-post .iws-quote{margin:36px 0;padding:6px 0 6px 24px;border-left:5px solid var(--gold);font-size:clamp(21px,2.6vw,25px);line-height:1.45;font-weight:750;color:var(--navy)}
+article.iws-post .iws-takeaways{background:var(--navy);border-radius:18px;padding:24px 26px;margin:40px 0}
+article.iws-post .iws-takeaways strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+article.iws-post .iws-takeaways li{color:#eef3fa}
+article.iws-post .iws-takeaways li::marker{color:var(--gold)}
+article.iws-post .iws-author{font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:32px}
+.iws-faq{margin-top:48px}
+.iws-faq details{border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin:10px 0;background:#fff;transition:box-shadow .2s}
+.iws-faq details[open]{box-shadow:0 14px 30px -22px rgba(14,23,38,.45)}
+.iws-faq summary{cursor:pointer;list-style:none;font-weight:650;color:var(--navy);padding:14px 28px 14px 0;position:relative}
+.iws-faq summary::-webkit-details-marker{display:none}
+.iws-faq summary::after{content:"+";position:absolute;right:0;top:10px;font-size:24px;color:var(--blue);transition:transform .2s}
+.iws-faq details[open] summary::after{transform:rotate(45deg)}
+.iws-faq details p{margin:0 0 16px;color:var(--muted)}
+.iws-sources{font-size:15px;background:var(--soft);border-radius:14px;padding:16px 20px 16px 2.2em}
+article.iws-post .iws-cta{position:relative;overflow:hidden;display:block;background:var(--navy);color:#fff;padding:44px 32px;border-radius:22px;margin:56px 0 24px;text-align:center}
+article.iws-post .iws-cta::after{content:"";position:absolute;width:320px;height:320px;right:-120px;top:-140px;border-radius:50%;background:radial-gradient(circle,rgba(21,101,216,.55),transparent 70%);pointer-events:none}
+article.iws-post .iws-cta-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:0;max-width:560px;margin:0 auto}
+article.iws-post .iws-cta h2{color:#fff;margin:0 0 12px;text-align:center}
+article.iws-post .iws-cta h2::before{margin:0 auto 14px;background:#fff;opacity:.5}
+article.iws-post .iws-cta p{display:block;float:none;width:auto;margin:0 0 20px;color:#dbe6f5;text-align:center}
+article.iws-post .iws-cta-actions{display:flex;flex-direction:column;align-items:center;gap:12px;margin:4px 0 22px}
+article.iws-post .iws-cta a.iws-btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:15px 32px;border-radius:999px;font-weight:750;text-decoration:none;line-height:1.2;box-shadow:0 12px 26px -12px rgba(0,0,0,.6);transition:transform .2s,box-shadow .2s}
+article.iws-post .iws-cta a.iws-btn:hover{transform:translateY(-2px)}
+article.iws-post .iws-cta-or{color:#dbe6f5;font-size:16px}
+article.iws-post .iws-cta a.iws-tel{color:#fff;font-weight:700}
+article.iws-post .iws-cta-addr{font-size:14px;color:#a9bbd6;margin:0;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);width:100%}
+.iws-js .iws-reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.iws-js .iws-reveal.is-in{opacity:1;transform:none}
+@media (max-width:640px){article.iws-post{font-size:17px}.iws-toc ol{grid-template-columns:1fr}article.iws-post .iws-cta{padding:34px 20px}article.iws-post table{display:block;overflow-x:auto}}
+@media (prefers-reduced-motion:reduce){.iws-js .iws-reveal{opacity:1;transform:none;transition:none}.iws-progress{display:none}}
+</style>
+<article class="iws-post">
+<div class="iws-progress" aria-hidden="true"><span></span></div>
+<header class="iws-hero">
+<span class="iws-kicker">Website speed</span>
+<h1>Core Web Vitals for Window Companies: Find and Fix Slow Pages</h1>
+<div class="iws-meta"><span>By Impact Windows SEO</span><span>Updated December 17, 2026</span><span>6 min read</span></div>
+</header>
+<p>Picture a homeowner on the driveway, phone in hand, looking up impact windows after a storm warning. Your page starts loading. The big project photo arrives late, the text jumps down just as they reach for the call button, and they tap a gallery thumbnail instead. Nothing broke, exactly. The page was just slow and shifty at the moment it mattered.</p>
+<p>Google measures that experience with three numbers called Core Web Vitals. They are free to check, and Search Console already groups the trouble spots for you. This guide shows a window or door company owner how to read them and what usually needs fixing.</p>
+<aside class="iws-steps"><strong>Quick steps</strong>
+<ol>
+<li>Open the Core Web Vitals report in Search Console and start with mobile.</li>
+<li>Pick the page group with the worst status.</li>
+<li>Test one example URL from that group in PageSpeed Insights.</li>
+<li>Fix the usual causes: oversized or late-loading images, images without set dimensions, long script tasks.</li>
+<li>Click Start tracking in the report and give it the 28-day window.</li>
+</ol></aside>
+
+<nav class="iws-toc" aria-label="In this guide"><b>In this guide</b><ol><li><a href="#what-are-core-web-vitals">What are Core Web Vitals?</a></li><li><a href="#do-core-web-vitals-affect-rankings">Do Core Web Vitals affect rankings?</a></li><li><a href="#where-to-find-your-numbers">Where to find your numbers</a></li><li><a href="#the-usual-suspects-on-a-window-company-site">The usual suspects on a window company site</a></li><li><a href="#check-that-the-fix-worked">Check that the fix worked</a></li><li><a href="#where-speed-fits-in-the-bigger-picture">Where speed fits in the bigger picture</a></li></ol></nav>
+<section class="iws-reveal">
+<h2 id="what-are-core-web-vitals">What are Core Web Vitals?</h2>
+<p>Google's Search Central documentation names three metrics:</p>
+<ul>
+<li><strong>Largest Contentful Paint (LCP)</strong> measures loading performance. Google says to "strive to have LCP occur within the first 2.5 seconds of the page starting to load."</li>
+<li><strong>Interaction to Next Paint (INP)</strong> measures responsiveness, meaning how quickly the page reacts when someone taps or clicks. Google's target is "an INP of less than 200 milliseconds." INP became a stable Core Web Vital in 2024.</li>
+<li><strong>Cumulative Layout Shift (CLS)</strong> measures visual stability, meaning how much the page jumps around while it loads. The target is "a CLS score of less than 0.1."</li>
+</ul>
+<p>Google's web.dev guidance says the number to judge is the 75th percentile of page loads, split across mobile and desktop. In plain terms, most of your visits, not just your best one, should hit the target.</p>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDY0MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogQ29yZSBXZWIgVml0YWxzIHRocmVzaG9sZHMgdGFibGUuIExDUCBnb29kIGF0IDIuNSBzZWNvbmRzIG9yIGxlc3MsIHBvb3Igb3ZlciA0IHNlY29uZHMuIElOUCBnb29kIGF0IDIwMCBtaWxsaXNlY29uZHMgb3IgbGVzcywgcG9vciBvdmVyIDUwMCBtaWxsaXNlY29uZHMuIENMUyBnb29kIGF0IDAuMSBvciBsZXNzLCBwb29yIG92ZXIgMC4yNS4iIGZvbnQtZmFtaWx5PSJJbnRlciwgJ1NlZ29lIFVJJywgUm9ib3RvLCBIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmIj4KPHRpdGxlPklsbHVzdHJhdGlvbjogQ29yZSBXZWIgVml0YWxzIHRocmVzaG9sZHMgdGFibGUuIExDUCBnb29kIGF0IDIuNSBzZWNvbmRzIG9yIGxlc3MsIHBvb3Igb3ZlciA0IHNlY29uZHMuIElOUCBnb29kIGF0IDIwMCBtaWxsaXNlY29uZHMgb3IgbGVzcywgcG9vciBvdmVyIDUwMCBtaWxsaXNlY29uZHMuIENMUyBnb29kIGF0IDAuMSBvciBsZXNzLCBwb29yIG92ZXIgMC4yNS48L3RpdGxlPgoKPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjQwIiBmaWxsPSIjZmZmZmZmIi8+CjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjgiIGZpbGw9IiNjOWEyMjciLz48dGV4dCB4PSI2MCIgeT0iNzAiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNjOWEyMjciIGxldHRlci1zcGFjaW5nPSIyIj5USFJFU0hPTERTPC90ZXh0Pjx0ZXh0IHg9IjYwIiB5PSIxMTAiIGZvbnQtc2l6ZT0iMzIiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwYjI1NDUiPldoYXQgY291bnRzIGFzIGdvb2QsIGFjY29yZGluZyB0byBHb29nbGU8L3RleHQ+CjxyZWN0IHg9IjU2MCIgeT0iMTUwIiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjQ0IiByeD0iMTIiIGZpbGw9IiMyZjdkNWIiLz48dGV4dCB4PSI2NTUiIHk9IjE3OSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+R29vZDwvdGV4dD48cmVjdCB4PSI3NzAiIHk9IjE1MCIgd2lkdGg9IjE5MCIgaGVpZ2h0PSI0NCIgcng9IjEyIiBmaWxsPSIjYzlhMjI3Ii8+PHRleHQgeD0iODY1IiB5PSIxNzkiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk5lZWQgaW1wcm92ZW1lbnQ8L3RleHQ+PHJlY3QgeD0iOTgwIiB5PSIxNTAiIHdpZHRoPSIxOTAiIGhlaWdodD0iNDQiIHJ4PSIxMiIgZmlsbD0iI2I0NDgzYyIvPjx0ZXh0IHg9IjEwNzUiIHk9IjE3OSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UG9vcjwvdGV4dD48cmVjdCB4PSI2MCIgeT0iMjE0IiB3aWR0aD0iMTExMCIgaGVpZ2h0PSIxMDQiIHJ4PSIxNiIgZmlsbD0iI2Y1ZjhmYyIgc3Ryb2tlPSIjZGZlNWVlIi8+PHRleHQgeD0iOTAiIHk9IjI2MiIgZm9udC1zaXplPSIzMCIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iIzBiMjU0NSI+TENQPC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iMjU4IiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjMGUxNzI2Ij5MYXJnZXN0IENvbnRlbnRmdWwgUGFpbnQ8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSIyODgiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiM1YjY2NzgiPk1lYXN1cmVzIGxvYWRpbmc8L3RleHQ+PHRleHQgeD0iNjU1IiB5PSIyNzQiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMyZjdkNWIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjIuNSBzIG9yIGxlc3M8L3RleHQ+PHRleHQgeD0iODY1IiB5PSIyNzQiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiM4YTZkMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjQgcyBvciBsZXNzPC90ZXh0Pjx0ZXh0IHg9IjEwNzUiIHk9IjI3NCIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iI2I0NDgzYyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T3ZlciA0IHM8L3RleHQ+PHJlY3QgeD0iNjAiIHk9IjMzNCIgd2lkdGg9IjExMTAiIGhlaWdodD0iMTA0IiByeD0iMTYiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2RmZTVlZSIvPjx0ZXh0IHg9IjkwIiB5PSIzODIiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwYjI1NDUiPklOUDwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjM3OCIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iIzBlMTcyNiI+SW50ZXJhY3Rpb24gdG8gTmV4dCBQYWludDwvdGV4dD48dGV4dCB4PSIxOTAiIHk9IjQwOCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzViNjY3OCI+TWVhc3VyZXMgcmVzcG9uc2l2ZW5lc3M8L3RleHQ+PHRleHQgeD0iNjU1IiB5PSIzOTQiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMyZjdkNWIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjIwMCBtcyBvciBsZXNzPC90ZXh0Pjx0ZXh0IHg9Ijg2NSIgeT0iMzk0IiBmb250LXNpemU9IjIxIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjOGE2ZDEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41MDAgbXMgb3IgbGVzczwvdGV4dD48dGV4dCB4PSIxMDc1IiB5PSIzOTQiIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiNiNDQ4M2MiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk92ZXIgNTAwIG1zPC90ZXh0PjxyZWN0IHg9IjYwIiB5PSI0NTQiIHdpZHRoPSIxMTEwIiBoZWlnaHQ9IjEwNCIgcng9IjE2IiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiLz48dGV4dCB4PSI5MCIgeT0iNTAyIiBmb250LXNpemU9IjMwIiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjMGIyNTQ1Ij5DTFM8L3RleHQ+PHRleHQgeD0iMTkwIiB5PSI0OTgiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiMwZTE3MjYiPkN1bXVsYXRpdmUgTGF5b3V0IFNoaWZ0PC90ZXh0Pjx0ZXh0IHg9IjE5MCIgeT0iNTI4IiBmb250LXNpemU9IjE3IiBmaWxsPSIjNWI2Njc4Ij5NZWFzdXJlcyB2aXN1YWwgc3RhYmlsaXR5PC90ZXh0Pjx0ZXh0IHg9IjY1NSIgeT0iNTE0IiBmb250LXNpemU9IjIxIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMmY3ZDViIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wLjEgb3IgbGVzczwvdGV4dD48dGV4dCB4PSI4NjUiIHk9IjUxNCIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzhhNmQxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MC4yNSBvciBsZXNzPC90ZXh0Pjx0ZXh0IHg9IjEwNzUiIHk9IjUxNCIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iI2I0NDgzYyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T3ZlciAwLjI1PC90ZXh0Pgo8dGV4dCB4PSI2MCIgeT0iNTg4IiBmb250LXNpemU9IjE3IiBmaWxsPSIjMGUxNzI2Ij5BIHBhZ2UgZ3JvdXAgdGFrZXMgdGhlIHN0YXR1cyBvZiBpdHMgd29yc3QgbWV0cmljLiBNb2JpbGUgYW5kIGRlc2t0b3AgYXJlIHJhdGVkIHNlcGFyYXRlbHkuPC90ZXh0Pgo8Zz48cmVjdCB4PSIxMDAwIiB5PSI0NiIgd2lkdGg9IjE1MCIgaGVpZ2h0PSIyNiIgcng9IjEzIiBmaWxsPSIjMGIyNTQ1IiBvcGFjaXR5PSIuOSIvPjx0ZXh0IHg9IjEwNzUiIHk9IjYzIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMS4yIj5JTExVU1RSQVRJT048L3RleHQ+PC9nPgo8dGV4dCB4PSI2MCIgeT0iNjIwIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNWI2Njc4Ij5Tb3VyY2U6IFNlYXJjaCBDb25zb2xlIEhlbHAsIENvcmUgV2ViIFZpdGFscyByZXBvcnQsIGNoZWNrZWQgRGVjZW1iZXIgMTcsIDIwMjYuIHMgPSBzZWNvbmRzLCBtcyA9IG1pbGxpc2Vjb25kcy48L3RleHQ+Cgo8L3N2Zz4K" alt="Illustration of a table of Core Web Vitals thresholds: LCP good at 2.5 seconds or less and poor over 4 seconds; INP good at 200 milliseconds or less and poor over 500 milliseconds; CLS good at 0.1 or less and poor over 0.25." loading="lazy" decoding="async"><figcaption>Illustration: Google&#x27;s thresholds from Search Console Help, checked December 17, 2026.</figcaption></figure>
+
+</section>
+<section class="iws-reveal">
+<h2 id="do-core-web-vitals-affect-rankings">Do Core Web Vitals affect rankings?</h2>
+<p>They count, but they are not the whole story. Google's page experience documentation says "Core Web Vitals are used by our ranking systems." The same page also says good results in reports do not guarantee top rankings, and that "Google Search always seeks to show the most relevant content, even if the page experience is sub-par."</p>
+<p class="iws-quote"><strong>A fast page with thin content will not beat a genuinely useful page. Speed is how you stop losing the homeowner you already earned.</strong></p>
+<p>So treat Core Web Vitals as part of a sound website, alongside clear service pages and an accurate business profile. Nobody can honestly promise a ranking change from a speed fix.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="where-to-find-your-numbers">Where to find your numbers</h2>
+<p>There are two free places to look, and they answer different questions.</p>
+<h3>Search Console: which pages have a problem</h3>
+<p>The Core Web Vitals report in Search Console uses real-visitor data from the Chrome UX Report. It groups URLs "into pages that have a similar user experience" and labels each group Good, Need improvement, or Poor, separately for mobile and desktop. A group takes the status of its worst metric, so good INP does not cancel out poor CLS.</p>
+<p>If your site is new or gets little traffic, the report may say "No data available." Google says a URL group needs enough data to appear, and URLs without it are left out. That is common for small contractor sites and does not mean anything is wrong.</p>
+<h3>PageSpeed Insights: why one page is slow</h3>
+<p>PageSpeed Insights shows two kinds of data. Field data is real-user data from the Chrome UX Report over the previous 28-day collection period. Lab data comes from Lighthouse, which tests the page in a simulated environment and produces the familiar score: 90 or above is good, 50 to 89 needs improvement, below 50 is poor.</p>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDY2MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjYwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogZmllbGQgZGF0YSBjb21lcyBmcm9tIHJlYWwgQ2hyb21lIHZpc2l0b3JzIG92ZXIgdGhlIHByZXZpb3VzIDI4IGRheXMsIGp1ZGdlZCBhdCB0aGUgNzV0aCBwZXJjZW50aWxlOyBsYWIgZGF0YSBjb21lcyBmcm9tIGEgc2luZ2xlIHNpbXVsYXRlZCBMaWdodGhvdXNlIHRlc3QgdGhhdCBwcm9kdWNlcyB0aGUgMCB0byAxMDAgc2NvcmUuIiBmb250LWZhbWlseT0iSW50ZXIsICdTZWdvZSBVSScsIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiI+Cjx0aXRsZT5JbGx1c3RyYXRpb246IGZpZWxkIGRhdGEgY29tZXMgZnJvbSByZWFsIENocm9tZSB2aXNpdG9ycyBvdmVyIHRoZSBwcmV2aW91cyAyOCBkYXlzLCBqdWRnZWQgYXQgdGhlIDc1dGggcGVyY2VudGlsZTsgbGFiIGRhdGEgY29tZXMgZnJvbSBhIHNpbmdsZSBzaW11bGF0ZWQgTGlnaHRob3VzZSB0ZXN0IHRoYXQgcHJvZHVjZXMgdGhlIDAgdG8gMTAwIHNjb3JlLjwvdGl0bGU+Cgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2NjAiIGZpbGw9IiNmZmZmZmYiLz4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iOCIgZmlsbD0iI2M5YTIyNyIvPjx0ZXh0IHg9IjYwIiB5PSI3MCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgbGV0dGVyLXNwYWNpbmc9IjIiPlRXTyBLSU5EUyBPRiBEQVRBPC90ZXh0Pjx0ZXh0IHg9IjYwIiB5PSIxMTAiIGZvbnQtc2l6ZT0iMzIiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwYjI1NDUiPkxhYiBkYXRhIHZzIGZpZWxkIGRhdGEgaW4gUGFnZVNwZWVkIEluc2lnaHRzPC90ZXh0Pgo8cmVjdCB4PSI2MCIgeT0iMTUwIiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjQwMCIgcng9IjIyIiBmaWxsPSIjMGIyNTQ1IiBzdHJva2U9IiMwYjI1NDUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9Ijk2IiB5PSIyMDQiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNjOWEyMjciIGxldHRlci1zcGFjaW5nPSIyIj5GSUVMRCBEQVRBPC90ZXh0Pjx0ZXh0IHg9Ijk2IiB5PSIyNDgiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNmZmZmZmYiPlJlYWwgdmlzaXRvcnM8L3RleHQ+PGNpcmNsZSBjeD0iMTA2IiBjeT0iMzA1IiByPSI2IiBmaWxsPSIjYzlhMjI3Ii8+PHRleHQgeD0iMTI2IiB5PSIzMTIiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiNkYmU2ZjUiPkZyb20gdGhlIENocm9tZSBVWCBSZXBvcnQgKENyVVgpPC90ZXh0PjxjaXJjbGUgY3g9IjEwNiIgY3k9IjM1OSIgcj0iNiIgZmlsbD0iI2M5YTIyNyIvPjx0ZXh0IHg9IjEyNiIgeT0iMzY2IiBmb250LXNpemU9IjIwIiBmaWxsPSIjZGJlNmY1Ij5Db3ZlcnMgdGhlIHByZXZpb3VzIDI4IGRheXM8L3RleHQ+PGNpcmNsZSBjeD0iMTA2IiBjeT0iNDEzIiByPSI2IiBmaWxsPSIjYzlhMjI3Ii8+PHRleHQgeD0iMTI2IiB5PSI0MjAiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiNkYmU2ZjUiPkp1ZGdlZCBhdCB0aGUgNzV0aCBwZXJjZW50aWxlPC90ZXh0PjxjaXJjbGUgY3g9IjEwNiIgY3k9IjQ2NyIgcj0iNiIgZmlsbD0iI2M5YTIyNyIvPjx0ZXh0IHg9IjEyNiIgeT0iNDc0IiBmb250LXNpemU9IjIwIiBmaWxsPSIjZGJlNmY1Ij5Vc2VkIGZvciB0aGUgcGFzcy9mYWlsIGFzc2Vzc21lbnQ8L3RleHQ+CjxyZWN0IHg9IjYyMCIgeT0iMTUwIiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjQwMCIgcng9IjIyIiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjY1NiIgeT0iMjA0IiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjOGE2ZDEyIiBsZXR0ZXItc3BhY2luZz0iMiI+TEFCIERBVEE8L3RleHQ+PHRleHQgeD0iNjU2IiB5PSIyNDgiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwYjI1NDUiPk9uZSBzaW11bGF0ZWQgdGVzdDwvdGV4dD48Y2lyY2xlIGN4PSI2NjYiIGN5PSIzMDUiIHI9IjYiIGZpbGw9IiNjOWEyMjciLz48dGV4dCB4PSI2ODYiIHk9IjMxMiIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzBlMTcyNiI+RnJvbSBMaWdodGhvdXNlPC90ZXh0PjxjaXJjbGUgY3g9IjY2NiIgY3k9IjM1OSIgcj0iNiIgZmlsbD0iI2M5YTIyNyIvPjx0ZXh0IHg9IjY4NiIgeT0iMzY2IiBmb250LXNpemU9IjIwIiBmaWxsPSIjMGUxNzI2Ij5SdW5zIGluIGEgc2ltdWxhdGVkIGVudmlyb25tZW50PC90ZXh0PjxjaXJjbGUgY3g9IjY2NiIgY3k9IjQxMyIgcj0iNiIgZmlsbD0iI2M5YTIyNyIvPjx0ZXh0IHg9IjY4NiIgeT0iNDIwIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMGUxNzI2Ij5HaXZlcyB0aGUgMCB0byAxMDAgc2NvcmU8L3RleHQ+PGNpcmNsZSBjeD0iNjY2IiBjeT0iNDY3IiByPSI2IiBmaWxsPSIjYzlhMjI3Ii8+PHRleHQgeD0iNjg2IiB5PSI0NzQiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMwZTE3MjYiPlVzZWZ1bCBmb3IgZmluZGluZyB3aGF0IHRvIGZpeDwvdGV4dD48Y2lyY2xlIGN4PSI2NjYiIGN5PSI1MjEiIHI9IjYiIGZpbGw9IiNjOWEyMjciLz48dGV4dCB4PSI2ODYiIHk9IjUyOCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzBlMTcyNiI+Q2FuIGRpZmZlciBmcm9tIHJlYWwgdmlzaXRzPC90ZXh0Pgo8dGV4dCB4PSI2MCIgeT0iNjAwIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMGUxNzI2Ij5Mb3ctdHJhZmZpYyBwYWdlPyBQYWdlU3BlZWQgSW5zaWdodHMgbWF5IGZhbGwgYmFjayB0byBkYXRhIGZvciB0aGUgd2hvbGUgc2l0ZSwgb3Igc2hvdyBubyBmaWVsZCBkYXRhIGF0IGFsbC48L3RleHQ+CjxnPjxyZWN0IHg9IjEwMDAiIHk9IjQ2IiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjI2IiByeD0iMTMiIGZpbGw9IiMwYjI1NDUiIG9wYWNpdHk9Ii45Ii8+PHRleHQgeD0iMTA3NSIgeT0iNjMiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNjOWEyMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGxldHRlci1zcGFjaW5nPSIxLjIiPklMTFVTVFJBVElPTjwvdGV4dD48L2c+Cjx0ZXh0IHg9IjYwIiB5PSI2MzYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM1YjY2NzgiPlNvdXJjZXM6IEFib3V0IFBhZ2VTcGVlZCBJbnNpZ2h0cyAoZGV2ZWxvcGVycy5nb29nbGUuY29tKSBhbmQgd2ViLmRldiBXZWIgVml0YWxzLCBjaGVja2VkIERlY2VtYmVyIDE3LCAyMDI2LjwvdGV4dD4KCjwvc3ZnPgo=" alt="Illustration comparing field data, which comes from real Chrome visitors over the previous 28 days and is judged at the 75th percentile, with lab data, which comes from one simulated Lighthouse test and produces the 0 to 100 score." loading="lazy" decoding="async"><figcaption>Illustration: the two kinds of data in PageSpeed Insights.</figcaption></figure>
+<p>The pass or fail line at the top ("Core Web Vitals assessment") comes from real visits: a page passes when the 75th percentile of all three metrics is good. If a single page lacks enough visits, PageSpeed Insights falls back to data for your whole site, or shows no real-user data at all. Use the lab score to find what to fix, and the field data to judge whether visitors actually feel the difference.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="the-usual-suspects-on-a-window-company-site">The usual suspects on a window company site</h2>
+<p>Window and door sites lean heavily on photos: before and after shots, product close-ups, project galleries. That makes images the first place to look.</p>
+<ul>
+<li><strong>Images without dimensions.</strong> Google's web.dev guide on layout shifts lists "images without dimensions" as a common cause of poor CLS. Its advice: "Always include width and height size attributes on your images and video elements," or reserve the space with CSS such as aspect-ratio.</li>
+<li><strong>Embeds and ads without reserved space.</strong> The same guide lists ads, embeds, and iframes without dimensions, which covers things like an embedded map or a video added to a page. Web fonts are on the list too.</li>
+<li><strong>The hero photo loading lazily.</strong> Lazy loading is useful further down a gallery, but web.dev's research on LCP suggests avoiding lazy loading for images that are above the fold. Your top project photo should load right away.</li>
+<li><strong>Long script tasks.</strong> For INP, web.dev explains that script work can create long tasks on the main thread that delay a page's response to a tap. Its general advice for interaction code is to "do as little work as possible." Review chat widgets, sliders, and plugins you no longer use with your web developer.</li>
+</ul>
+<p>None of these require a new website. Most are settings in your theme, image plugin, or page builder, and a developer can confirm which apply to your pages.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="check-that-the-fix-worked">Check that the fix worked</h2>
+<p>Once a fix is live, go back to the issue in the Core Web Vitals report and select <strong>Start tracking</strong>. Google describes this as starting "a 28-day monitoring session," and says that if the issue does not appear in any URLs during that window, it is considered fixed. Google also notes that starting tracking "does not trigger re-indexing or any other active behavior." It only watches. If the issue is still there, fix what is left and start a new validation.</p>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDU0MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNTQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogZml2ZS1zdGVwIHJlcGFpciBsb29wLiBPcGVuIHRoZSBDb3JlIFdlYiBWaXRhbHMgcmVwb3J0LCBwaWNrIHRoZSB3b3JzdCBwYWdlIGdyb3VwLCB0ZXN0IGFuIGV4YW1wbGUgVVJMIGluIFBhZ2VTcGVlZCBJbnNpZ2h0cywgZml4IGltYWdlcywgbGF5b3V0IHNoaWZ0cyBhbmQgbG9uZyBzY3JpcHQgdGFza3MsIHRoZW4gY2xpY2sgU3RhcnQgdHJhY2tpbmcgdG8gYmVnaW4gMjgtZGF5IG1vbml0b3JpbmcuIiBmb250LWZhbWlseT0iSW50ZXIsICdTZWdvZSBVSScsIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiI+Cjx0aXRsZT5JbGx1c3RyYXRpb246IGZpdmUtc3RlcCByZXBhaXIgbG9vcC4gT3BlbiB0aGUgQ29yZSBXZWIgVml0YWxzIHJlcG9ydCwgcGljayB0aGUgd29yc3QgcGFnZSBncm91cCwgdGVzdCBhbiBleGFtcGxlIFVSTCBpbiBQYWdlU3BlZWQgSW5zaWdodHMsIGZpeCBpbWFnZXMsIGxheW91dCBzaGlmdHMgYW5kIGxvbmcgc2NyaXB0IHRhc2tzLCB0aGVuIGNsaWNrIFN0YXJ0IHRyYWNraW5nIHRvIGJlZ2luIDI4LWRheSBtb25pdG9yaW5nLjwvdGl0bGU+Cgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1NDAiIGZpbGw9IiNmZmZmZmYiLz4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iOCIgZmlsbD0iI2M5YTIyNyIvPjx0ZXh0IHg9IjYwIiB5PSI3MCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgbGV0dGVyLXNwYWNpbmc9IjIiPlNURVAgQlkgU1RFUDwvdGV4dD48dGV4dCB4PSI2MCIgeT0iMTEwIiBmb250LXNpemU9IjMyIiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjMGIyNTQ1Ij5BIHJlcGFpciBsb29wIGZvciBzbG93IHBhZ2VzPC90ZXh0Pgo8cmVjdCB4PSI2MCIgeT0iMTkwIiB3aWR0aD0iMTkyIiBoZWlnaHQ9IjIyMCIgcng9IjIwIiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjE1NiIgY3k9IjE5MCIgcj0iMzQiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHRleHQgeD0iMTU2IiB5PSIyMDEiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNjOWEyMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+PHRleHQgeD0iMTU2IiB5PSIyNzUiIGZvbnQtc2l6ZT0iMTkiIGZpbGw9IiM1YjY2NzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk9wZW4gdGhlPC90ZXh0Pjx0ZXh0IHg9IjE1NiIgeT0iMzA3IiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Db3JlIFdlYiBWaXRhbHM8L3RleHQ+PHRleHQgeD0iMTU2IiB5PSIzMzkiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnJlcG9ydDwvdGV4dD48cGF0aCBkPSJNMjU4IDMwMCBsMTggMCIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjI4MiIgeT0iMTkwIiB3aWR0aD0iMTkyIiBoZWlnaHQ9IjIyMCIgcng9IjIwIiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjM3OCIgY3k9IjE5MCIgcj0iMzQiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHRleHQgeD0iMzc4IiB5PSIyMDEiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNjOWEyMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI8L3RleHQ+PHRleHQgeD0iMzc4IiB5PSIyNzUiIGZvbnQtc2l6ZT0iMTkiIGZpbGw9IiM1YjY2NzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBpY2sgdGhlIHdvcnN0PC90ZXh0Pjx0ZXh0IHg9IjM3OCIgeT0iMzA3IiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5wYWdlIGdyb3VwPC90ZXh0Pjx0ZXh0IHg9IjM3OCIgeT0iMzM5IiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4obW9iaWxlIGZpcnN0KTwvdGV4dD48cGF0aCBkPSJNNDgwIDMwMCBsMTggMCIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjUwNCIgeT0iMTkwIiB3aWR0aD0iMTkyIiBoZWlnaHQ9IjIyMCIgcng9IjIwIiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjYwMCIgY3k9IjE5MCIgcj0iMzQiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHRleHQgeD0iNjAwIiB5PSIyMDEiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNjOWEyMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PHRleHQgeD0iNjAwIiB5PSIyNzUiIGZvbnQtc2l6ZT0iMTkiIGZpbGw9IiM1YjY2NzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRlc3QgYW4gZXhhbXBsZTwvdGV4dD48dGV4dCB4PSI2MDAiIHk9IjMwNyIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VVJMIGluPC90ZXh0Pjx0ZXh0IHg9IjYwMCIgeT0iMzM5IiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5QYWdlU3BlZWQgSW5zaWdodHM8L3RleHQ+PHBhdGggZD0iTTcwMiAzMDAgbDE4IDAiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSI3MjYiIHk9IjE5MCIgd2lkdGg9IjE5MiIgaGVpZ2h0PSIyMjAiIHJ4PSIyMCIgZmlsbD0iI2Y1ZjhmYyIgc3Ryb2tlPSIjZGZlNWVlIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSI4MjIiIGN5PSIxOTAiIHI9IjM0IiBmaWxsPSIjMGIyNTQ1IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNSIvPjx0ZXh0IHg9IjgyMiIgeT0iMjAxIiBmb250LXNpemU9IjMwIiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40PC90ZXh0Pjx0ZXh0IHg9IjgyMiIgeT0iMjc1IiBmb250LXNpemU9IjE5IiBmaWxsPSIjNWI2Njc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5GaXggaW1hZ2VzLDwvdGV4dD48dGV4dCB4PSI4MjIiIHk9IjMwNyIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+bGF5b3V0IHNoaWZ0cyw8L3RleHQ+PHRleHQgeD0iODIyIiB5PSIzMzkiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPmxvbmcgc2NyaXB0IHRhc2tzPC90ZXh0PjxwYXRoIGQ9Ik05MjQgMzAwIGwxOCAwIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iOTQ4IiB5PSIxOTAiIHdpZHRoPSIxOTIiIGhlaWdodD0iMjIwIiByeD0iMjAiIGZpbGw9IiNmNWY4ZmMiIHN0cm9rZT0iI2RmZTVlZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTA0NCIgY3k9IjE5MCIgcj0iMzQiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHRleHQgeD0iMTA0NCIgeT0iMjAxIiBmb250LXNpemU9IjMwIiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41PC90ZXh0Pjx0ZXh0IHg9IjEwNDQiIHk9IjI3NSIgZm9udC1zaXplPSIxOSIgZmlsbD0iIzViNjY3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q2xpY2sgU3RhcnQ8L3RleHQ+PHRleHQgeD0iMTA0NCIgeT0iMzA3IiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj50cmFja2luZzogMjgtZGF5PC90ZXh0Pjx0ZXh0IHg9IjEwNDQiIHk9IjMzOSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+bW9uaXRvcmluZzwvdGV4dD4KPHRleHQgeD0iNjAiIHk9IjQ2OCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzBlMTcyNiI+VHJhY2tpbmcgb25seSB3YXRjaGVzIGZvciB0aGUgaXNzdWUuIEdvb2dsZSBzYXlzIGl0IGRvZXMgbm90IHRyaWdnZXIgcmUtaW5kZXhpbmcuPC90ZXh0Pgo8Zz48cmVjdCB4PSIxMDAwIiB5PSI0NiIgd2lkdGg9IjE1MCIgaGVpZ2h0PSIyNiIgcng9IjEzIiBmaWxsPSIjMGIyNTQ1IiBvcGFjaXR5PSIuOSIvPjx0ZXh0IHg9IjEwNzUiIHk9IjYzIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMS4yIj5JTExVU1RSQVRJT048L3RleHQ+PC9nPgo8dGV4dCB4PSI2MCIgeT0iNTE1IiBmb250LXNpemU9IjE0IiBmaWxsPSIjNWI2Njc4Ij5CYXNlZCBvbiBTZWFyY2ggQ29uc29sZSBIZWxwIGFuZCB3ZWIuZGV2IGd1aWRhbmNlLCBjaGVja2VkIERlY2VtYmVyIDE3LCAyMDI2LiBOb3QgYSBzY3JlZW5zaG90IG9mIEdvb2dsZS48L3RleHQ+Cgo8L3N2Zz4K" alt="Illustration of a five-step repair loop: open the Core Web Vitals report, pick the worst page group, test an example URL in PageSpeed Insights, fix images, layout shifts and long script tasks, then click Start tracking for 28-day monitoring." loading="lazy" decoding="async"><figcaption>Illustration of the repair loop. Not a screenshot of Google.</figcaption></figure>
+<p>Google changes its menus from time to time. If the button names look different, follow the current Search Console Help page linked below.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="where-speed-fits-in-the-bigger-picture">Where speed fits in the bigger picture</h2>
+<p>A fast page helps the visitor you already have. Getting more of them takes the basics covered in our guide to <a href="https://impactwindowsseo.com/seo-for-window-companies/">SEO for window companies</a>, and if you are building location pages, check them against our advice on <a href="https://impactwindowsseo.com/city-pages-for-window-companies/">city pages without duplicate content</a>. Once the site is in good shape, keep fresh proof coming with <a href="https://impactwindowsseo.com/google-review-request-wording-window-companies/">review requests that stay inside Google's rules</a>.</p>
+
+<aside class="iws-takeaways"><strong>Key takeaways</strong>
+<ul>
+<li>Core Web Vitals are three numbers: LCP for loading, INP for responsiveness, CLS for visual stability.</li>
+<li>Good means LCP within 2.5 seconds, INP under 200 milliseconds, and CLS under 0.1, at the 75th percentile of visits.</li>
+<li>Google uses Core Web Vitals in ranking, but relevance comes first and good scores guarantee nothing.</li>
+<li>Search Console shows which page groups struggle; PageSpeed Insights helps explain why one page is slow.</li>
+<li>On photo-heavy contractor sites, start with image dimensions and a hero image that loads right away.</li>
+<li>After a fix, Start tracking runs a 28-day check. It does not trigger re-indexing.</li>
+</ul></aside>
+
+<p class="iws-author">Written by Impact Windows SEO, a Fort Lauderdale SEO agency for window and door companies and a sister company of RankLogic SEO. Google's guidance quoted here was checked on December 17, 2026. Google updates its documentation, so check the current versions before making changes.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="sources">Sources</h2>
+<ul class="iws-sources">
+<li><a href="https://developers.google.com/search/docs/appearance/core-web-vitals">Google Search Central: Understanding Core Web Vitals and Google search results</a></li>
+<li><a href="https://developers.google.com/search/docs/appearance/page-experience">Google Search Central: Understanding page experience in Google Search results</a></li>
+<li><a href="https://support.google.com/webmasters/answer/9205520">Search Console Help: Core Web Vitals report</a></li>
+<li><a href="https://developers.google.com/speed/docs/insights/v5/about">About PageSpeed Insights</a></li>
+<li><a href="https://web.dev/articles/vitals">web.dev: Web Vitals</a></li>
+<li><a href="https://web.dev/articles/optimize-cls">web.dev: Optimize Cumulative Layout Shift</a></li>
+<li><a href="https://web.dev/articles/lcp-lazy-loading">web.dev: The performance effects of too much lazy loading</a></li>
+<li><a href="https://web.dev/articles/optimize-inp">web.dev: Optimize Interaction to Next Paint</a></li>
+</ul></section>
+
+<section class="iws-faq iws-reveal">
+<h2 id="faq">Frequently asked questions</h2>
+<details open><summary>What is a good Core Web Vitals score?</summary>
+<p>Google&#x27;s targets are LCP within 2.5 seconds, INP under 200 milliseconds, and CLS under 0.1. Google&#x27;s web.dev guidance says to measure them at the 75th percentile of page loads, separately for mobile and desktop.</p></details>
+<details><summary>Do Core Web Vitals affect Google rankings?</summary>
+<p>Google says Core Web Vitals are used by its ranking systems, but also that good scores do not guarantee top rankings and that it always seeks to show the most relevant content, even when page experience is weaker.</p></details>
+<details><summary>Why does Search Console say no data available for my site?</summary>
+<p>The report uses real-visitor data from the Chrome UX Report. If a site is new or a group of pages does not have enough visits, Google leaves those URLs out of the report.</p></details>
+<details><summary>How long does Search Console take to confirm a fix?</summary>
+<p>Selecting Start tracking begins a 28-day monitoring session. If the issue does not appear in any URLs during that window, Google considers it fixed. Starting tracking does not trigger re-indexing.</p></details>
+</section>
+<section class="iws-cta iws-reveal"><div class="iws-cta-inner">
+<h2>Want to see where your window company stands?</h2>
+<p>Request a free SEO audit. We review your Google Business Profile, your website, and your top local competitors, then send you a written report.</p>
+<div class="iws-cta-actions"><a class="iws-btn" href="https://impactwindowsseo.com/contact/">Request my free audit</a><span class="iws-cta-or">Or call <a class="iws-tel" href="tel:+19547066785">(954) 706-6785</a></span></div>
+<p class="iws-cta-addr">Impact Windows SEO &middot; 5840 Lakeshore Drive, Fort Lauderdale, FL 33312</p>
+</div></section>
+</article>
+<script>
+(function(){
+  var a=document.querySelector('article.iws-post'); if(!a) return;
+  a.classList.add('iws-js');
+  var items=a.querySelectorAll('.iws-reveal');
+  var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(still||!('IntersectionObserver' in window)){for(var i=0;i<items.length;i++){items[i].classList.add('is-in');}}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    for(var j=0;j<items.length;j++){io.observe(items[j]);}}
+  var bar=a.querySelector('.iws-progress span');
+  function prog(){if(!bar)return;var r=a.getBoundingClientRect();var h=r.height-window.innerHeight;var v=h>0?Math.min(1,Math.max(0,-r.top/h)):1;bar.style.transform='scaleX('+v+')';}
+  window.addEventListener('scroll',prog,{passive:true}); prog();
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://impactwindowsseo.com/#organization",
+      "name": "Impact Windows SEO",
+      "url": "https://impactwindowsseo.com/",
+      "telephone": "+1-954-706-6785",
+      "description": "SEO agency for impact window contractors and window and door installation companies.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5840 Lakeshore Drive",
+        "addressLocality": "Fort Lauderdale",
+        "addressRegion": "FL",
+        "postalCode": "33312",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "State",
+        "name": "Florida"
+      },
+      "knowsAbout": [
+        "Local SEO",
+        "Google Business Profile optimization",
+        "SEO for window and door contractors",
+        "Impact window marketing"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://impactwindowsseo.com/core-web-vitals-window-company-websites/#webpage",
+      "url": "https://impactwindowsseo.com/core-web-vitals-window-company-websites/",
+      "name": "Core Web Vitals for Window Companies: Find and Fix Slow Pages",
+      "isPartOf": {
+        "@id": "https://impactwindowsseo.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://impactwindowsseo.com/core-web-vitals-window-company-websites/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://impactwindowsseo.com/core-web-vitals-window-company-websites/#article",
+      "mainEntityOfPage": {
+        "@id": "https://impactwindowsseo.com/core-web-vitals-window-company-websites/#webpage"
+      },
+      "headline": "Core Web Vitals for Window Companies: Find and Fix Slow Pages",
+      "description": "What Google's Core Web Vitals report says about your window company website, the thresholds that count as good, and a simple loop for fixing slow pages.",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@id": "https://impactwindowsseo.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://impactwindowsseo.com/#organization"
+      },
+      "inLanguage": "en-US",
+      "keywords": "core web vitals, core web vitals report, pagespeed insights, largest contentful paint, cumulative layout shift"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://impactwindowsseo.com/core-web-vitals-window-company-websites/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://impactwindowsseo.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://impactwindowsseo.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Core Web Vitals for Window Companies: Find and Fix Slow Pages",
+          "item": "https://impactwindowsseo.com/core-web-vitals-window-company-websites/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://impactwindowsseo.com/core-web-vitals-window-company-websites/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a good Core Web Vitals score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google's targets are LCP within 2.5 seconds, INP under 200 milliseconds, and CLS under 0.1. Google's web.dev guidance says to measure them at the 75th percentile of page loads, separately for mobile and desktop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do Core Web Vitals affect Google rankings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google says Core Web Vitals are used by its ranking systems, but also that good scores do not guarantee top rankings and that it always seeks to show the most relevant content, even when page experience is weaker."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Search Console say no data available for my site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The report uses real-visitor data from the Chrome UX Report. If a site is new or a group of pages does not have enough visits, Google leaves those URLs out of the report."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does Search Console take to confirm a fix?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Selecting Start tracking begins a 28-day monitoring session. If the issue does not appear in any URLs during that window, Google considers it fixed. Starting tracking does not trigger re-indexing."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
