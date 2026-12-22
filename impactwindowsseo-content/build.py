@@ -20,6 +20,13 @@ BASE = "https://impactwindowsseo.com"          # confirm
 CONTACT_URL = BASE + "/contact/"                # confirm path
 PUBLISHED = "2026-10-08"
 
+# Posts that are live on the site but were not written in posts.py. {{LINK:slug}}
+# may point to these. Add a slug only after opening the live URL (last: 2026-12-22).
+LIVE_SLUGS = {
+    "google-business-profile-photos-for-installers",
+    "google-business-profile-playbook-window-companies",
+}
+
 ORG = {
     "@type": "ProfessionalService",
     "@id": BASE + "/#organization",
@@ -336,7 +343,7 @@ def check(post, rendered, ld):
 def main():
     out = Path(__file__).parent / "dist"
     out.mkdir(exist_ok=True)
-    slugs = {p["slug"] for p in POSTS}
+    slugs = {p["slug"] for p in POSTS} | LIVE_SLUGS
     report = []
     for post in POSTS:
         body = resolve_links(post["body"].strip(), slugs)

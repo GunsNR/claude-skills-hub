@@ -329,3 +329,56 @@ Advice, not fact: "start with mobile," reviewing chat widgets and sliders with a
 | Featured.com | Free plan, no credit card; Lite $29/month annual or $39/month | featured.com/pricing (opened) | Opened |
 | Expertise.com | Review requests limited to Legal and Home Improvement; not used | search summaries of its selection page | C |
 | Agency Spotter | Pricing page 403; not used | WebFetch | n/a |
+
+---
+
+# Run 2026-12-22
+
+**Tools this session:** WebSearch, plus direct page downloads (Google's help pages, impactwindowsseo.com and the backlink sites were all reachable). Semrush and Google Drive tools were **not** available, so the topic has no demand data.
+
+| Keyword | Volume | Difficulty | Status |
+|---|---|---|---|
+| google business profile suspended | not checked | not checked | \*Semrush unavailable. Check demand and difficulty before promoting. Chosen because no post covers it (31 live posts checked by title through the site's public API) and Google documents the process first-hand. |
+
+## New post (`google-business-profile-suspended-window-installers`)
+
+All rows: official Google page opened and read today.
+
+| Claim | Source | Status |
+|---|---|---|
+| Google may suspend or disable profiles that don't follow guidelines; check guidelines before appealing | support.google.com/business/answer/4569145 | Opened |
+| When a profile is removed: public can't go to it, owner and managers can't act on it, they can ask for reinstatement, and Google reinstates "both the profile and its owner and managers" | same | Opened |
+| Appeals tool shows date, reason, policy link, whether it can be appealed, status | same | Opened |
+| Account restriction suspends the profiles it manages and blocks creating or claiming others; appeal the account on the My accounts page first, then the profile | same | Opened |
+| Evidence is optional: business registration, business license, tax certificates, utility bills (electricity, phone, water, internet); name and address should match the profile; multiple files allowed | same | Opened |
+| "Appeals can only be submitted once"; checkbox confirming evidence is attached; decision by email | same | Opened, quoted |
+| "Do not create a new Business Profile for the same business" | same, and answer/13597551 | Opened, quoted |
+| Denied request: "we may be able to do an additional review"; may add evidence not in the original appeal | answer/4569145 | Opened |
+| Reviews and decisions "can take up to 5 business days"; do not submit multiple appeals for the same issue before a decision; prepare documents first; process differs in the UK and EEA | support.google.com/business/answer/13597551 | Opened, quoted. \*Recheck the 5-day figure before publishing: a search summary showed "3-5 days." |
+| Unnecessary information in the name "isn't permitted, and could result in the suspension of your Business Profile"; examples cover taglines, phone numbers, service and location information | support.google.com/business/answer/3038177 | Opened, quoted |
+| P.O. boxes and remote mailboxes not acceptable; virtual office definition; co-working conditions; one profile per business; separate service area and staff per location; service-area businesses should hide the address; phone under direct control; no redirecting numbers or URLs | same | Opened |
+| Significant changes to name or category may be rejected; such edits are "often fraudulent" | support.google.com/business/answer/13762416 | Opened |
+| Fake engagement restrictions: no new reviews for a set period, existing reviews unpublished for a set period, a warning shown; email notice; appeal available | support.google.com/business/answer/14114287 | Opened |
+
+**Left out on purpose:**
+
+- The "60 minutes to upload evidence" limit. Third-party guides repeat it; it is not on either Google page read today.
+- "Hard" and "soft" suspensions. Industry terms, not on the Google pages read.
+- Any reinstatement success rate, or what most often causes suspensions. No primary source.
+- What to do after moving. Two Google pages disagree: answer/13762416 says mark the old profile closed and create a new one, while answer/12756178 says update the address on the existing profile.
+- Whether a suspended profile can be edited. Not stated, so the post says "if the profile will not let you."
+
+Advice, not fact: the keep-a-file list, the sample appeal wording, and the opening Monday scenario (hypothetical, not a client story).
+
+## Graphics
+
+`images/make_suspension_graphics.py` generates 4 original illustrations (featured PNG + SVG, 3 in-body SVGs inlined by build.py). "Your Window Company" is a placeholder. Each is labeled "Illustration". No Google logo, screenshot, rating or review.
+
+## Backlinks (day-08 packet)
+
+| Target | What was confirmed | How | Strength |
+|---|---|---|---|
+| 50Pros | Free agency listing after profile and ownership checks; no listing subscription; 5% fee on platform payments from introduced clients | 50pros.com/pricing | Opened |
+| Source of Sources | Free; up to three query emails a day; off-topic replies lead to removal | sourceofsources.com | Opened |
+| NGA Affiliate | $540/year flat; companies with a professional interest "such as architects, engineers and consultants"; member directory exists | glass.org/membership | Opened. \*Eligibility of an SEO agency and the website link not confirmed |
+| Zyppy List, DAN, HARO, The Manifest | Not used; reasons in the packet | Opened, except The Manifest (403) | n/a |

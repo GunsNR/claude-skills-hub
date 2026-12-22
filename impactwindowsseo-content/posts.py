@@ -14,6 +14,145 @@ Internal links use {{LINK:slug}}.
 """
 
 POSTS = [
+    # ------------------------------------------------------------------ 16 (Run 2026-12-22)
+    {
+        "slug": "google-business-profile-suspended-window-installers",
+        "date": "2026-12-22",
+        "kicker": "Google Business Profile",
+        "title": "Google Business Profile Suspended? A Plan for Window Installers",
+        "meta": "Google suspended your window company's Business Profile? See what to check, which documents to gather, and how the one-time appeal works, step by step.",
+        "primary_kw": "google business profile suspended",
+        "secondary_kw": ["google business profile appeal", "google business profile reinstatement", "business profile suspension", "google business profile guidelines"],
+        "alt_titles": [
+            "Your Google Profile Vanished. Do These Five Things Before You Appeal",
+            "Suspended on Google: What Window Installers Should Do First",
+            "How to Appeal a Suspended Google Business Profile Without Wasting Your Shot",
+        ],
+        "images": [
+            {"src": "images/suspension-rules.svg",
+             "alt": "Illustration of five things to check before an appeal: business name without add-ons, a real address, a hidden home address, one profile per business, and a phone and website you control.",
+             "caption": "Illustration: a pre-appeal check based on Google's guidelines, read December 22, 2026."},
+            {"src": "images/suspension-evidence.svg",
+             "alt": "Illustration of an evidence folder with business registration, business license, tax certificates and a utility bill, showing that the name and address on each document should match the profile.",
+             "caption": "Illustration: the documents Google lists as helpful evidence."},
+            {"src": "images/suspension-path.svg",
+             "alt": "Illustration of the appeal path: read the decision, fix and gather, submit one appeal, Google reviews it, then the appeal is approved, or not approved with a possible additional review.",
+             "caption": "Illustration of the appeal path. Not a screenshot of Google."},
+        ],
+        "featured_image": {
+            "src": "images/suspension-featured.png",
+            "alt": "Illustration: a placeholder window company profile marked Suspended beside a four-step plan: read the reason, fix the profile, gather documents, appeal once.",
+        },
+        "body": """
+<p>It is Monday morning. You search your own company name, the way you do most weeks, and the panel with your photos, reviews, and call button is gone. In its place: nothing. Then you open the email from Google and see the word "suspended."</p>
+<p>The first instinct is to do something fast. Send an appeal. Send another one. Start a fresh profile. Two of those three are things Google tells you not to do, and the first works better with an hour of homework behind it. Here is the order to work in.</p>
+<aside class="iws-steps"><strong>Quick steps</strong>
+<ol>
+<li>Open Google's appeals tool and read the reason and the policy link.</li>
+<li>Compare your profile with the guidelines, starting with name and address.</li>
+<li>Collect documents that show the same name and address as the profile.</li>
+<li>Submit one complete appeal, with every file attached.</li>
+<li>Wait for the email. Do not create a second profile.</li>
+</ol></aside>
+
+<h2>What does a suspension actually do?</h2>
+<p>Google says it may suspend or disable profiles that do not follow its guidelines. Its help page on suspended profiles describes what happens when a profile is removed: the public cannot go to it, and the owner and managers cannot act on it. You can ask Google to reinstate it, and if Google agrees, the profile comes back along with its owner and managers.</p>
+<p>So this is not a setting you can switch back on. It is a decision, and there is a process for asking Google to look again.</p>
+
+<h2>Step 1: Read the reason before you touch anything</h2>
+<p>Sign in to the Google Business Profile appeals tool with the account that manages the profile. Select the business, then the decision. According to Google, the tool shows the date of the decision, the reason for it, a link to the policy, whether it can be appealed, and its current status.</p>
+<p>That policy link is your starting point. If it says the problem is your address, spend your time on the address.</p>
+<h3>Is it the profile, or your whole account?</h3>
+<p>Sometimes the restriction sits on the Google account, not on one profile. Google says that when an account is restricted, the Business Profiles it manages are suspended, and you cannot create or claim others. In that case there are two appeals, in order: first the account, from the "My accounts" page, then the profile.</p>
+
+<h2>Step 2: Check the five spots where installers slip</h2>
+<p>Google asks you to make sure the profile follows all of its guidelines before you appeal. These five apply directly to window and door companies.</p>
+{{IMAGE:1}}
+<ul>
+<li><strong>The name.</strong> Google wants your real-world name, as used on your storefront, website, and stationery. It says unnecessary information in the name "isn't permitted, and could result in the suspension of your Business Profile." Its examples of what to leave out include taglines, phone numbers, and service or location details. If your trucks say "Your Window Company," the profile should not say "Your Window Company Impact Windows Fort Lauderdale."</li>
+<li><strong>The address.</strong> P.O. boxes and mailboxes at remote locations are not acceptable. Neither is a virtual office, which Google describes as a mailing address you rent but do not operate from. A co-working office needs clear signage, customers received there during business hours, and your own staff on site during those hours.</li>
+<li><strong>The home office.</strong> If you run the company from home and travel to customers, Google says to hide the address and use a service area.</li>
+<li><strong>Extra profiles.</strong> Google says there should be one profile per business. A service business can have one for each location only when each has its own service area and its own staff.</li>
+<li><strong>The phone and website.</strong> The number must be under your direct control. Google does not allow numbers or links that redirect people to landing pages or phone numbers other than those of the actual business.</li>
+</ul>
+<p>Look at the last few edits too. Google says significant changes to a name or category may be rejected, because edits that change the nature of a business are often fraudulent. A real rebrand can look like that from the outside, so be ready to show it is real.</p>
+<p>If the profile will not let you make a correction while it is suspended, write down what is wrong and what the correct detail is. You will have a place to explain it in the appeal.</p>
+
+<h2>Step 3: Build your evidence folder first</h2>
+<p>Evidence is optional, but Google says it can strengthen an appeal, and it recommends preparing your documents before you submit. It lists four kinds:</p>
+{{IMAGE:2}}
+<p>The detail that matters most is the match. Google's tip is to check that the business name and address on each document match the profile you are appealing. If your license shows an old suite number, get that sorted out, or choose a document that is current, before you file.</p>
+<p class="iws-quote"><strong>You get one submission. Treat it like a permit package: complete, consistent, and checked before it goes in.</strong></p>
+
+<h2>Step 4: Submit one complete appeal</h2>
+<p>In the appeals tool, choose the profile and the decision, attach your files, and use the text box to explain why the profile should be reinstated. Google notes that "Appeals can only be submitted once," and you tick a box confirming that your evidence is attached before you send it.</p>
+<p>Keep the explanation short and factual. A sample to adapt, using only what is true for your company:</p>
+<ul>
+<li><strong>Who you are:</strong> "We install windows and doors. We operate from the address on this profile."</li>
+<li><strong>What was wrong:</strong> "Our business name included the words 'impact windows.' Our registered name does not, and this is the correct name."</li>
+<li><strong>What you attached:</strong> "Attached are our business registration and a current electric bill. Both show the same name and address."</li>
+</ul>
+<p>If nothing was wrong, say so plainly and let the documents carry it. Do not guess at a violation you did not commit.</p>
+
+<h2>Step 5: Wait, and avoid the two big mistakes</h2>
+<p>Google's help center says reviews and decisions "can take up to 5 business days," and the answer comes by email. You can check the status in the appeals tool at any time.</p>
+{{IMAGE:3}}
+<p>While you wait, Google is direct about two things:</p>
+<ul>
+<li><strong>Do not create a new Business Profile for the same business.</strong></li>
+<li><strong>Do not submit multiple appeals for the same issue</strong> before you have a decision.</li>
+</ul>
+<p>Your website and phone still work, so keep answering leads from other places as usual. And be careful with anyone who promises to get you reinstated. Google makes that decision, and nobody outside Google can promise it.</p>
+
+<h2>What if the appeal is denied?</h2>
+<p>A denial is not always the end. Google says it may be able to do an additional review of a denied request, and that you can include evidence you did not add the first time. So go back to the stated reason, find the document or correction you were missing, and send that. Repeating the same argument gives the reviewer nothing new to look at.</p>
+<p>If the honest answer is that the profile does not qualify, for example because the address is a rented mailbox, better paperwork will not change that. Fix the underlying setup first.</p>
+
+<h2>Is it a suspension, or a review restriction?</h2>
+<p>These are different problems. If Google decides a business has broken its fake engagement policy, it may block new reviews for a set period, unpublish existing ones for a set period, or show a warning that fake reviews were removed. Google says it emails owners about these restrictions and that they can be appealed. The best prevention is asking for reviews the right way, which we cover in <a href="{{LINK:google-review-request-wording-window-companies}}">how to ask for Google reviews without breaking Google's rules</a>.</p>
+
+<h2>Keep a simple file so this is easier next time</h2>
+<p>These are our suggestions, not Google requirements:</p>
+<ul>
+<li>Keep a current registration, license, and utility bill in one folder.</li>
+<li>Write down who has access to the profile, and remove people who have left.</li>
+<li>Keep a dated note of every change to the name, address, or category.</li>
+<li>Save your own job photos somewhere other than Google. Our <a href="{{LINK:google-business-profile-photos-for-installers}}">photo shot list for window installers</a> gives you a set worth keeping.</li>
+</ul>
+<p>Once the profile is back and accurate, our <a href="{{LINK:google-business-profile-playbook-window-companies}}">Google Business Profile playbook for window companies</a> covers what to work on next.</p>
+
+<aside class="iws-takeaways"><strong>Key takeaways</strong>
+<ul>
+<li>Read the reason and policy link in the appeals tool before you do anything else.</li>
+<li>Check name, address, home office, duplicate profiles, and phone against Google's guidelines.</li>
+<li>Match the name and address on every document to the profile.</li>
+<li>Appeals can only be submitted once, so attach everything the first time.</li>
+<li>Google says a decision can take up to 5 business days. Do not open a new profile while you wait.</li>
+<li>If you are denied, ask for an additional review and bring new evidence.</li>
+</ul></aside>
+
+<p class="iws-author">Written by Impact Windows SEO, a Fort Lauderdale SEO agency for window and door companies and a sister company of RankLogic SEO. Google's guidance quoted here was checked on December 22, 2026, and applies to businesses in the United States. The process differs in parts of Europe. Google updates its help pages, so read the current versions before you appeal.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/4569145">Google Business Profile Help: Fix suspended or disabled profiles</a></li>
+<li><a href="https://support.google.com/business/answer/13597551">Google Business Profile Help: Appeal Business Profile content and profile restrictions</a></li>
+<li><a href="https://support.google.com/business/answer/3038177">Google Business Profile Help: Guidelines for representing your business on Google</a></li>
+<li><a href="https://support.google.com/business/answer/13762416">Google Business Profile Help: Overview of Google Business Profile policies</a></li>
+<li><a href="https://support.google.com/business/answer/14114287">Google Business Profile Help: Business Profile restrictions for policy violations</a></li>
+</ul>
+""",
+        "faq": [
+            ("How long does a Google Business Profile appeal take?",
+             "Google's help center says appeal reviews and decisions can take up to 5 business days, and that the decision arrives by email. You can check the status in the Google Business Profile appeals tool."),
+            ("Can I create a new profile if mine is suspended?",
+             "No. Google's instructions say not to create a new Business Profile for the same business. Appeal the suspended profile instead."),
+            ("What documents help a Business Profile appeal?",
+             "Google lists official business registration, a business license, tax certificates, and utility bills such as electricity, phone, water, or internet. The business name and address on them should match the profile."),
+            ("What can I do if Google denies my appeal?",
+             "Google says it may be able to do an additional review of a denied request, and that you can provide evidence that was not in your original appeal. A second review does not mean the decision will change."),
+        ],
+    },
     # ------------------------------------------------------------------ 1
     {
         "slug": "seo-for-window-companies",

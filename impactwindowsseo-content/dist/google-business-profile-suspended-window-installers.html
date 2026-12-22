@@ -1,0 +1,365 @@
+<style>
+article.iws-post{--ink:#0e1726;--muted:#5b6678;--line:#e3e8ef;--navy:#0b2545;--blue:#1565d8;--accent:#1565d8;--accent-ink:#ffffff;--gold:#c9a227;--soft:#f5f8fc;
+  max-width:760px;margin:0 auto;color:var(--ink);font-size:18px;line-height:1.7;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+article.iws-post *{box-sizing:border-box}
+article.iws-post p,article.iws-post li{color:var(--ink)}
+article.iws-post a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+article.iws-post a:hover{text-decoration-thickness:2px}
+.iws-progress{position:fixed;top:0;left:0;right:0;height:4px;z-index:9999;background:transparent;pointer-events:none}
+.iws-progress span{display:block;height:4px;background:var(--accent);transform:scaleX(0);transform-origin:0 50%}
+.iws-hero{padding:8px 0 28px;border-bottom:1px solid var(--line);margin-bottom:32px}
+.iws-kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:#e8f0fd;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+article.iws-post h1{font-size:clamp(32px,5vw,46px);line-height:1.12;letter-spacing:-.02em;margin:0 0 14px;color:var(--navy);font-weight:800}
+.iws-meta{color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 18px}
+article.iws-post h2{font-size:clamp(24px,3.4vw,30px);line-height:1.25;letter-spacing:-.01em;color:var(--navy);margin:48px 0 14px;font-weight:750;scroll-margin-top:80px}
+article.iws-post h2::before{content:"";display:block;width:44px;height:4px;border-radius:4px;background:var(--accent);margin-bottom:14px}
+article.iws-post h3{font-size:20px;color:var(--navy);margin:28px 0 8px}
+article.iws-post ul,article.iws-post ol{padding-left:1.3em}
+article.iws-post li{margin:6px 0}
+article.iws-post li::marker{color:var(--blue);font-weight:700}
+.iws-tldr{display:block;position:relative;background:var(--soft);border:1px solid #d6e3f7;border-radius:16px;padding:22px 24px 22px 26px;margin:28px 0;box-shadow:0 1px 0 rgba(14,23,38,.03),0 12px 32px -18px rgba(21,101,216,.35)}
+.iws-tldr::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:4px;background:var(--accent)}
+.iws-tldr strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.iws-toc{border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:8px 0 8px;background:#fff}
+.iws-toc b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.iws-toc ol{margin:0;padding-left:1.2em;display:grid;grid-template-columns:1fr 1fr;gap:2px 32px}
+.iws-toc li{font-size:15.5px;margin:4px 0}
+.iws-toc a{text-decoration:none}
+article.iws-post table{border-collapse:separate;border-spacing:0;width:100%;margin:24px 0;font-size:16px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+article.iws-post th{background:var(--navy);color:#fff;text-align:left;padding:12px 14px;font-weight:650}
+article.iws-post td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
+article.iws-post tr:nth-child(even) td{background:var(--soft)}
+.iws-figure{margin:28px 0}
+.iws-figure img{width:100%;height:auto;border-radius:16px;display:block;box-shadow:0 18px 40px -24px rgba(14,23,38,.45)}
+.iws-figure figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.iws-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:28px 0;background:#fff;box-shadow:0 24px 48px -30px rgba(14,23,38,.4)}
+.iws-card-top{height:96px;background:linear-gradient(135deg,#dfe9f8,#f6efe9)}
+.iws-card-body{padding:18px 22px 20px}
+.iws-card-name{font-size:22px;font-weight:750;color:var(--navy);margin:0}
+.iws-card-cat{color:var(--muted);font-size:15px;margin:2px 0 14px}
+.iws-card-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.iws-card-actions span{border:1px solid #c9d6ea;color:var(--blue);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.iws-card-rows{display:grid;gap:8px;font-size:15px}
+.iws-card-rows div{display:flex;gap:10px}
+.iws-card-rows i{font-style:normal;color:var(--muted);min-width:96px}
+.iws-card-note{font-size:13px;color:var(--muted);padding:10px 22px;border-top:1px solid var(--line);background:var(--soft)}
+.iws-steps{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:20px 24px;margin:28px 0}
+.iws-steps strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
+.iws-steps ol{margin:0}
+article.iws-post .iws-quote{margin:36px 0;padding:6px 0 6px 24px;border-left:5px solid var(--gold);font-size:clamp(21px,2.6vw,25px);line-height:1.45;font-weight:750;color:var(--navy)}
+article.iws-post .iws-takeaways{background:var(--navy);border-radius:18px;padding:24px 26px;margin:40px 0}
+article.iws-post .iws-takeaways strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+article.iws-post .iws-takeaways li{color:#eef3fa}
+article.iws-post .iws-takeaways li::marker{color:var(--gold)}
+article.iws-post .iws-author{font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:32px}
+.iws-faq{margin-top:48px}
+.iws-faq details{border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin:10px 0;background:#fff;transition:box-shadow .2s}
+.iws-faq details[open]{box-shadow:0 14px 30px -22px rgba(14,23,38,.45)}
+.iws-faq summary{cursor:pointer;list-style:none;font-weight:650;color:var(--navy);padding:14px 28px 14px 0;position:relative}
+.iws-faq summary::-webkit-details-marker{display:none}
+.iws-faq summary::after{content:"+";position:absolute;right:0;top:10px;font-size:24px;color:var(--blue);transition:transform .2s}
+.iws-faq details[open] summary::after{transform:rotate(45deg)}
+.iws-faq details p{margin:0 0 16px;color:var(--muted)}
+.iws-sources{font-size:15px;background:var(--soft);border-radius:14px;padding:16px 20px 16px 2.2em}
+article.iws-post .iws-cta{position:relative;overflow:hidden;display:block;background:var(--navy);color:#fff;padding:44px 32px;border-radius:22px;margin:56px 0 24px;text-align:center}
+article.iws-post .iws-cta::after{content:"";position:absolute;width:320px;height:320px;right:-120px;top:-140px;border-radius:50%;background:radial-gradient(circle,rgba(21,101,216,.55),transparent 70%);pointer-events:none}
+article.iws-post .iws-cta-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:0;max-width:560px;margin:0 auto}
+article.iws-post .iws-cta h2{color:#fff;margin:0 0 12px;text-align:center}
+article.iws-post .iws-cta h2::before{margin:0 auto 14px;background:#fff;opacity:.5}
+article.iws-post .iws-cta p{display:block;float:none;width:auto;margin:0 0 20px;color:#dbe6f5;text-align:center}
+article.iws-post .iws-cta-actions{display:flex;flex-direction:column;align-items:center;gap:12px;margin:4px 0 22px}
+article.iws-post .iws-cta a.iws-btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:15px 32px;border-radius:999px;font-weight:750;text-decoration:none;line-height:1.2;box-shadow:0 12px 26px -12px rgba(0,0,0,.6);transition:transform .2s,box-shadow .2s}
+article.iws-post .iws-cta a.iws-btn:hover{transform:translateY(-2px)}
+article.iws-post .iws-cta-or{color:#dbe6f5;font-size:16px}
+article.iws-post .iws-cta a.iws-tel{color:#fff;font-weight:700}
+article.iws-post .iws-cta-addr{font-size:14px;color:#a9bbd6;margin:0;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);width:100%}
+.iws-js .iws-reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.iws-js .iws-reveal.is-in{opacity:1;transform:none}
+@media (max-width:640px){article.iws-post{font-size:17px}.iws-toc ol{grid-template-columns:1fr}article.iws-post .iws-cta{padding:34px 20px}article.iws-post table{display:block;overflow-x:auto}}
+@media (prefers-reduced-motion:reduce){.iws-js .iws-reveal{opacity:1;transform:none;transition:none}.iws-progress{display:none}}
+</style>
+<article class="iws-post">
+<div class="iws-progress" aria-hidden="true"><span></span></div>
+<header class="iws-hero">
+<span class="iws-kicker">Google Business Profile</span>
+<h1>Google Business Profile Suspended? A Plan for Window Installers</h1>
+<div class="iws-meta"><span>By Impact Windows SEO</span><span>Updated December 22, 2026</span><span>7 min read</span></div>
+</header>
+<p>It is Monday morning. You search your own company name, the way you do most weeks, and the panel with your photos, reviews, and call button is gone. In its place: nothing. Then you open the email from Google and see the word "suspended."</p>
+<p>The first instinct is to do something fast. Send an appeal. Send another one. Start a fresh profile. Two of those three are things Google tells you not to do, and the first works better with an hour of homework behind it. Here is the order to work in.</p>
+<aside class="iws-steps"><strong>Quick steps</strong>
+<ol>
+<li>Open Google's appeals tool and read the reason and the policy link.</li>
+<li>Compare your profile with the guidelines, starting with name and address.</li>
+<li>Collect documents that show the same name and address as the profile.</li>
+<li>Submit one complete appeal, with every file attached.</li>
+<li>Wait for the email. Do not create a second profile.</li>
+</ol></aside>
+
+<nav class="iws-toc" aria-label="In this guide"><b>In this guide</b><ol><li><a href="#what-does-a-suspension-actually-do">What does a suspension actually do?</a></li><li><a href="#step-1-read-the-reason-before-you-touch-anything">Step 1: Read the reason before you touch anything</a></li><li><a href="#step-2-check-the-five-spots-where-installers-slip">Step 2: Check the five spots where installers slip</a></li><li><a href="#step-3-build-your-evidence-folder-first">Step 3: Build your evidence folder first</a></li><li><a href="#step-4-submit-one-complete-appeal">Step 4: Submit one complete appeal</a></li><li><a href="#step-5-wait-and-avoid-the-two-big-mistakes">Step 5: Wait, and avoid the two big mistakes</a></li><li><a href="#what-if-the-appeal-is-denied">What if the appeal is denied?</a></li><li><a href="#is-it-a-suspension-or-a-review-restriction">Is it a suspension, or a review restriction?</a></li><li><a href="#keep-a-simple-file-so-this-is-easier-next-time">Keep a simple file so this is easier next time</a></li></ol></nav>
+<section class="iws-reveal">
+<h2 id="what-does-a-suspension-actually-do">What does a suspension actually do?</h2>
+<p>Google says it may suspend or disable profiles that do not follow its guidelines. Its help page on suspended profiles describes what happens when a profile is removed: the public cannot go to it, and the owner and managers cannot act on it. You can ask Google to reinstate it, and if Google agrees, the profile comes back along with its owner and managers.</p>
+<p>So this is not a setting you can switch back on. It is a decision, and there is a process for asking Google to look again.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-1-read-the-reason-before-you-touch-anything">Step 1: Read the reason before you touch anything</h2>
+<p>Sign in to the Google Business Profile appeals tool with the account that manages the profile. Select the business, then the decision. According to Google, the tool shows the date of the decision, the reason for it, a link to the policy, whether it can be appealed, and its current status.</p>
+<p>That policy link is your starting point. If it says the problem is your address, spend your time on the address.</p>
+<h3>Is it the profile, or your whole account?</h3>
+<p>Sometimes the restriction sits on the Google account, not on one profile. Google says that when an account is restricted, the Business Profiles it manages are suspended, and you cannot create or claim others. In that case there are two appeals, in order: first the account, from the "My accounts" page, then the profile.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-2-check-the-five-spots-where-installers-slip">Step 2: Check the five spots where installers slip</h2>
+<p>Google asks you to make sure the profile follows all of its guidelines before you appeal. These five apply directly to window and door companies.</p>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDcyMCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNzIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogZml2ZSB0aGluZ3MgdG8gY2hlY2sgYmVmb3JlIGFwcGVhbGluZyBhIHN1c3BlbmRlZCBwcm9maWxlOiBidXNpbmVzcyBuYW1lLCBhZGRyZXNzLCBob21lLWJhc2VkIG9mZmljZSwgbnVtYmVyIG9mIHByb2ZpbGVzLCBwaG9uZSBhbmQgd2Vic2l0ZSIgZm9udC1mYW1pbHk9IkludGVyLCAnU2Vnb2UgVUknLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiPgo8dGl0bGU+SWxsdXN0cmF0aW9uOiBmaXZlIHRoaW5ncyB0byBjaGVjayBiZWZvcmUgYXBwZWFsaW5nIGEgc3VzcGVuZGVkIHByb2ZpbGU6IGJ1c2luZXNzIG5hbWUsIGFkZHJlc3MsIGhvbWUtYmFzZWQgb2ZmaWNlLCBudW1iZXIgb2YgcHJvZmlsZXMsIHBob25lIGFuZCB3ZWJzaXRlPC90aXRsZT4KCjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjcyMCIgZmlsbD0iI2ZmZmZmZiIvPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI4IiBmaWxsPSIjYzlhMjI3Ii8+PHRleHQgeD0iNjAiIHk9IjcwIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiBsZXR0ZXItc3BhY2luZz0iMiI+QkVGT1JFIFlPVSBBUFBFQUw8L3RleHQ+PHRleHQgeD0iNjAiIHk9IjExMCIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iIzBiMjU0NSI+Rml2ZSB0aGluZ3MgdG8gY2hlY2sgb24geW91ciBwcm9maWxlPC90ZXh0Pgo8cmVjdCB4PSI2MCIgeT0iMTQ2IiB3aWR0aD0iMTA4MCIgaGVpZ2h0PSI1MCIgcng9IjEyIiBmaWxsPSIjMGIyNTQ1Ii8+PHRleHQgeD0iODQiIHk9IjE3OCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgdGV4dC1hbmNob3I9InN0YXJ0Ij5DaGVjayB0aGlzPC90ZXh0Pjx0ZXh0IHg9IjMzMCIgeT0iMTc4IiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkNvbmZsaWN0cyB3aXRoIHRoZSBndWlkZWxpbmVzPC90ZXh0Pjx0ZXh0IHg9Ijc2MCIgeT0iMTc4IiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPldoYXQgR29vZ2xlIGFza3MgZm9yPC90ZXh0PjxyZWN0IHg9IjYwIiB5PSIyMDgiIHdpZHRoPSIxMDgwIiBoZWlnaHQ9Ijc0IiByeD0iMTQiIGZpbGw9IiNmNWY4ZmMiIHN0cm9rZT0iI2RmZTVlZSIvPjx0ZXh0IHg9Ijg0IiB5PSIyNTIiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJzdGFydCI+QnVzaW5lc3MgbmFtZTwvdGV4dD48cGF0aCBkPSJNMzMxIDIzOCBsMTQgMTQgTTM0NSAyMzggbC0xNCAxNCIgc3Ryb2tlPSIjYjQ0ODNjIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03NjAgMjQ1IGw1LjYwMDAwMDAwMDAwMDAwMDUgNi40IGwxMS4yMDAwMDAwMDAwMDAwMDEgLTEyLjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzJmN2Q1YiIgc3Ryb2tlLXdpZHRoPSIzLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjM1OCIgeT0iMjQwIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlRhZ2xpbmVzLCBwaG9uZSBudW1iZXJzLCBwcm9kdWN0IG9yPC90ZXh0Pjx0ZXh0IHg9IjM1OCIgeT0iMjY1IiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPmNpdHkgYWRkLW9uczwvdGV4dD48dGV4dCB4PSI3OTAiIHk9IjI0MCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Pbmx5IHRoZSByZWFsLXdvcmxkIG5hbWUgb24geW91cjwvdGV4dD48dGV4dCB4PSI3OTAiIHk9IjI2NSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5zaWducyBhbmQgd2Vic2l0ZTwvdGV4dD48cmVjdCB4PSI2MCIgeT0iMjkyIiB3aWR0aD0iMTA4MCIgaGVpZ2h0PSI3NCIgcng9IjE0IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNkZmU1ZWUiLz48dGV4dCB4PSI4NCIgeT0iMzM2IiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkFkZHJlc3M8L3RleHQ+PHBhdGggZD0iTTMzMSAzMjIgbDE0IDE0IE0zNDUgMzIyIGwtMTQgMTQiIHN0cm9rZT0iI2I0NDgzYyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNzYwIDMyOSBsNS42MDAwMDAwMDAwMDAwMDA1IDYuNCBsMTEuMjAwMDAwMDAwMDAwMDAxIC0xMi44IiBmaWxsPSJub25lIiBzdHJva2U9IiMyZjdkNWIiIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIzNTgiIHk9IjMyNCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5QLk8uIGJveCwgcmVtb3RlIG1haWxib3gsIHVuc3RhZmZlZDwvdGV4dD48dGV4dCB4PSIzNTgiIHk9IjM0OSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij52aXJ0dWFsIG9mZmljZTwvdGV4dD48dGV4dCB4PSI3OTAiIHk9IjMyNCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5UaGUgcmVhbCBwbGFjZSB5b3VyIGJ1c2luZXNzPC90ZXh0Pjx0ZXh0IHg9Ijc5MCIgeT0iMzQ5IiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPm9wZXJhdGVzIGZyb208L3RleHQ+PHJlY3QgeD0iNjAiIHk9IjM3NiIgd2lkdGg9IjEwODAiIGhlaWdodD0iNzQiIHJ4PSIxNCIgZmlsbD0iI2Y1ZjhmYyIgc3Ryb2tlPSIjZGZlNWVlIi8+PHRleHQgeD0iODQiIHk9IjQyMCIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Ib21lLWJhc2VkIG9mZmljZTwvdGV4dD48cGF0aCBkPSJNMzMxIDQwNiBsMTQgMTQgTTM0NSA0MDYgbC0xNCAxNCIgc3Ryb2tlPSIjYjQ0ODNjIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik03NjAgNDEzIGw1LjYwMDAwMDAwMDAwMDAwMDUgNi40IGwxMS4yMDAwMDAwMDAwMDAwMDEgLTEyLjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzJmN2Q1YiIgc3Ryb2tlLXdpZHRoPSIzLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjM1OCIgeT0iNDIwIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkhvbWUgYWRkcmVzcyBzaG93aW5nIHRvIHRoZSBwdWJsaWM8L3RleHQ+PHRleHQgeD0iNzkwIiB5PSI0MjAiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+QWRkcmVzcyBoaWRkZW4sIHNlcnZpY2UgYXJlYSBzZXQ8L3RleHQ+PHJlY3QgeD0iNjAiIHk9IjQ2MCIgd2lkdGg9IjEwODAiIGhlaWdodD0iNzQiIHJ4PSIxNCIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZGZlNWVlIi8+PHRleHQgeD0iODQiIHk9IjUwNCIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5OdW1iZXIgb2YgcHJvZmlsZXM8L3RleHQ+PHBhdGggZD0iTTMzMSA0OTAgbDE0IDE0IE0zNDUgNDkwIGwtMTQgMTQiIHN0cm9rZT0iI2I0NDgzYyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNNzYwIDQ5NyBsNS42MDAwMDAwMDAwMDAwMDA1IDYuNCBsMTEuMjAwMDAwMDAwMDAwMDAxIC0xMi44IiBmaWxsPSJub25lIiBzdHJva2U9IiMyZjdkNWIiIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIzNTgiIHk9IjUwNCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5FeHRyYSBwcm9maWxlcyBmb3IgdGhlIHNhbWUgYnVzaW5lc3M8L3RleHQ+PHRleHQgeD0iNzkwIiB5PSI0OTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+T25lLCB1bmxlc3MgYSBsb2NhdGlvbiBoYXMgaXRzIG93bjwvdGV4dD48dGV4dCB4PSI3OTAiIHk9IjUxNyIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5zdGFmZiBhbmQgYXJlYTwvdGV4dD48cmVjdCB4PSI2MCIgeT0iNTQ0IiB3aWR0aD0iMTA4MCIgaGVpZ2h0PSI3NCIgcng9IjE0IiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiLz48dGV4dCB4PSI4NCIgeT0iNTg4IiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlBob25lIGFuZCB3ZWJzaXRlPC90ZXh0PjxwYXRoIGQ9Ik0zMzEgNTc0IGwxNCAxNCBNMzQ1IDU3NCBsLTE0IDE0IiBzdHJva2U9IiNiNDQ4M2MiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTc2MCA1ODEgbDUuNjAwMDAwMDAwMDAwMDAwNSA2LjQgbDExLjIwMDAwMDAwMDAwMDAwMSAtMTIuOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmY3ZDViIiBzdHJva2Utd2lkdGg9IjMuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iMzU4IiB5PSI1NzYiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+TnVtYmVycyBvciBsaW5rcyB0aGF0IHJlZGlyZWN0PC90ZXh0Pjx0ZXh0IHg9IjM1OCIgeT0iNjAxIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPmVsc2V3aGVyZTwvdGV4dD48dGV4dCB4PSI3OTAiIHk9IjU3NiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5BIG51bWJlciB5b3UgY29udHJvbCBhbmQgeW91ciBvd248L3RleHQ+PHRleHQgeD0iNzkwIiB5PSI2MDEiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+d2Vic2l0ZTwvdGV4dD4KPGc+PHJlY3QgeD0iOTkwIiB5PSI0NiIgd2lkdGg9IjE1MCIgaGVpZ2h0PSIyNiIgcng9IjEzIiBmaWxsPSIjMGIyNTQ1IiBvcGFjaXR5PSIuOSIvPjx0ZXh0IHg9IjEwNjUiIHk9IjYzIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMS4yIj5JTExVU1RSQVRJT048L3RleHQ+PC9nPgo8dGV4dCB4PSI2MCIgeT0iNjYyIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlRoZSByZWFzb24gc2hvd24gaW4gdGhlIGFwcGVhbHMgdG9vbCBjb21lcyBmaXJzdC4gVXNlIHRoaXMgbGlzdCB0byBjYXRjaCBhbnl0aGluZyBlbHNlLjwvdGV4dD4KPHRleHQgeD0iNjAiIHk9IjY5NCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzViNjY3OCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Tb3VyY2U6IEdvb2dsZSdzIEd1aWRlbGluZXMgZm9yIHJlcHJlc2VudGluZyB5b3VyIGJ1c2luZXNzLCBjaGVja2VkIERlY2VtYmVyIDIyLCAyMDI2LiBOb3QgYSBzY3JlZW5zaG90IG9mIEdvb2dsZS48L3RleHQ+Cgo8L3N2Zz4K" alt="Illustration of five things to check before an appeal: business name without add-ons, a real address, a hidden home address, one profile per business, and a phone and website you control." loading="lazy" decoding="async"><figcaption>Illustration: a pre-appeal check based on Google&#x27;s guidelines, read December 22, 2026.</figcaption></figure>
+<ul>
+<li><strong>The name.</strong> Google wants your real-world name, as used on your storefront, website, and stationery. It says unnecessary information in the name "isn't permitted, and could result in the suspension of your Business Profile." Its examples of what to leave out include taglines, phone numbers, and service or location details. If your trucks say "Your Window Company," the profile should not say "Your Window Company Impact Windows Fort Lauderdale."</li>
+<li><strong>The address.</strong> P.O. boxes and mailboxes at remote locations are not acceptable. Neither is a virtual office, which Google describes as a mailing address you rent but do not operate from. A co-working office needs clear signage, customers received there during business hours, and your own staff on site during those hours.</li>
+<li><strong>The home office.</strong> If you run the company from home and travel to customers, Google says to hide the address and use a service area.</li>
+<li><strong>Extra profiles.</strong> Google says there should be one profile per business. A service business can have one for each location only when each has its own service area and its own staff.</li>
+<li><strong>The phone and website.</strong> The number must be under your direct control. Google does not allow numbers or links that redirect people to landing pages or phone numbers other than those of the actual business.</li>
+</ul>
+<p>Look at the last few edits too. Google says significant changes to a name or category may be rejected, because edits that change the nature of a business are often fraudulent. A real rebrand can look like that from the outside, so be ready to show it is real.</p>
+<p>If the profile will not let you make a correction while it is suspended, write down what is wrong and what the correct detail is. You will have a place to explain it in the appeal.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-3-build-your-evidence-folder-first">Step 3: Build your evidence folder first</h2>
+<p>Evidence is optional, but Google says it can strengthen an appeal, and it recommends preparing your documents before you submit. It lists four kinds:</p>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDY0MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogZXZpZGVuY2UgZm9yIGFuIGFwcGVhbDogYnVzaW5lc3MgcmVnaXN0cmF0aW9uLCBidXNpbmVzcyBsaWNlbnNlLCB0YXggY2VydGlmaWNhdGVzLCB1dGlsaXR5IGJpbGwuIFRoZSBuYW1lIGFuZCBhZGRyZXNzIG9uIGVhY2ggZG9jdW1lbnQgc2hvdWxkIG1hdGNoIHRoZSBwcm9maWxlIiBmb250LWZhbWlseT0iSW50ZXIsICdTZWdvZSBVSScsIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiI+Cjx0aXRsZT5JbGx1c3RyYXRpb246IGV2aWRlbmNlIGZvciBhbiBhcHBlYWw6IGJ1c2luZXNzIHJlZ2lzdHJhdGlvbiwgYnVzaW5lc3MgbGljZW5zZSwgdGF4IGNlcnRpZmljYXRlcywgdXRpbGl0eSBiaWxsLiBUaGUgbmFtZSBhbmQgYWRkcmVzcyBvbiBlYWNoIGRvY3VtZW50IHNob3VsZCBtYXRjaCB0aGUgcHJvZmlsZTwvdGl0bGU+Cgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2NDAiIGZpbGw9IiNmZmZmZmYiLz4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iOCIgZmlsbD0iI2M5YTIyNyIvPjx0ZXh0IHg9IjYwIiB5PSI3MCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgbGV0dGVyLXNwYWNpbmc9IjIiPllPVVIgRVZJREVOQ0UgRk9MREVSPC90ZXh0Pjx0ZXh0IHg9IjYwIiB5PSIxMTAiIGZvbnQtc2l6ZT0iMzIiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwYjI1NDUiPkRvY3VtZW50cyBHb29nbGUgc2F5cyBjYW4gaGVscCBhbiBhcHBlYWw8L3RleHQ+CjxyZWN0IHg9IjYwIiB5PSIxNTYiIHdpZHRoPSI1NjAiIGhlaWdodD0iNzYiIHJ4PSIxNiIgZmlsbD0iI2Y1ZjhmYyIgc3Ryb2tlPSIjZGZlNWVlIiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4MiAxNzEpIj48cGF0aCBkPSJNMCAwaDI0bDEyIDEydjM0SDB6IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMwYjI1NDUiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik04IDIwaDIwTTggMjhoMjBNOCAzNmgxMiIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PHRleHQgeD0iMTQwIiB5PSIyMDEiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJzdGFydCI+T2ZmaWNpYWwgYnVzaW5lc3MgcmVnaXN0cmF0aW9uPC90ZXh0PjxyZWN0IHg9IjYwIiB5PSIyNDgiIHdpZHRoPSI1NjAiIGhlaWdodD0iNzYiIHJ4PSIxNiIgZmlsbD0iI2Y1ZjhmYyIgc3Ryb2tlPSIjZGZlNWVlIiBzdHJva2Utd2lkdGg9IjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4MiAyNjMpIj48cGF0aCBkPSJNMCAwaDI0bDEyIDEydjM0SDB6IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMwYjI1NDUiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik04IDIwaDIwTTggMjhoMjBNOCAzNmgxMiIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PHRleHQgeD0iMTQwIiB5PSIyOTMiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJzdGFydCI+QnVzaW5lc3MgbGljZW5zZTwvdGV4dD48cmVjdCB4PSI2MCIgeT0iMzQwIiB3aWR0aD0iNTYwIiBoZWlnaHQ9Ijc2IiByeD0iMTYiIGZpbGw9IiNmNWY4ZmMiIHN0cm9rZT0iI2RmZTVlZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODIgMzU1KSI+PHBhdGggZD0iTTAgMGgyNGwxMiAxMnYzNEgweiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjMGIyNTQ1IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNOCAyMGgyME04IDI4aDIwTTggMzZoMTIiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjx0ZXh0IHg9IjE0MCIgeT0iMzg1IiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlRheCBjZXJ0aWZpY2F0ZXM8L3RleHQ+PHJlY3QgeD0iNjAiIHk9IjQzMiIgd2lkdGg9IjU2MCIgaGVpZ2h0PSI3NiIgcng9IjE2IiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgyIDQ0NykiPjxwYXRoIGQ9Ik0wIDBoMjRsMTIgMTJ2MzRIMHoiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzBiMjU0NSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTggMjBoMjBNOCAyOGgyME04IDM2aDEyIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48dGV4dCB4PSIxNDAiIHk9IjQ3NyIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5VdGlsaXR5IGJpbGw6IGVsZWN0cmljaXR5LCBwaG9uZSwgd2F0ZXIsIGludGVybmV0PC90ZXh0Pgo8cmVjdCB4PSI3NDAiIHk9IjE1NiIgd2lkdGg9IjQwMCIgaGVpZ2h0PSIxMzYiIHJ4PSIxOCIgZmlsbD0iIzBiMjU0NSIvPjx0ZXh0IHg9Ijc2OCIgeT0iMTkwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPk9OIFRIRSBET0NVTUVOVDwvdGV4dD48dGV4dCB4PSI3NjgiIHk9IjIyOCIgZm9udC1zaXplPSIyMyIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Zb3VyIFdpbmRvdyBDb21wYW55PC90ZXh0Pjx0ZXh0IHg9Ijc2OCIgeT0iMjYyIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjZGJlNmY1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPllvdXIgc3RyZWV0IGFkZHJlc3MsIGNpdHksIFpJUDwvdGV4dD4KPHJlY3QgeD0iNzQwIiB5PSIzNzIiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTM2IiByeD0iMTgiIGZpbGw9IiMwYjI1NDUiLz48dGV4dCB4PSI3NjgiIHk9IjQwNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgdGV4dC1hbmNob3I9InN0YXJ0Ij5PTiBUSEUgUFJPRklMRTwvdGV4dD48dGV4dCB4PSI3NjgiIHk9IjQ0NCIgZm9udC1zaXplPSIyMyIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Zb3VyIFdpbmRvdyBDb21wYW55PC90ZXh0Pjx0ZXh0IHg9Ijc2OCIgeT0iNDc4IiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjZGJlNmY1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPllvdXIgc3RyZWV0IGFkZHJlc3MsIGNpdHksIFpJUDwvdGV4dD4KPGNpcmNsZSBjeD0iOTQwIiBjeT0iMzMyIiByPSIzMCIgZmlsbD0iI2M5YTIyNyIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjUiLz4KPHBhdGggZD0iTTkyOCAzMjVoMjRNOTI4IDMzOWgyNCIgc3Ryb2tlPSIjMGIyNTQ1IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8dGV4dCB4PSI5ODYiIHk9IjMzOSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5zaG91bGQgbWF0Y2g8L3RleHQ+CjxwYXRoIGQ9Ik02NDAgMzMyaDY0IiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTY5NCAzMjJsMTIgMTBsLTEyIDEwIiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CjxnPjxyZWN0IHg9Ijk5MCIgeT0iNDYiIHdpZHRoPSIxNTAiIGhlaWdodD0iMjYiIHJ4PSIxMyIgZmlsbD0iIzBiMjU0NSIgb3BhY2l0eT0iLjkiLz48dGV4dCB4PSIxMDY1IiB5PSI2MyIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgbGV0dGVyLXNwYWNpbmc9IjEuMiI+SUxMVVNUUkFUSU9OPC90ZXh0PjwvZz4KPHRleHQgeD0iNjAiIHk9IjU2NiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5FdmlkZW5jZSBpcyBvcHRpb25hbCwgYW5kIHlvdSBjYW4gYXR0YWNoIG1vcmUgdGhhbiBvbmUgZmlsZS4gSGF2ZSBpdCByZWFkeSBiZWZvcmUgeW91IG9wZW4gdGhlIHRvb2wuPC90ZXh0Pgo8dGV4dCB4PSI2MCIgeT0iNjA0IiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNWI2Njc4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlNvdXJjZTogR29vZ2xlIEJ1c2luZXNzIFByb2ZpbGUgSGVscCwgRml4IHN1c3BlbmRlZCBvciBkaXNhYmxlZCBwcm9maWxlcywgY2hlY2tlZCBEZWNlbWJlciAyMiwgMjAyNi48L3RleHQ+Cgo8L3N2Zz4K" alt="Illustration of an evidence folder with business registration, business license, tax certificates and a utility bill, showing that the name and address on each document should match the profile." loading="lazy" decoding="async"><figcaption>Illustration: the documents Google lists as helpful evidence.</figcaption></figure>
+<p>The detail that matters most is the match. Google's tip is to check that the business name and address on each document match the profile you are appealing. If your license shows an old suite number, get that sorted out, or choose a document that is current, before you file.</p>
+<p class="iws-quote"><strong>You get one submission. Treat it like a permit package: complete, consistent, and checked before it goes in.</strong></p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-4-submit-one-complete-appeal">Step 4: Submit one complete appeal</h2>
+<p>In the appeals tool, choose the profile and the decision, attach your files, and use the text box to explain why the profile should be reinstated. Google notes that "Appeals can only be submitted once," and you tick a box confirming that your evidence is attached before you send it.</p>
+<p>Keep the explanation short and factual. A sample to adapt, using only what is true for your company:</p>
+<ul>
+<li><strong>Who you are:</strong> "We install windows and doors. We operate from the address on this profile."</li>
+<li><strong>What was wrong:</strong> "Our business name included the words 'impact windows.' Our registered name does not, and this is the correct name."</li>
+<li><strong>What you attached:</strong> "Attached are our business registration and a current electric bill. Both show the same name and address."</li>
+</ul>
+<p>If nothing was wrong, say so plainly and let the documents carry it. Do not guess at a violation you did not commit.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-5-wait-and-avoid-the-two-big-mistakes">Step 5: Wait, and avoid the two big mistakes</h2>
+<p>Google's help center says reviews and decisions "can take up to 5 business days," and the answer comes by email. You can check the status in the appeals tool at any time.</p>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDY5MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjkwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogdGhlIGFwcGVhbCBwYXRoLiBSZWFkIHRoZSBkZWNpc2lvbiwgZml4IGFuZCBnYXRoZXIsIHN1Ym1pdCBvbmUgYXBwZWFsLCBHb29nbGUgcmV2aWV3cyBpdCwgdGhlbiBhcHByb3ZlZCBvciBub3QgYXBwcm92ZWQgd2l0aCBhIHBvc3NpYmxlIGFkZGl0aW9uYWwgcmV2aWV3IiBmb250LWZhbWlseT0iSW50ZXIsICdTZWdvZSBVSScsIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiI+Cjx0aXRsZT5JbGx1c3RyYXRpb246IHRoZSBhcHBlYWwgcGF0aC4gUmVhZCB0aGUgZGVjaXNpb24sIGZpeCBhbmQgZ2F0aGVyLCBzdWJtaXQgb25lIGFwcGVhbCwgR29vZ2xlIHJldmlld3MgaXQsIHRoZW4gYXBwcm92ZWQgb3Igbm90IGFwcHJvdmVkIHdpdGggYSBwb3NzaWJsZSBhZGRpdGlvbmFsIHJldmlldzwvdGl0bGU+Cgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2OTAiIGZpbGw9IiNmZmZmZmYiLz4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iOCIgZmlsbD0iI2M5YTIyNyIvPjx0ZXh0IHg9IjYwIiB5PSI3MCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgbGV0dGVyLXNwYWNpbmc9IjIiPlRIRSBBUFBFQUwgUEFUSDwvdGV4dD48dGV4dCB4PSI2MCIgeT0iMTEwIiBmb250LXNpemU9IjMyIiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjMGIyNTQ1Ij5XaGF0IGhhcHBlbnMgYWZ0ZXIgYSBzdXNwZW5zaW9uPC90ZXh0Pgo8cmVjdCB4PSI2MCIgeT0iMTYwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjExMiIgcng9IjE4IiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjIxNS4wIiB5PSIxOTciIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJlYWQgdGhlIGRlY2lzaW9uPC90ZXh0Pjx0ZXh0IHg9IjIxNS4wIiB5PSIyMjMiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM1YjY2NzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJlYXNvbiwgZGF0ZSBhbmQgcG9saWN5IGxpbms8L3RleHQ+PHRleHQgeD0iMjE1LjAiIHk9IjI0OSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzViNjY3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+YXJlIGluIHRoZSBhcHBlYWxzIHRvb2w8L3RleHQ+CjxyZWN0IHg9IjQ0NSIgeT0iMTYwIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjExMiIgcng9IjE4IiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYwMC4wIiB5PSIxOTciIGZvbnQtc2l6ZT0iMjEiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZpeCBhbmQgZ2F0aGVyPC90ZXh0Pjx0ZXh0IHg9IjYwMC4wIiB5PSIyMjMiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM1YjY2NzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZvbGxvdyB0aGUgZ3VpZGVsaW5lcyw8L3RleHQ+PHRleHQgeD0iNjAwLjAiIHk9IjI0OSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzViNjY3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Y29sbGVjdCB5b3VyIGRvY3VtZW50czwvdGV4dD4KPHJlY3QgeD0iODMwIiB5PSIxNjAiIHdpZHRoPSIzMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iIzBiMjU0NSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iOTg1LjAiIHk9IjE5NyIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U3VibWl0IHRoZSBhcHBlYWw8L3RleHQ+PHRleHQgeD0iOTg1LjAiIHk9IjIyMyIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iI2RiZTZmNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+T25lIHN1Ym1pc3Npb24gb25seSw8L3RleHQ+PHRleHQgeD0iOTg1LjAiIHk9IjI0OSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iI2RiZTZmNSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+c28gYXR0YWNoIGV2ZXJ5dGhpbmcgZmlyc3Q8L3RleHQ+CjxwYXRoIGQ9Ik0zODIgMjE2SDQzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00MjEgMjA3TDQzMiAyMTZMNDIxIDIyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8cGF0aCBkPSJNNzY3IDIxNkg4MTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNODA2IDIwN0w4MTcgMjE2TDgwNiAyMjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggZD0iTTk4NSAyODRWMzE2IiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTk3NiAzMDdMOTg1IDMxOEw5OTQgMzA3IiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CjxyZWN0IHg9IjgzMCIgeT0iMzMyIiB3aWR0aD0iMzEwIiBoZWlnaHQ9Ijk2IiByeD0iMTgiIGZpbGw9IiNmNWY4ZmMiIHN0cm9rZT0iI2RmZTVlZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iOTg1LjAiIHk9IjM2MSIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+R29vZ2xlIHJldmlld3MgaXQ8L3RleHQ+PHRleHQgeD0iOTg1LjAiIHk9IjM4NyIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzViNjY3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VXAgdG8gNSBidXNpbmVzcyBkYXlzLDwvdGV4dD48dGV4dCB4PSI5ODUuMCIgeT0iNDEzIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNWI2Njc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5kZWNpc2lvbiBjb21lcyBieSBlbWFpbDwvdGV4dD4KPHBhdGggZD0iTTk4NSA0NDBWNDY2SDYwMFY0ODYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNTkxIDQ3N0w2MDAgNDg4TDYwOSA0NzciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggZD0iTTk4NSA0NDBWNDg2IiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTk3NiA0NzdMOTg1IDQ4OEw5OTQgNDc3IiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CjxyZWN0IHg9IjQ0NSIgeT0iNTAyIiB3aWR0aD0iMzEwIiBoZWlnaHQ9Ijk2IiByeD0iMTgiIGZpbGw9IiNlOWY0ZWUiIHN0cm9rZT0iIzJmN2Q1YiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjAwLjAiIHk9IjU0NCIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzJmN2Q1YiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QXBwcm92ZWQ8L3RleHQ+PHRleHQgeD0iNjAwLjAiIHk9IjU3MCIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VGhlIHByb2ZpbGUgaXMgcmVpbnN0YXRlZDwvdGV4dD4KPHJlY3QgeD0iODMwIiB5PSI1MDIiIHdpZHRoPSIzMTAiIGhlaWdodD0iOTYiIHJ4PSIxOCIgZmlsbD0iI2ZhZWVlYyIgc3Ryb2tlPSIjYjQ0ODNjIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI5ODUuMCIgeT0iNTMxIiBmb250LXNpemU9IjIxIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjYjQ0ODNjIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Ob3QgYXBwcm92ZWQ8L3RleHQ+PHRleHQgeD0iOTg1LjAiIHk9IjU1NyIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UmVxdWVzdCBhbiBhZGRpdGlvbmFsIHJldmlldzwvdGV4dD48dGV4dCB4PSI5ODUuMCIgeT0iNTgzIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj53aXRoIGV2aWRlbmNlIHlvdSBoYWQgbm90IGFkZGVkPC90ZXh0Pgo8cmVjdCB4PSI2MCIgeT0iMzMyIiB3aWR0aD0iMzEwIiBoZWlnaHQ9IjI2NiIgcng9IjE4IiBmaWxsPSIjZmJmNmU0IiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSI4NCIgeT0iMzcyIiBmb250LXNpemU9IjIxIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPldoaWxlIHlvdSB3YWl0PC90ZXh0Pgo8cGF0aCBkPSJNODQgNDAybDE0IDE0TTk4IDQwMmwtMTQgMTQiIHN0cm9rZT0iI2I0NDgzYyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHRleHQgeD0iMTE0IiB5PSI0MTYiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+RG8gbm90IGNyZWF0ZSBhIG5ldzwvdGV4dD4KPHRleHQgeD0iMTE0IiB5PSI0NDAiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+cHJvZmlsZSBmb3IgdGhlIGJ1c2luZXNzPC90ZXh0Pgo8cGF0aCBkPSJNODQgNDcwbDE0IDE0TTk4IDQ3MGwtMTQgMTQiIHN0cm9rZT0iI2I0NDgzYyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHRleHQgeD0iMTE0IiB5PSI0ODQiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+RG8gbm90IHNlbmQgcmVwZWF0PC90ZXh0Pgo8dGV4dCB4PSIxMTQiIHk9IjUwOCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5hcHBlYWxzIGZvciB0aGUgaXNzdWU8L3RleHQ+CjxwYXRoIGQ9Ik04MiA1NDQgbDUuNjAwMDAwMDAwMDAwMDAwNSA2LjQgbDExLjIwMDAwMDAwMDAwMDAwMSAtMTIuOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmY3ZDViIiBzdHJva2Utd2lkdGg9IjMuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjx0ZXh0IHg9IjExNCIgeT0iNTUwIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkNoZWNrIHRoZSBzdGF0dXMgaW4gdGhlPC90ZXh0Pgo8dGV4dCB4PSIxMTQiIHk9IjU3NCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5hcHBlYWxzIHRvb2w8L3RleHQ+CjxnPjxyZWN0IHg9Ijk5MCIgeT0iNDYiIHdpZHRoPSIxNTAiIGhlaWdodD0iMjYiIHJ4PSIxMyIgZmlsbD0iIzBiMjU0NSIgb3BhY2l0eT0iLjkiLz48dGV4dCB4PSIxMDY1IiB5PSI2MyIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgbGV0dGVyLXNwYWNpbmc9IjEuMiI+SUxMVVNUUkFUSU9OPC90ZXh0PjwvZz4KPHRleHQgeD0iNjAiIHk9IjY1MCIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzViNjY3OCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Tb3VyY2U6IEdvb2dsZSBCdXNpbmVzcyBQcm9maWxlIEhlbHAsIGNoZWNrZWQgRGVjZW1iZXIgMjIsIDIwMjYuIEEgcGF0aCwgbm90IGEgcHJvbWlzZTogR29vZ2xlIGRlY2lkZXMgZWFjaCBhcHBlYWwuPC90ZXh0PgoKPC9zdmc+Cg==" alt="Illustration of the appeal path: read the decision, fix and gather, submit one appeal, Google reviews it, then the appeal is approved, or not approved with a possible additional review." loading="lazy" decoding="async"><figcaption>Illustration of the appeal path. Not a screenshot of Google.</figcaption></figure>
+<p>While you wait, Google is direct about two things:</p>
+<ul>
+<li><strong>Do not create a new Business Profile for the same business.</strong></li>
+<li><strong>Do not submit multiple appeals for the same issue</strong> before you have a decision.</li>
+</ul>
+<p>Your website and phone still work, so keep answering leads from other places as usual. And be careful with anyone who promises to get you reinstated. Google makes that decision, and nobody outside Google can promise it.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="what-if-the-appeal-is-denied">What if the appeal is denied?</h2>
+<p>A denial is not always the end. Google says it may be able to do an additional review of a denied request, and that you can include evidence you did not add the first time. So go back to the stated reason, find the document or correction you were missing, and send that. Repeating the same argument gives the reviewer nothing new to look at.</p>
+<p>If the honest answer is that the profile does not qualify, for example because the address is a rented mailbox, better paperwork will not change that. Fix the underlying setup first.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="is-it-a-suspension-or-a-review-restriction">Is it a suspension, or a review restriction?</h2>
+<p>These are different problems. If Google decides a business has broken its fake engagement policy, it may block new reviews for a set period, unpublish existing ones for a set period, or show a warning that fake reviews were removed. Google says it emails owners about these restrictions and that they can be appealed. The best prevention is asking for reviews the right way, which we cover in <a href="https://impactwindowsseo.com/google-review-request-wording-window-companies/">how to ask for Google reviews without breaking Google's rules</a>.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="keep-a-simple-file-so-this-is-easier-next-time">Keep a simple file so this is easier next time</h2>
+<p>These are our suggestions, not Google requirements:</p>
+<ul>
+<li>Keep a current registration, license, and utility bill in one folder.</li>
+<li>Write down who has access to the profile, and remove people who have left.</li>
+<li>Keep a dated note of every change to the name, address, or category.</li>
+<li>Save your own job photos somewhere other than Google. Our <a href="https://impactwindowsseo.com/google-business-profile-photos-for-installers/">photo shot list for window installers</a> gives you a set worth keeping.</li>
+</ul>
+<p>Once the profile is back and accurate, our <a href="https://impactwindowsseo.com/google-business-profile-playbook-window-companies/">Google Business Profile playbook for window companies</a> covers what to work on next.</p>
+
+<aside class="iws-takeaways"><strong>Key takeaways</strong>
+<ul>
+<li>Read the reason and policy link in the appeals tool before you do anything else.</li>
+<li>Check name, address, home office, duplicate profiles, and phone against Google's guidelines.</li>
+<li>Match the name and address on every document to the profile.</li>
+<li>Appeals can only be submitted once, so attach everything the first time.</li>
+<li>Google says a decision can take up to 5 business days. Do not open a new profile while you wait.</li>
+<li>If you are denied, ask for an additional review and bring new evidence.</li>
+</ul></aside>
+
+<p class="iws-author">Written by Impact Windows SEO, a Fort Lauderdale SEO agency for window and door companies and a sister company of RankLogic SEO. Google's guidance quoted here was checked on December 22, 2026, and applies to businesses in the United States. The process differs in parts of Europe. Google updates its help pages, so read the current versions before you appeal.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="sources">Sources</h2>
+<ul class="iws-sources">
+<li><a href="https://support.google.com/business/answer/4569145">Google Business Profile Help: Fix suspended or disabled profiles</a></li>
+<li><a href="https://support.google.com/business/answer/13597551">Google Business Profile Help: Appeal Business Profile content and profile restrictions</a></li>
+<li><a href="https://support.google.com/business/answer/3038177">Google Business Profile Help: Guidelines for representing your business on Google</a></li>
+<li><a href="https://support.google.com/business/answer/13762416">Google Business Profile Help: Overview of Google Business Profile policies</a></li>
+<li><a href="https://support.google.com/business/answer/14114287">Google Business Profile Help: Business Profile restrictions for policy violations</a></li>
+</ul></section>
+
+<section class="iws-faq iws-reveal">
+<h2 id="faq">Frequently asked questions</h2>
+<details open><summary>How long does a Google Business Profile appeal take?</summary>
+<p>Google&#x27;s help center says appeal reviews and decisions can take up to 5 business days, and that the decision arrives by email. You can check the status in the Google Business Profile appeals tool.</p></details>
+<details><summary>Can I create a new profile if mine is suspended?</summary>
+<p>No. Google&#x27;s instructions say not to create a new Business Profile for the same business. Appeal the suspended profile instead.</p></details>
+<details><summary>What documents help a Business Profile appeal?</summary>
+<p>Google lists official business registration, a business license, tax certificates, and utility bills such as electricity, phone, water, or internet. The business name and address on them should match the profile.</p></details>
+<details><summary>What can I do if Google denies my appeal?</summary>
+<p>Google says it may be able to do an additional review of a denied request, and that you can provide evidence that was not in your original appeal. A second review does not mean the decision will change.</p></details>
+</section>
+<section class="iws-cta iws-reveal"><div class="iws-cta-inner">
+<h2>Want to see where your window company stands?</h2>
+<p>Request a free SEO audit. We review your Google Business Profile, your website, and your top local competitors, then send you a written report.</p>
+<div class="iws-cta-actions"><a class="iws-btn" href="https://impactwindowsseo.com/contact/">Request my free audit</a><span class="iws-cta-or">Or call <a class="iws-tel" href="tel:+19547066785">(954) 706-6785</a></span></div>
+<p class="iws-cta-addr">Impact Windows SEO &middot; 5840 Lakeshore Drive, Fort Lauderdale, FL 33312</p>
+</div></section>
+</article>
+<script>
+(function(){
+  var a=document.querySelector('article.iws-post'); if(!a) return;
+  a.classList.add('iws-js');
+  var items=a.querySelectorAll('.iws-reveal');
+  var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(still||!('IntersectionObserver' in window)){for(var i=0;i<items.length;i++){items[i].classList.add('is-in');}}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    for(var j=0;j<items.length;j++){io.observe(items[j]);}}
+  var bar=a.querySelector('.iws-progress span');
+  function prog(){if(!bar)return;var r=a.getBoundingClientRect();var h=r.height-window.innerHeight;var v=h>0?Math.min(1,Math.max(0,-r.top/h)):1;bar.style.transform='scaleX('+v+')';}
+  window.addEventListener('scroll',prog,{passive:true}); prog();
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://impactwindowsseo.com/#organization",
+      "name": "Impact Windows SEO",
+      "url": "https://impactwindowsseo.com/",
+      "telephone": "+1-954-706-6785",
+      "description": "SEO agency for impact window contractors and window and door installation companies.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5840 Lakeshore Drive",
+        "addressLocality": "Fort Lauderdale",
+        "addressRegion": "FL",
+        "postalCode": "33312",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "State",
+        "name": "Florida"
+      },
+      "knowsAbout": [
+        "Local SEO",
+        "Google Business Profile optimization",
+        "SEO for window and door contractors",
+        "Impact window marketing"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://impactwindowsseo.com/google-business-profile-suspended-window-installers/#webpage",
+      "url": "https://impactwindowsseo.com/google-business-profile-suspended-window-installers/",
+      "name": "Google Business Profile Suspended? A Plan for Window Installers",
+      "isPartOf": {
+        "@id": "https://impactwindowsseo.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://impactwindowsseo.com/google-business-profile-suspended-window-installers/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://impactwindowsseo.com/google-business-profile-suspended-window-installers/#article",
+      "mainEntityOfPage": {
+        "@id": "https://impactwindowsseo.com/google-business-profile-suspended-window-installers/#webpage"
+      },
+      "headline": "Google Business Profile Suspended? A Plan for Window Installers",
+      "description": "Google suspended your window company's Business Profile? See what to check, which documents to gather, and how the one-time appeal works, step by step.",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "author": {
+        "@id": "https://impactwindowsseo.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://impactwindowsseo.com/#organization"
+      },
+      "inLanguage": "en-US",
+      "keywords": "google business profile suspended, google business profile appeal, google business profile reinstatement, business profile suspension, google business profile guidelines"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://impactwindowsseo.com/google-business-profile-suspended-window-installers/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://impactwindowsseo.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://impactwindowsseo.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Google Business Profile Suspended? A Plan for Window Installers",
+          "item": "https://impactwindowsseo.com/google-business-profile-suspended-window-installers/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://impactwindowsseo.com/google-business-profile-suspended-window-installers/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does a Google Business Profile appeal take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google's help center says appeal reviews and decisions can take up to 5 business days, and that the decision arrives by email. You can check the status in the Google Business Profile appeals tool."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I create a new profile if mine is suspended?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google's instructions say not to create a new Business Profile for the same business. Appeal the suspended profile instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What documents help a Business Profile appeal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google lists official business registration, a business license, tax certificates, and utility bills such as electricity, phone, water, or internet. The business name and address on them should match the profile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I do if Google denies my appeal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google says it may be able to do an additional review of a denied request, and that you can provide evidence that was not in your original appeal. A second review does not mean the decision will change."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

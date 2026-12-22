@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Illustration: a placeholder window company profile marked Suspended with a four-step plan, read the reason, fix the profile, gather documents, appeal once" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Illustration: a placeholder window company profile marked Suspended with a four-step plan, read the reason, fix the profile, gather documents, appeal once</title>
+
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2545"/><stop offset="1" stop-color="#13315c"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<rect x="738" y="122" width="410" height="400" rx="24" fill="#c9a227" fill-opacity=".28"/>
+<rect x="724" y="108" width="410" height="400" rx="24" fill="#ffffff"/>
+<g transform="translate(756 142)"><rect width="66" height="66" rx="16" fill="#f5f8fc" stroke="#dfe5ee" stroke-width="2"/>
+<rect x="15" y="14" width="36" height="38" rx="3" fill="none" stroke="#0b2545" stroke-width="4"/><path d="M33 14v38M15 33h36" stroke="#0b2545" stroke-width="4"/></g>
+<text x="842" y="168" font-size="22" font-weight="750" fill="#0b2545" text-anchor="start">Your Window Company</text>
+<rect x="842" y="182" width="128" height="30" rx="15" fill="#b4483c"/>
+<text x="906" y="202" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Suspended</text>
+<path d="M756 246H1102" stroke="#dfe5ee" stroke-width="2"/>
+<text x="756" y="280" font-size="14" font-weight="700" fill="#8a6d12" text-anchor="start">THE PLAN</text>
+<circle cx="772" cy="312" r="15" fill="#0b2545"/><text x="772" y="318" font-size="16" font-weight="800" fill="#c9a227" text-anchor="middle">1</text><text x="802" y="318" font-size="21" font-weight="650" fill="#0e1726" text-anchor="start">Read the reason</text><circle cx="772" cy="362" r="15" fill="#0b2545"/><text x="772" y="368" font-size="16" font-weight="800" fill="#c9a227" text-anchor="middle">2</text><text x="802" y="368" font-size="21" font-weight="650" fill="#0e1726" text-anchor="start">Fix the profile</text><circle cx="772" cy="412" r="15" fill="#0b2545"/><text x="772" y="418" font-size="16" font-weight="800" fill="#c9a227" text-anchor="middle">3</text><text x="802" y="418" font-size="21" font-weight="650" fill="#0e1726" text-anchor="start">Gather documents</text><circle cx="772" cy="462" r="15" fill="#0b2545"/><text x="772" y="468" font-size="16" font-weight="800" fill="#c9a227" text-anchor="middle">4</text><text x="802" y="468" font-size="21" font-weight="650" fill="#0e1726" text-anchor="start">Appeal once</text>
+<rect x="72" y="92" width="64" height="5" rx="3" fill="#c9a227"/>
+<text x="72" y="140" font-size="18" font-weight="700" fill="#c9a227" letter-spacing="2">GOOGLE BUSINESS PROFILE</text>
+<text x="72" y="212" font-size="56" font-weight="800" fill="#ffffff" text-anchor="start">Profile suspended?</text>
+<text x="72" y="280" font-size="56" font-weight="800" fill="#ffffff" text-anchor="start">A fix-it plan for</text>
+<text x="72" y="348" font-size="56" font-weight="800" fill="#c9a227" text-anchor="start">window installers</text>
+<text x="72" y="408" font-size="22" font-weight="400" fill="#dbe6f5" text-anchor="start">Check the rules, collect your proof,</text>
+<text x="72" y="440" font-size="22" font-weight="400" fill="#dbe6f5" text-anchor="start">and make your one appeal count.</text>
+<text x="72" y="560" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Impact Windows SEO</text>
+<text x="72" y="586" font-size="15" font-weight="400" fill="#a9bbd6" text-anchor="start">Sister company of RankLogic SEO</text>
+<g><rect x="984" y="560" width="150" height="26" rx="13" fill="#0b2545" opacity=".9"/><text x="1059" y="577" font-size="13" font-weight="700" fill="#c9a227" text-anchor="middle" letter-spacing="1.2">ILLUSTRATION</text></g>
+
+</svg>
