@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Illustration: pages on an old window company website, each with an arrow to its place on the new website" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Illustration: pages on an old window company website, each with an arrow to its place on the new website</title>
+
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2545"/><stop offset="1" stop-color="#13315c"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<g transform="translate(652 126)">
+<rect x="12" y="12" width="216" height="340" rx="18" fill="#000000" fill-opacity=".22"/>
+<rect width="216" height="340" rx="18" fill="#ffffff"/>
+<path d="M0 44V18a18 18 0 0 1 18-18H198a18 18 0 0 1 18 18V44z" fill="#5b6678"/>
+<circle cx="22" cy="22" r="5" fill="#ffffff" fill-opacity=".8"/><circle cx="40" cy="22" r="5" fill="#ffffff" fill-opacity=".55"/>
+<text x="196" y="28" font-size="15" font-weight="700" fill="#ffffff" text-anchor="end">Old site</text></g>
+<g transform="translate(924 126)">
+<rect x="12" y="12" width="216" height="340" rx="18" fill="#000000" fill-opacity=".22"/>
+<rect width="216" height="340" rx="18" fill="#ffffff"/>
+<path d="M0 44V18a18 18 0 0 1 18-18H198a18 18 0 0 1 18 18V44z" fill="#8a6d12"/>
+<circle cx="22" cy="22" r="5" fill="#ffffff" fill-opacity=".8"/><circle cx="40" cy="22" r="5" fill="#ffffff" fill-opacity=".55"/>
+<text x="196" y="28" font-size="15" font-weight="700" fill="#ffffff" text-anchor="end">New site</text></g>
+<rect x="668" y="206" width="184" height="54" rx="10" fill="#f5f8fc" stroke="#dfe5ee" stroke-width="2"/><text x="684" y="240" font-size="18" font-weight="600" fill="#5b6678" text-anchor="start">/impact-windows</text><path d="M866 233H926M916 224L926 233L916 242" fill="none" stroke="#c9a227" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="940" y="206" width="184" height="54" rx="10" fill="#f5f8fc" stroke="#c9a227" stroke-width="2"/><text x="956" y="240" font-size="18" font-weight="700" fill="#0b2545" text-anchor="start">/impact-windows</text><rect x="668" y="290" width="184" height="54" rx="10" fill="#f5f8fc" stroke="#dfe5ee" stroke-width="2"/><text x="684" y="324" font-size="18" font-weight="600" fill="#5b6678" text-anchor="start">/sliding-doors</text><path d="M866 317H926M916 308L926 317L916 326" fill="none" stroke="#c9a227" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="940" y="290" width="184" height="54" rx="10" fill="#f5f8fc" stroke="#c9a227" stroke-width="2"/><text x="956" y="324" font-size="18" font-weight="700" fill="#0b2545" text-anchor="start">/sliding-doors</text><rect x="668" y="374" width="184" height="54" rx="10" fill="#f5f8fc" stroke="#dfe5ee" stroke-width="2"/><text x="684" y="408" font-size="18" font-weight="600" fill="#5b6678" text-anchor="start">/service-areas</text><path d="M866 401H926M916 392L926 401L916 410" fill="none" stroke="#c9a227" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="940" y="374" width="184" height="54" rx="10" fill="#f5f8fc" stroke="#c9a227" stroke-width="2"/><text x="956" y="408" font-size="18" font-weight="700" fill="#0b2545" text-anchor="start">/service-areas</text>
+<text x="896" y="512" font-size="18" font-weight="600" fill="#dbe6f5" text-anchor="middle">Every old page gets a planned destination</text>
+<rect x="72" y="92" width="64" height="5" rx="3" fill="#c9a227"/>
+<text x="72" y="140" font-size="18" font-weight="700" fill="#c9a227" letter-spacing="2">WEBSITE REDESIGN CHECKLIST</text>
+<text x="72" y="212" font-size="56" font-weight="800" fill="#ffffff" text-anchor="start">New website?</text>
+<text x="72" y="280" font-size="56" font-weight="800" fill="#ffffff" text-anchor="start">Protect the pages</text>
+<text x="72" y="348" font-size="56" font-weight="800" fill="#c9a227" text-anchor="start">that bring calls</text>
+<text x="72" y="408" font-size="22" font-weight="400" fill="#dbe6f5" text-anchor="start">An SEO checklist for window and door</text>
+<text x="72" y="440" font-size="22" font-weight="400" fill="#dbe6f5" text-anchor="start">companies planning a redesign.</text>
+<text x="72" y="560" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Impact Windows SEO</text>
+<text x="72" y="586" font-size="15" font-weight="400" fill="#a9bbd6" text-anchor="start">Sister company of RankLogic SEO</text>
+<g><rect x="990" y="560" width="150" height="26" rx="13" fill="#0b2545" opacity=".9"/><text x="1065" y="577" font-size="13" font-weight="700" fill="#c9a227" text-anchor="middle" letter-spacing="1.2">ILLUSTRATION</text></g>
+
+</svg>

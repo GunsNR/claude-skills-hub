@@ -21,10 +21,12 @@ CONTACT_URL = BASE + "/contact/"                # confirm path
 PUBLISHED = "2026-10-08"
 
 # Posts that are live on the site but were not written in posts.py. {{LINK:slug}}
-# may point to these. Add a slug only after opening the live URL (last: 2026-12-22).
+# may point to these. Add a slug only after opening the live URL (last: 2026-12-24).
 LIVE_SLUGS = {
     "google-business-profile-photos-for-installers",
     "google-business-profile-playbook-window-companies",
+    "search-console-performance-report-for-contractors",
+    "impact-window-company-city-pages",
 }
 
 ORG = {

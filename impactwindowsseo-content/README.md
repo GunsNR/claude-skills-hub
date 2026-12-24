@@ -1,8 +1,8 @@
 # Impact Windows SEO: blog drafts and schema
 
-Sixteen posts for impactwindowsseo.com, written for window and door companies, each with BlogPosting, WebPage, BreadcrumbList, FAQPage, and ProfessionalService JSON-LD.
+Seventeen posts for impactwindowsseo.com, written for window and door companies, each with BlogPosting, WebPage, BreadcrumbList, FAQPage, and ProfessionalService JSON-LD.
 
-**Most of these are not published.** As of 2026-12-22, one post in this folder is live (`google-review-request-wording-window-companies`). Others exist as WordPress drafts (see `publish-log.csv`) or only in this repo. A person must review and publish each one. The site also has live posts that were not written here; `LIVE_SLUGS` in `build.py` lists the ones our posts link to.
+**Most of these are not published.** As of 2026-12-24, one post in this folder is live (`google-review-request-wording-window-companies`). Others exist as WordPress drafts (see `publish-log.csv`) or only in this repo. A person must review and publish each one. The site also has live posts that were not written here; `LIVE_SLUGS` in `build.py` lists the ones our posts link to.
 
 ## Ground rules for every post
 
@@ -30,11 +30,12 @@ Sixteen posts for impactwindowsseo.com, written for window and door companies, e
 | `service-area-business-window-companies.html` | service area business google | 90 | 40 | Run 2026-12-16*** |
 | `core-web-vitals-window-company-websites.html` | core web vitals | not checked** | not checked** | Run 2026-12-17 |
 | `google-business-profile-suspended-window-installers.html` | google business profile suspended | not checked** | not checked** | Run 2026-12-22 |
+| `website-redesign-seo-checklist-window-companies.html` | website redesign seo checklist | not checked** | not checked** | Run 2026-12-24 |
 | `schema-sitewide.json` | Organization + WebSite for the homepage | n/a | n/a | |
 
 *Semrush US database, 2026-10-08, monthly estimates.
 
-**Semrush was not available in the 2026-11-11, 2026-12-17 and 2026-12-22 sessions, so those topics have no demand data. Check them in Semrush before investing in promotion.
+**Semrush was not available in the 2026-11-11, 2026-12-17, 2026-12-22 and 2026-12-24 sessions, so those topics have no demand data. Check them in Semrush before investing in promotion.
 
 ***Semrush US database, 2026-11-12.
 
@@ -90,6 +91,15 @@ SSH to Cloudways is a different path and may not work through the environment's 
 - Drafts alone will not close the gap with competitors that have thousands of linking domains. See `LINK-GAP.md`.
 
 ## Daily run log
+
+**2026-12-24 (Thu routine).** 1 new post, 3 backlink targets. Nothing published or submitted.
+- New: `website-redesign-seo-checklist-window-companies` (about 1,600 words): quick-steps box, pull quote, navy Key takeaways box, author line, 4 FAQs, links to 3 earlier posts, all live. Every Google fact comes from Google's own pages, opened today.
+- Graphics: featured image `images/redesign-featured.png` (1200x630) and 3 in-body illustrations (URL map, redirects right and wrong, launch plan), from `images/make_redesign_graphics.py`.
+- `build.py`: two more live posts added to `LIVE_SLUGS` after opening them.
+- Semrush not available: no demand data. Check before promoting.
+- WordPress: site reachable, but `IWS_WP_URL`, `IWS_WP_USER`, `IWS_WP_APP_PASSWORD` all missing. No draft created.
+- Google Drive tools not available: digest NOT sent. It is in `digests/2026-12-24.txt`.
+- Backlinks: `../impactwindowsseo-backlinks/daily/day-09-2026-12-24.md` (DWM Buyers' Guide, SelectedFirms, MentionMatch).
 
 **2026-12-22 (Tue routine).** 1 new post, 3 backlink targets. Nothing published or submitted.
 - New: `google-business-profile-suspended-window-installers` (about 1,550 words): quick-steps box, pull quote, navy Key takeaways box, author line, 4 FAQs, links to 3 earlier posts, all live. Every Google fact comes from Google's own help pages, opened today.

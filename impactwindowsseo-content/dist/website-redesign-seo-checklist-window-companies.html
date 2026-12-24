@@ -1,0 +1,385 @@
+<style>
+article.iws-post{--ink:#0e1726;--muted:#5b6678;--line:#e3e8ef;--navy:#0b2545;--blue:#1565d8;--accent:#1565d8;--accent-ink:#ffffff;--gold:#c9a227;--soft:#f5f8fc;
+  max-width:760px;margin:0 auto;color:var(--ink);font-size:18px;line-height:1.7;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+article.iws-post *{box-sizing:border-box}
+article.iws-post p,article.iws-post li{color:var(--ink)}
+article.iws-post a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+article.iws-post a:hover{text-decoration-thickness:2px}
+.iws-progress{position:fixed;top:0;left:0;right:0;height:4px;z-index:9999;background:transparent;pointer-events:none}
+.iws-progress span{display:block;height:4px;background:var(--accent);transform:scaleX(0);transform-origin:0 50%}
+.iws-hero{padding:8px 0 28px;border-bottom:1px solid var(--line);margin-bottom:32px}
+.iws-kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:#e8f0fd;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+article.iws-post h1{font-size:clamp(32px,5vw,46px);line-height:1.12;letter-spacing:-.02em;margin:0 0 14px;color:var(--navy);font-weight:800}
+.iws-meta{color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:6px 18px}
+article.iws-post h2{font-size:clamp(24px,3.4vw,30px);line-height:1.25;letter-spacing:-.01em;color:var(--navy);margin:48px 0 14px;font-weight:750;scroll-margin-top:80px}
+article.iws-post h2::before{content:"";display:block;width:44px;height:4px;border-radius:4px;background:var(--accent);margin-bottom:14px}
+article.iws-post h3{font-size:20px;color:var(--navy);margin:28px 0 8px}
+article.iws-post ul,article.iws-post ol{padding-left:1.3em}
+article.iws-post li{margin:6px 0}
+article.iws-post li::marker{color:var(--blue);font-weight:700}
+.iws-tldr{display:block;position:relative;background:var(--soft);border:1px solid #d6e3f7;border-radius:16px;padding:22px 24px 22px 26px;margin:28px 0;box-shadow:0 1px 0 rgba(14,23,38,.03),0 12px 32px -18px rgba(21,101,216,.35)}
+.iws-tldr::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:4px;background:var(--accent)}
+.iws-tldr strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+.iws-toc{border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:8px 0 8px;background:#fff}
+.iws-toc b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.iws-toc ol{margin:0;padding-left:1.2em;display:grid;grid-template-columns:1fr 1fr;gap:2px 32px}
+.iws-toc li{font-size:15.5px;margin:4px 0}
+.iws-toc a{text-decoration:none}
+article.iws-post table{border-collapse:separate;border-spacing:0;width:100%;margin:24px 0;font-size:16px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+article.iws-post th{background:var(--navy);color:#fff;text-align:left;padding:12px 14px;font-weight:650}
+article.iws-post td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
+article.iws-post tr:nth-child(even) td{background:var(--soft)}
+.iws-figure{margin:28px 0}
+.iws-figure img{width:100%;height:auto;border-radius:16px;display:block;box-shadow:0 18px 40px -24px rgba(14,23,38,.45)}
+.iws-figure figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.iws-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:28px 0;background:#fff;box-shadow:0 24px 48px -30px rgba(14,23,38,.4)}
+.iws-card-top{height:96px;background:linear-gradient(135deg,#dfe9f8,#f6efe9)}
+.iws-card-body{padding:18px 22px 20px}
+.iws-card-name{font-size:22px;font-weight:750;color:var(--navy);margin:0}
+.iws-card-cat{color:var(--muted);font-size:15px;margin:2px 0 14px}
+.iws-card-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.iws-card-actions span{border:1px solid #c9d6ea;color:var(--blue);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.iws-card-rows{display:grid;gap:8px;font-size:15px}
+.iws-card-rows div{display:flex;gap:10px}
+.iws-card-rows i{font-style:normal;color:var(--muted);min-width:96px}
+.iws-card-note{font-size:13px;color:var(--muted);padding:10px 22px;border-top:1px solid var(--line);background:var(--soft)}
+.iws-steps{background:#fff;border:2px solid var(--gold);border-radius:16px;padding:20px 24px;margin:28px 0}
+.iws-steps strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
+.iws-steps ol{margin:0}
+article.iws-post .iws-quote{margin:36px 0;padding:6px 0 6px 24px;border-left:5px solid var(--gold);font-size:clamp(21px,2.6vw,25px);line-height:1.45;font-weight:750;color:var(--navy)}
+article.iws-post .iws-takeaways{background:var(--navy);border-radius:18px;padding:24px 26px;margin:40px 0}
+article.iws-post .iws-takeaways strong:first-child{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+article.iws-post .iws-takeaways li{color:#eef3fa}
+article.iws-post .iws-takeaways li::marker{color:var(--gold)}
+article.iws-post .iws-author{font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:32px}
+.iws-faq{margin-top:48px}
+.iws-faq details{border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin:10px 0;background:#fff;transition:box-shadow .2s}
+.iws-faq details[open]{box-shadow:0 14px 30px -22px rgba(14,23,38,.45)}
+.iws-faq summary{cursor:pointer;list-style:none;font-weight:650;color:var(--navy);padding:14px 28px 14px 0;position:relative}
+.iws-faq summary::-webkit-details-marker{display:none}
+.iws-faq summary::after{content:"+";position:absolute;right:0;top:10px;font-size:24px;color:var(--blue);transition:transform .2s}
+.iws-faq details[open] summary::after{transform:rotate(45deg)}
+.iws-faq details p{margin:0 0 16px;color:var(--muted)}
+.iws-sources{font-size:15px;background:var(--soft);border-radius:14px;padding:16px 20px 16px 2.2em}
+article.iws-post .iws-cta{position:relative;overflow:hidden;display:block;background:var(--navy);color:#fff;padding:44px 32px;border-radius:22px;margin:56px 0 24px;text-align:center}
+article.iws-post .iws-cta::after{content:"";position:absolute;width:320px;height:320px;right:-120px;top:-140px;border-radius:50%;background:radial-gradient(circle,rgba(21,101,216,.55),transparent 70%);pointer-events:none}
+article.iws-post .iws-cta-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:0;max-width:560px;margin:0 auto}
+article.iws-post .iws-cta h2{color:#fff;margin:0 0 12px;text-align:center}
+article.iws-post .iws-cta h2::before{margin:0 auto 14px;background:#fff;opacity:.5}
+article.iws-post .iws-cta p{display:block;float:none;width:auto;margin:0 0 20px;color:#dbe6f5;text-align:center}
+article.iws-post .iws-cta-actions{display:flex;flex-direction:column;align-items:center;gap:12px;margin:4px 0 22px}
+article.iws-post .iws-cta a.iws-btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:15px 32px;border-radius:999px;font-weight:750;text-decoration:none;line-height:1.2;box-shadow:0 12px 26px -12px rgba(0,0,0,.6);transition:transform .2s,box-shadow .2s}
+article.iws-post .iws-cta a.iws-btn:hover{transform:translateY(-2px)}
+article.iws-post .iws-cta-or{color:#dbe6f5;font-size:16px}
+article.iws-post .iws-cta a.iws-tel{color:#fff;font-weight:700}
+article.iws-post .iws-cta-addr{font-size:14px;color:#a9bbd6;margin:0;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);width:100%}
+.iws-js .iws-reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.iws-js .iws-reveal.is-in{opacity:1;transform:none}
+@media (max-width:640px){article.iws-post{font-size:17px}.iws-toc ol{grid-template-columns:1fr}article.iws-post .iws-cta{padding:34px 20px}article.iws-post table{display:block;overflow-x:auto}}
+@media (prefers-reduced-motion:reduce){.iws-js .iws-reveal{opacity:1;transform:none;transition:none}.iws-progress{display:none}}
+</style>
+<article class="iws-post">
+<div class="iws-progress" aria-hidden="true"><span></span></div>
+<header class="iws-hero">
+<span class="iws-kicker">Website redesign</span>
+<h1>Website Redesign SEO Checklist: Protect the Pages That Bring Calls</h1>
+<div class="iws-meta"><span>By Impact Windows SEO</span><span>Updated December 24, 2026</span><span>7 min read</span></div>
+</header>
+<p>The new website looks great. The trucks are parked just right in the hero photo, the logo is crisp, and everyone in the office has clicked through it twice. Then someone searches for the sliding door page that used to bring in estimate requests, taps the result, and gets "Page not found."</p>
+<p>Nobody meant to delete it. The page got a new address, and no one told Google or the people still clicking the old one. That is the part of a redesign that rarely shows up in the design mockups, and it is very fixable if you plan for it before launch.</p>
+<aside class="iws-steps"><strong>Quick steps</strong>
+<ol>
+<li>Save your Search Console numbers before anything changes.</li>
+<li>List every page on the current site.</li>
+<li>Decide what happens to each one: keep, move, merge, or retire.</li>
+<li>Redirect moved pages to their closest match, not to the home page.</li>
+<li>On launch day, remove the "do not index" settings from the new site.</li>
+<li>Submit the new sitemap, then watch for errors.</li>
+</ol></aside>
+
+<nav class="iws-toc" aria-label="In this guide"><b>In this guide</b><ol><li><a href="#does-a-redesign-hurt-seo">Does a redesign hurt SEO?</a></li><li><a href="#step-1-save-a-before-picture">Step 1: Save a &quot;before&quot; picture</a></li><li><a href="#step-2-list-every-page-you-have-now">Step 2: List every page you have now</a></li><li><a href="#step-3-give-every-page-one-of-four-decisions">Step 3: Give every page one of four decisions</a></li><li><a href="#step-4-set-up-the-redirects">Step 4: Set up the redirects</a></li><li><a href="#step-5-hide-the-draft-site-the-right-way">Step 5: Hide the draft site the right way</a></li><li><a href="#step-6-plan-launch-day">Step 6: Plan launch day</a></li><li><a href="#step-7-watch-fix-and-update-your-links">Step 7: Watch, fix, and update your links</a></li><li><a href="#changing-your-domain-name-too">Changing your domain name too?</a></li><li><a href="#five-questions-to-ask-your-web-designer">Five questions to ask your web designer</a></li></ol></nav>
+<section class="iws-reveal">
+<h2 id="does-a-redesign-hurt-seo">Does a redesign hurt SEO?</h2>
+<p>It can move things around. Google says that with any significant change to a site, "you may experience ranking fluctuations while Google recrawls and reindexes your site." As a general rule, it says a small to medium-sized website can take a few weeks for most pages to move.</p>
+<p>A new look on the same addresses is the simpler job. The work grows when page addresses (URLs) change, when pages disappear, or when you switch domain names. So the first question for your web designer is not about colors. It is: "Which of our page addresses are going to change?"</p>
+<p>If the answer is "none," you can skip most of the redirect work below. Keeping a good address is often the easiest choice you can make.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-1-save-a-before-picture">Step 1: Save a "before" picture</h2>
+<p>You cannot tell whether something slipped if you never wrote down where it was. Before the old site goes away, open the Performance report in Google Search Console, set the date range to the last 16 months, and export the pages and queries.</p>
+<p>Why 16 months? Google suggests that range for reviewing traffic drops because it shows whether a dip happens every year. That matters in a business with busy and slow seasons.</p>
+<p>If that report is new to you, start with <a href="https://impactwindowsseo.com/search-console-performance-report-for-contractors/">how to read the Performance report</a>. Then write down, for the same period, how many calls and form requests came from the website.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-2-list-every-page-you-have-now">Step 2: List every page you have now</h2>
+<p>Do not work from the menu. Menus leave out old city pages, blog posts, and landing pages. Google suggests a few places to look for your important URLs:</p>
+<ul>
+<li><strong>Your sitemap,</strong> the file that lists the pages you submitted to Google.</li>
+<li><strong>Your analytics or server logs,</strong> for the pages that get the most traffic.</li>
+<li><strong>The Links report</strong> in Search Console, for pages that other sites link to.</li>
+<li><strong>Your website system,</strong> such as WordPress, which can usually list everything it holds.</li>
+</ul>
+<p>Include images and PDFs too. Google says embedded files need to be moved the same way as the rest of your content. For a window company, that can mean product brochures and project photos.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-3-give-every-page-one-of-four-decisions">Step 3: Give every page one of four decisions</h2>
+<p>Put the list in a spreadsheet, one row per page, and add a column for the decision. This is your URL map.</p>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDY0MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogYSBVUkwgbWFwIHdpdGggZm91ciBkZWNpc2lvbnMsIGtlZXAsIG1vdmUsIG1lcmdlIGFuZCByZXRpcmUsIHdpdGggYSBtYWRlLXVwIGV4YW1wbGUgYWRkcmVzcyBmb3IgZWFjaCIgZm9udC1mYW1pbHk9IkludGVyLCAnU2Vnb2UgVUknLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiPgo8dGl0bGU+SWxsdXN0cmF0aW9uOiBhIFVSTCBtYXAgd2l0aCBmb3VyIGRlY2lzaW9ucywga2VlcCwgbW92ZSwgbWVyZ2UgYW5kIHJldGlyZSwgd2l0aCBhIG1hZGUtdXAgZXhhbXBsZSBhZGRyZXNzIGZvciBlYWNoPC90aXRsZT4KCjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjY0MCIgZmlsbD0iI2ZmZmZmZiIvPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI4IiBmaWxsPSIjYzlhMjI3Ii8+PHRleHQgeD0iNjAiIHk9IjcwIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiBsZXR0ZXItc3BhY2luZz0iMiI+VEhFIFVSTCBNQVA8L3RleHQ+PHRleHQgeD0iNjAiIHk9IjExMCIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iIzBiMjU0NSI+R2l2ZSBldmVyeSBvbGQgcGFnZSBvbmUgb2YgZm91ciBkZWNpc2lvbnM8L3RleHQ+CjxyZWN0IHg9IjYwIiB5PSIxNDYiIHdpZHRoPSIxMDgwIiBoZWlnaHQ9IjUwIiByeD0iMTIiIGZpbGw9IiMwYjI1NDUiLz48dGV4dCB4PSI4NCIgeT0iMTc4IiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPk9sZCBhZGRyZXNzPC90ZXh0Pjx0ZXh0IHg9IjQ1MiIgeT0iMTc4IiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkRlY2lzaW9uPC90ZXh0Pjx0ZXh0IHg9IjY0MCIgeT0iMTc4IiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPk5ldyBhZGRyZXNzIGFuZCB3aGF0IHRvIGRvPC90ZXh0PjxyZWN0IHg9IjYwIiB5PSIyMTAiIHdpZHRoPSIxMDgwIiBoZWlnaHQ9IjgwIiByeD0iMTQiIGZpbGw9IiNmNWY4ZmMiIHN0cm9rZT0iI2RmZTVlZSIvPjx0ZXh0IHg9Ijg0IiB5PSIyNTciIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+L2ltcGFjdC13aW5kb3dzPC90ZXh0PjxyZWN0IHg9IjQ1MiIgeT0iMjMyIiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjM2IiByeD0iMTgiIGZpbGw9IiMyZjdkNWIiLz48dGV4dCB4PSI1MDQiIHk9IjI1NiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+S2VlcDwvdGV4dD48cGF0aCBkPSJNNTc2IDI1MEg2MTZNNjA2IDI0MUw2MTYgMjUwTDYwNiAyNTkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI2NDAiIHk9IjI0NiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9InN0YXJ0Ij4vaW1wYWN0LXdpbmRvd3M8L3RleHQ+PHRleHQgeD0iNjQwIiB5PSIyNzIiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM1YjY2NzgiIHRleHQtYW5jaG9yPSJzdGFydCI+U2FtZSBhZGRyZXNzLiBObyByZWRpcmVjdCBuZWVkZWQuPC90ZXh0PjxyZWN0IHg9IjYwIiB5PSIzMDAiIHdpZHRoPSIxMDgwIiBoZWlnaHQ9IjgwIiByeD0iMTQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2RmZTVlZSIvPjx0ZXh0IHg9Ijg0IiB5PSIzNDciIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+L3NlcnZpY2VzL3NsaWRpbmctZG9vcnMuaHRtbDwvdGV4dD48cmVjdCB4PSI0NTIiIHk9IjMyMiIgd2lkdGg9IjEwNCIgaGVpZ2h0PSIzNiIgcng9IjE4IiBmaWxsPSIjOGE2ZDEyIi8+PHRleHQgeD0iNTA0IiB5PSIzNDYiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1vdmU8L3RleHQ+PHBhdGggZD0iTTU3NiAzNDBINjE2TTYwNiAzMzFMNjE2IDM0MEw2MDYgMzQ5IiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNjQwIiB5PSIzMzYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJzdGFydCI+L2ltcGFjdC1zbGlkaW5nLWRvb3JzPC90ZXh0Pjx0ZXh0IHg9IjY0MCIgeT0iMzYyIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNWI2Njc4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlNhbWUgdG9waWMsIG5ldyBhZGRyZXNzLiAzMDEgcmVkaXJlY3QuPC90ZXh0PjxyZWN0IHg9IjYwIiB5PSIzOTAiIHdpZHRoPSIxMDgwIiBoZWlnaHQ9IjgwIiByeD0iMTQiIGZpbGw9IiNmNWY4ZmMiIHN0cm9rZT0iI2RmZTVlZSIvPjx0ZXh0IHg9Ijg0IiB5PSI0MzciIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+L2Nhc2VtZW50LWluZm8gKyAvY2FzZW1lbnQtZmFxPC90ZXh0PjxyZWN0IHg9IjQ1MiIgeT0iNDEyIiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjM2IiByeD0iMTgiIGZpbGw9IiM4YTZkMTIiLz48dGV4dCB4PSI1MDQiIHk9IjQzNiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TWVyZ2U8L3RleHQ+PHBhdGggZD0iTTU3NiA0MzBINjE2TTYwNiA0MjFMNjE2IDQzMEw2MDYgNDM5IiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iNjQwIiB5PSI0MjYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJzdGFydCI+L2Nhc2VtZW50LXdpbmRvd3M8L3RleHQ+PHRleHQgeD0iNjQwIiB5PSI0NTIiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM1YjY2NzgiIHRleHQtYW5jaG9yPSJzdGFydCI+VHdvIHBhZ2VzIGJlY29tZSBvbmUuIFJlZGlyZWN0IGJvdGguPC90ZXh0PjxyZWN0IHg9IjYwIiB5PSI0ODAiIHdpZHRoPSIxMDgwIiBoZWlnaHQ9IjgwIiByeD0iMTQiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2RmZTVlZSIvPjx0ZXh0IHg9Ijg0IiB5PSI1MjciIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+L3NwcmluZy1wcm9tby0yMDE5PC90ZXh0PjxyZWN0IHg9IjQ1MiIgeT0iNTAyIiB3aWR0aD0iMTA0IiBoZWlnaHQ9IjM2IiByeD0iMTgiIGZpbGw9IiNiNDQ4M2MiLz48dGV4dCB4PSI1MDQiIHk9IjUyNiIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UmV0aXJlPC90ZXh0PjxwYXRoIGQ9Ik01NzYgNTIwSDYxNk02MDYgNTExTDYxNiA1MjBMNjA2IDUyOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjY0MCIgeT0iNTE2IiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPk5vIG5ldyBwYWdlPC90ZXh0Pjx0ZXh0IHg9IjY0MCIgeT0iNTQyIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNWI2Njc4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPk5vdGhpbmcgcmVwbGFjZXMgaXQuIFJldHVybiBhIDQwNCBvciA0MTAuPC90ZXh0Pgo8Zz48cmVjdCB4PSI5OTAiIHk9IjQ2IiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjI2IiByeD0iMTMiIGZpbGw9IiMwYjI1NDUiIG9wYWNpdHk9Ii45Ii8+PHRleHQgeD0iMTA2NSIgeT0iNjMiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNjOWEyMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGxldHRlci1zcGFjaW5nPSIxLjIiPklMTFVTVFJBVElPTjwvdGV4dD48L2c+Cjx0ZXh0IHg9IjYwIiB5PSI2MTAiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM1YjY2NzgiIHRleHQtYW5jaG9yPSJzdGFydCI+RXhhbXBsZSBhZGRyZXNzZXMgb25seS4gUmVkaXJlY3QgYW5kIDQwNCBndWlkYW5jZTogR29vZ2xlIFNlYXJjaCBDZW50cmFsLCBjaGVja2VkIERlY2VtYmVyIDI0LCAyMDI2LjwvdGV4dD4KCjwvc3ZnPgo=" alt="Illustration of a URL map with four decisions for old pages: keep the same address, move with a 301 redirect, merge two pages into one, or retire with a 404 or 410." loading="lazy" decoding="async"><figcaption>Illustration: a simple URL map. The addresses are made-up examples.</figcaption></figure>
+<ul>
+<li><strong>Keep.</strong> Same topic, same address. Nothing to redirect.</li>
+<li><strong>Move.</strong> Same topic, new address. It needs a redirect.</li>
+<li><strong>Merge.</strong> Two or three thin pages become one better page. Google says you can redirect the older URLs to the new, combined page.</li>
+<li><strong>Retire.</strong> The page is gone and nothing replaces it. Google says to make sure those addresses return a 404 or 410 error code.</li>
+</ul>
+<p>Before you retire a page, check it against your "before" numbers. A plain page about casement windows may look dated and still be the one people find. That is a page to rewrite, not remove. The same goes for city pages with real local detail. Our guide to <a href="https://impactwindowsseo.com/impact-window-company-city-pages/">building city pages</a> covers what makes one worth keeping.</p>
+<p class="iws-quote"><strong>A redesign is a move. You would not empty the old showroom without a list of what goes on which truck.</strong></p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-4-set-up-the-redirects">Step 4: Set up the redirects</h2>
+<p>A redirect sends anyone who asks for the old address to the new one. Google recommends a permanent redirect, such as a 301, set up on the server when that is possible. It also says 301s and other permanent redirects do not cause a loss in PageRank, one of its measures of links.</p>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDY0MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogb24gdGhlIGxlZnQsIHRocmVlIG9sZCBwYWdlcyBhbGwgcmVkaXJlY3QgdG8gdGhlIGhvbWUgcGFnZSwgbWFya2VkIHdyb25nLiBPbiB0aGUgcmlnaHQsIGVhY2ggb2xkIHBhZ2UgcmVkaXJlY3RzIHRvIGl0cyBtYXRjaGluZyBuZXcgcGFnZSwgbWFya2VkIHJpZ2h0IiBmb250LWZhbWlseT0iSW50ZXIsICdTZWdvZSBVSScsIFJvYm90bywgSGVsdmV0aWNhLCBBcmlhbCwgc2Fucy1zZXJpZiI+Cjx0aXRsZT5JbGx1c3RyYXRpb246IG9uIHRoZSBsZWZ0LCB0aHJlZSBvbGQgcGFnZXMgYWxsIHJlZGlyZWN0IHRvIHRoZSBob21lIHBhZ2UsIG1hcmtlZCB3cm9uZy4gT24gdGhlIHJpZ2h0LCBlYWNoIG9sZCBwYWdlIHJlZGlyZWN0cyB0byBpdHMgbWF0Y2hpbmcgbmV3IHBhZ2UsIG1hcmtlZCByaWdodDwvdGl0bGU+Cgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2NDAiIGZpbGw9IiNmZmZmZmYiLz4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iOCIgZmlsbD0iI2M5YTIyNyIvPjx0ZXh0IHg9IjYwIiB5PSI3MCIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgbGV0dGVyLXNwYWNpbmc9IjIiPlJFRElSRUNUUzwvdGV4dD48dGV4dCB4PSI2MCIgeT0iMTEwIiBmb250LXNpemU9IjMyIiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjMGIyNTQ1Ij5TZW5kIGVhY2ggb2xkIHBhZ2UgdG8gaXRzIGNsb3Nlc3QgbWF0Y2g8L3RleHQ+CjxyZWN0IHg9IjYwIiB5PSIxNDYiIHdpZHRoPSI1MjAiIGhlaWdodD0iNDI0IiByeD0iMjAiIGZpbGw9IiNmZGY2ZjUiIHN0cm9rZT0iI2I0NDgzYyIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxyZWN0IHg9IjYyMCIgeT0iMTQ2IiB3aWR0aD0iNTIwIiBoZWlnaHQ9IjQyNCIgcng9IjIwIiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiMyZjdkNWIiIHN0cm9rZS13aWR0aD0iMiIvPgo8cGF0aCBkPSJNODQgMTc4bDE0IDE0TTk4IDE3OGwtMTQgMTQiIHN0cm9rZT0iI2I0NDgzYyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48dGV4dCB4PSIxMTQiIHk9IjE5MiIgZm9udC1zaXplPSIyMSIgZm9udC13ZWlnaHQ9Ijc1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9InN0YXJ0Ij5FdmVyeXRoaW5nIHRvIHRoZSBob21lIHBhZ2U8L3RleHQ+CjxwYXRoIGQ9Ik02NDQgMTg1IGw1LjYwMDAwMDAwMDAwMDAwMDUgNi40IGwxMS4yMDAwMDAwMDAwMDAwMDEgLTEyLjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzJmN2Q1YiIgc3Ryb2tlLXdpZHRoPSIzLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjY3NiIgeT0iMTkyIiBmb250LXNpemU9IjIxIiBmb250LXdlaWdodD0iNzUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlBhZ2UgdG8gbWF0Y2hpbmcgcGFnZTwvdGV4dD4KPHJlY3QgeD0iODQiIHk9IjIzNiIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI1MiIgcng9IjEyIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE2OS4wIiB5PSIyNjkiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi9pbXBhY3QtZ2xhc3M8L3RleHQ+PHBhdGggZD0iTTI2NCAyNjJMMzcyIDMzNCIgc3Ryb2tlPSIjYjQ0ODNjIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9Ijg0IiB5PSIzMDgiIHdpZHRoPSIxNzAiIGhlaWdodD0iNTIiIHJ4PSIxMiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZGZlNWVlIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxNjkuMCIgeT0iMzQxIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4vcGF0aW8tc2xpZGVyczwvdGV4dD48cGF0aCBkPSJNMjY0IDMzNEwzNzIgMzM0IiBzdHJva2U9IiNiNDQ4M2MiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iODQiIHk9IjM4MCIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI1MiIgcng9IjEyIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjE2OS4wIiB5PSI0MTMiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi9jYXNlbWVudDwvdGV4dD48cGF0aCBkPSJNMjY0IDQwNkwzNzIgMzM0IiBzdHJva2U9IiNiNDQ4M2MiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iMzg2IiB5PSIzMDgiIHdpZHRoPSIxNzAiIGhlaWdodD0iNTIiIHJ4PSIxMiIgZmlsbD0iI2I0NDgzYyIgc3Ryb2tlPSIjYjQ0ODNjIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI0NzEuMCIgeT0iMzQxIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Ib21lIHBhZ2U8L3RleHQ+CjxyZWN0IHg9IjY0NCIgeT0iMjM2IiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjUyIiByeD0iMTIiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2RmZTVlZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNzI5LjAiIHk9IjI2OSIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iIzBiMjU0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+L2ltcGFjdC1nbGFzczwvdGV4dD48cGF0aCBkPSJNODI4IDI2Mkg5MDBNODkwIDI1M0w5MDAgMjYyTDg5MCAyNzEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzJmN2Q1YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI5MTQiIHk9IjIzNiIgd2lkdGg9IjIwMiIgaGVpZ2h0PSI1MiIgcng9IjEyIiBmaWxsPSIjZTlmNGVlIiBzdHJva2U9IiMyZjdkNWIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEwMTUuMCIgeT0iMjY5IiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4vaW1wYWN0LXdpbmRvd3M8L3RleHQ+PHJlY3QgeD0iNjQ0IiB5PSIzMDgiIHdpZHRoPSIxNzAiIGhlaWdodD0iNTIiIHJ4PSIxMiIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjZGZlNWVlIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI3MjkuMCIgeT0iMzQxIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4vcGF0aW8tc2xpZGVyczwvdGV4dD48cGF0aCBkPSJNODI4IDMzNEg5MDBNODkwIDMyNUw5MDAgMzM0TDg5MCAzNDMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzJmN2Q1YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI5MTQiIHk9IjMwOCIgd2lkdGg9IjIwMiIgaGVpZ2h0PSI1MiIgcng9IjEyIiBmaWxsPSIjZTlmNGVlIiBzdHJva2U9IiMyZjdkNWIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEwMTUuMCIgeT0iMzQxIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4vc2xpZGluZy1kb29yczwvdGV4dD48cmVjdCB4PSI2NDQiIHk9IjM4MCIgd2lkdGg9IjE3MCIgaGVpZ2h0PSI1MiIgcng9IjEyIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjcyOS4wIiB5PSI0MTMiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPi9jYXNlbWVudDwvdGV4dD48cGF0aCBkPSJNODI4IDQwNkg5MDBNODkwIDM5N0w5MDAgNDA2TDg5MCA0MTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzJmN2Q1YiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI5MTQiIHk9IjM4MCIgd2lkdGg9IjIwMiIgaGVpZ2h0PSI1MiIgcng9IjEyIiBmaWxsPSIjZTlmNGVlIiBzdHJva2U9IiMyZjdkNWIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEwMTUuMCIgeT0iNDEzIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjMGIyNTQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4vY2FzZW1lbnQtd2luZG93czwvdGV4dD4KPHRleHQgeD0iODQiIHk9IjQ4OCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5UaGUgdmlzaXRvciBhc2tlZCBmb3Igc2xpZGluZyBkb29yczwvdGV4dD4KPHRleHQgeD0iODQiIHk9IjUxNCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5hbmQgZ290IGEgZ2VuZXJhbCBwYWdlLiBHb29nbGUgbWF5PC90ZXh0Pgo8dGV4dCB4PSI4NCIgeT0iNTQwIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPnRyZWF0IHRoaXMgYXMgYSBzb2Z0IDQwNCBlcnJvci48L3RleHQ+Cjx0ZXh0IHg9IjY0NCIgeT0iNDg4IiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlRoZSB2aXNpdG9yIGxhbmRzIG9uIHRoZSB0b3BpYyB0aGV5PC90ZXh0Pgo8dGV4dCB4PSI2NDQiIHk9IjUxNCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij53YW50ZWQuIFVzZSBhIHBlcm1hbmVudCByZWRpcmVjdCw8L3RleHQ+Cjx0ZXh0IHg9IjY0NCIgeT0iNTQwIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPmluIG9uZSBob3AsIHN0cmFpZ2h0IHRvIHRoZSBmaW5hbCBwYWdlLjwvdGV4dD4KPGc+PHJlY3QgeD0iOTkwIiB5PSI0NiIgd2lkdGg9IjE1MCIgaGVpZ2h0PSIyNiIgcng9IjEzIiBmaWxsPSIjMGIyNTQ1IiBvcGFjaXR5PSIuOSIvPjx0ZXh0IHg9IjEwNjUiIHk9IjYzIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBsZXR0ZXItc3BhY2luZz0iMS4yIj5JTExVU1RSQVRJT048L3RleHQ+PC9nPgo8dGV4dCB4PSI2MCIgeT0iNjEwIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjNWI2Njc4IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkV4YW1wbGUgYWRkcmVzc2VzIG9ubHkuIFNvdXJjZTogR29vZ2xlIFNlYXJjaCBDZW50cmFsLCBzaXRlIG1vdmVzIHdpdGggVVJMIGNoYW5nZXMsIGNoZWNrZWQgRGVjZW1iZXIgMjQsIDIwMjYuPC90ZXh0PgoKPC9zdmc+Cg==" alt="Illustration comparing two redirect plans: three old pages all sent to the home page, marked wrong, and each old page sent to its matching new page, marked right." loading="lazy" decoding="async"><figcaption>Illustration: match each old page to the closest new one.</figcaption></figure>
+<p>Three rules to hand to whoever builds the site:</p>
+<ul>
+<li><strong>Match the topic.</strong> Google says not to send many old URLs to one irrelevant page, "such as the home page of the new site." It can confuse visitors and may be treated as a soft 404 error.</li>
+<li><strong>Go in one hop.</strong> Google advises redirecting straight to the final page instead of chaining one redirect to another.</li>
+<li><strong>Leave them on.</strong> Google says to keep redirects as long as possible, "generally at least 1 year," and to consider keeping them indefinitely for the sake of your visitors.</li>
+</ul>
+<p>Ask for permanent redirects by name. With a temporary redirect, such as a 302, Google's documentation says search results keep showing the old address.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-5-hide-the-draft-site-the-right-way">Step 5: Hide the draft site the right way</h2>
+<p>While the new site is being built on a test address, you do not want it in Google. A password works. So does a <code>noindex</code> rule on the pages.</p>
+<p>A robots.txt block alone is the wrong tool for this. Google says robots.txt "is not a mechanism for keeping a web page out of Google." And if a page is blocked in robots.txt, Google cannot see the <code>noindex</code> rule on it.</p>
+<p>Whichever you use, write it on the launch list in big letters. Google includes leftover <code>noindex</code> and robots.txt blocks in its list of common site move mistakes. If the block goes live with the site, you are asking Google to leave your new pages out.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-6-plan-launch-day">Step 6: Plan launch day</h2>
+<figure class="iws-figure iws-reveal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDY0MCIgd2lkdGg9IjEyMDAiIGhlaWdodD0iNjQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsbHVzdHJhdGlvbjogYSB0aHJlZS1wYXJ0IGxhdW5jaCBwbGFuLiBCZWZvcmUgbGF1bmNoIHNhdmUgbnVtYmVycywgbWFwIHBhZ2VzIGFuZCB1c2Ugbm9pbmRleC4gTGF1bmNoIGRheSByZWRpcmVjdHMsIHJlbW92ZSBibG9ja3MsIHRlc3QsIHN1Ym1pdCBzaXRlbWFwLiBBZnRlciBsYXVuY2ggd2F0Y2ggcmVwb3J0cywgZml4IGVycm9ycywgdXBkYXRlIGxpbmtzLCBrZWVwIHJlZGlyZWN0cyIgZm9udC1mYW1pbHk9IkludGVyLCAnU2Vnb2UgVUknLCBSb2JvdG8sIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiPgo8dGl0bGU+SWxsdXN0cmF0aW9uOiBhIHRocmVlLXBhcnQgbGF1bmNoIHBsYW4uIEJlZm9yZSBsYXVuY2ggc2F2ZSBudW1iZXJzLCBtYXAgcGFnZXMgYW5kIHVzZSBub2luZGV4LiBMYXVuY2ggZGF5IHJlZGlyZWN0cywgcmVtb3ZlIGJsb2NrcywgdGVzdCwgc3VibWl0IHNpdGVtYXAuIEFmdGVyIGxhdW5jaCB3YXRjaCByZXBvcnRzLCBmaXggZXJyb3JzLCB1cGRhdGUgbGlua3MsIGtlZXAgcmVkaXJlY3RzPC90aXRsZT4KCjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjY0MCIgZmlsbD0iI2ZmZmZmZiIvPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI4IiBmaWxsPSIjYzlhMjI3Ii8+PHRleHQgeD0iNjAiIHk9IjcwIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzlhMjI3IiBsZXR0ZXItc3BhY2luZz0iMiI+TEFVTkNIIFBMQU48L3RleHQ+PHRleHQgeD0iNjAiIHk9IjExMCIgZm9udC1zaXplPSIzMiIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iIzBiMjU0NSI+V2hhdCB0byBkbyBiZWZvcmUsIGR1cmluZyBhbmQgYWZ0ZXIgbGF1bmNoPC90ZXh0Pgo8cGF0aCBkPSJNMTAwIDE4MEgxMTAwIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMjMwIiBjeT0iMTgwIiByPSIyNSIgZmlsbD0iIzBiMjU0NSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjYiLz48dGV4dCB4PSIyMzAiIHk9IjE4NyIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2M5YTIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTwvdGV4dD48cmVjdCB4PSI2MCIgeT0iMjI0IiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjMzMCIgcng9IjIwIiBmaWxsPSIjZjVmOGZjIiBzdHJva2U9IiNkZmU1ZWUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9Ijg4IiB5PSIyNjgiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJzdGFydCI+QmVmb3JlIGxhdW5jaDwvdGV4dD48cGF0aCBkPSJNODggMzA1IGw1LjI1IDYuMCBsMTAuNSAtMTIuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjMuMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iMTE2IiB5PSIzMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+U2F2ZSB5b3VyIFNlYXJjaCBDb25zb2xlPC90ZXh0Pjx0ZXh0IHg9IjExNiIgeT0iMzM5IiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPm51bWJlcnM8L3RleHQ+PHBhdGggZD0iTTg4IDM3MyBsNS4yNSA2LjAgbDEwLjUgLTEyLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSIzLjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjExNiIgeT0iMzgwIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPkxpc3QgYW5kIG1hcCBldmVyeSBwYWdlPC90ZXh0PjxwYXRoIGQ9Ik04OCA0MTQgbDUuMjUgNi4wIGwxMC41IC0xMi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iMy4wIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIxMTYiIHk9IjQyMSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5LZWVwIHRoZSBkcmFmdCBzaXRlIG91dCBvZjwvdGV4dD48dGV4dCB4PSIxMTYiIHk9IjQ0OCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5Hb29nbGUgd2l0aCBub2luZGV4PC90ZXh0PjxjaXJjbGUgY3g9IjYwMCIgY3k9IjE4MCIgcj0iMjUiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI2Ii8+PHRleHQgeD0iNjAwIiB5PSIxODciIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNjOWEyMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjI8L3RleHQ+PHJlY3QgeD0iNDMwIiB5PSIyMjQiIHdpZHRoPSIzNDAiIGhlaWdodD0iMzMwIiByeD0iMjAiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iIzBiMjU0NSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDU4IiB5PSIyNjgiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNjOWEyMjciIHRleHQtYW5jaG9yPSJzdGFydCI+TGF1bmNoIGRheTwvdGV4dD48cGF0aCBkPSJNNDU4IDMwNSBsNS4yNSA2LjAgbDEwLjUgLTEyLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSIzLjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjQ4NiIgeT0iMzEyIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlR1cm4gb24gdGhlIHJlZGlyZWN0czwvdGV4dD48cGF0aCBkPSJNNDU4IDM0NiBsNS4yNSA2LjAgbDEwLjUgLTEyLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSIzLjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjQ4NiIgeT0iMzUzIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlJlbW92ZSBub2luZGV4IGFuZCBhbnk8L3RleHQ+PHRleHQgeD0iNDg2IiB5PSIzODAiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiNmZmZmZmYiIHRleHQtYW5jaG9yPSJzdGFydCI+cm9ib3RzLnR4dCBibG9jazwvdGV4dD48cGF0aCBkPSJNNDU4IDQxNCBsNS4yNSA2LjAgbDEwLjUgLTEyLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSIzLjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjQ4NiIgeT0iNDIxIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlRlc3QgeW91ciB0b3AgcGFnZXMgYW5kPC90ZXh0Pjx0ZXh0IHg9IjQ4NiIgeT0iNDQ4IiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjZmZmZmZmIiB0ZXh0LWFuY2hvcj0ic3RhcnQiPmV2ZXJ5IGZvcm0gYW5kIHBob25lIGxpbms8L3RleHQ+PHBhdGggZD0iTTQ1OCA0ODIgbDUuMjUgNi4wIGwxMC41IC0xMi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iMy4wIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI0ODYiIHk9IjQ4OSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iI2ZmZmZmZiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5TdWJtaXQgdGhlIG5ldyBzaXRlbWFwPC90ZXh0PjxjaXJjbGUgY3g9Ijk3MCIgY3k9IjE4MCIgcj0iMjUiIGZpbGw9IiMwYjI1NDUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI2Ii8+PHRleHQgeD0iOTcwIiB5PSIxODciIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiNjOWEyMjciIHRleHQtYW5jaG9yPSJtaWRkbGUiPjM8L3RleHQ+PHJlY3QgeD0iODAwIiB5PSIyMjQiIHdpZHRoPSIzNDAiIGhlaWdodD0iMzMwIiByeD0iMjAiIGZpbGw9IiNmNWY4ZmMiIHN0cm9rZT0iI2RmZTVlZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iODI4IiB5PSIyNjgiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMwYjI1NDUiIHRleHQtYW5jaG9yPSJzdGFydCI+QWZ0ZXIgbGF1bmNoPC90ZXh0PjxwYXRoIGQ9Ik04MjggMzA1IGw1LjI1IDYuMCBsMTAuNSAtMTIuMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzlhMjI3IiBzdHJva2Utd2lkdGg9IjMuMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iODU2IiB5PSIzMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+V2F0Y2ggdGhlIHBhZ2UgaW5kZXhpbmc8L3RleHQ+PHRleHQgeD0iODU2IiB5PSIzMzkiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiMwZTE3MjYiIHRleHQtYW5jaG9yPSJzdGFydCI+YW5kIFBlcmZvcm1hbmNlIHJlcG9ydHM8L3RleHQ+PHBhdGggZD0iTTgyOCAzNzMgbDUuMjUgNi4wIGwxMC41IC0xMi4wIiBmaWxsPSJub25lIiBzdHJva2U9IiNjOWEyMjciIHN0cm9rZS13aWR0aD0iMy4wIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI4NTYiIHk9IjM4MCIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5GaXggNDA0cyBhbmQgYmFkIHJlZGlyZWN0czwvdGV4dD48cGF0aCBkPSJNODI4IDQxNCBsNS4yNSA2LjAgbDEwLjUgLTEyLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSIzLjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9Ijg1NiIgeT0iNDIxIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPlVwZGF0ZSBsaW5rcyB5b3UgY29udHJvbDwvdGV4dD48cGF0aCBkPSJNODI4IDQ1NSBsNS4yNSA2LjAgbDEwLjUgLTEyLjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M5YTIyNyIgc3Ryb2tlLXdpZHRoPSIzLjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9Ijg1NiIgeT0iNDYyIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjMGUxNzI2IiB0ZXh0LWFuY2hvcj0ic3RhcnQiPktlZXAgcmVkaXJlY3RzIGZvciBhdCBsZWFzdDwvdGV4dD48dGV4dCB4PSI4NTYiIHk9IjQ4OSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzBlMTcyNiIgdGV4dC1hbmNob3I9InN0YXJ0Ij5hIHllYXI8L3RleHQ+CjxnPjxyZWN0IHg9Ijk5MCIgeT0iNDYiIHdpZHRoPSIxNTAiIGhlaWdodD0iMjYiIHJ4PSIxMyIgZmlsbD0iIzBiMjU0NSIgb3BhY2l0eT0iLjkiLz48dGV4dCB4PSIxMDY1IiB5PSI2MyIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2M5YTIyNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgbGV0dGVyLXNwYWNpbmc9IjEuMiI+SUxMVVNUUkFUSU9OPC90ZXh0PjwvZz4KPHRleHQgeD0iNjAiIHk9IjYwNiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9IjQwMCIgZmlsbD0iIzViNjY3OCIgdGV4dC1hbmNob3I9InN0YXJ0Ij5CdWlsdCBmcm9tIEdvb2dsZSBTZWFyY2ggQ2VudHJhbCBndWlkYW5jZSwgY2hlY2tlZCBEZWNlbWJlciAyNCwgMjAyNiwgcGx1cyBvdXIgb3duIGxhdW5jaCBjaGVja3MgKGZvcm1zIGFuZCBwaG9uZSBsaW5rcykuPC90ZXh0PgoKPC9zdmc+Cg==" alt="Illustration of a launch plan in three parts: save numbers and map pages before launch, turn on redirects and remove blocks on launch day, then watch reports and fix errors after launch." loading="lazy" decoding="async"><figcaption>Illustration: the launch plan on one page.</figcaption></figure>
+<p>Google suggests timing a move for a period of lower traffic if you can. Your own 16-month chart shows when that is. We would also avoid a Friday afternoon, so there is someone around to fix what turns up.</p>
+<p>On the day:</p>
+<ul>
+<li>Turn on the redirects and click through your top old addresses yourself.</li>
+<li>Remove every <code>noindex</code> rule and robots.txt block that was only there for the build.</li>
+<li>Check that internal links and canonical tags use the new addresses.</li>
+<li>Test your main pages with the URL Inspection tool in Search Console.</li>
+<li>Submit the new sitemap.</li>
+<li>Send a test through every form, and tap every phone number on a real phone.</li>
+</ul>
+<p>That last one is our own rule, not Google's. A page can be perfectly indexed and still send estimate requests to an inbox nobody reads.</p>
+<p>One more check: if Search Console was verified with a file or a tag on the old site, Google says to carry it over to the new one. Lose it and you may lose sight of the reports just when you need them.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="step-7-watch-fix-and-update-your-links">Step 7: Watch, fix, and update your links</h2>
+<p>For the first few weeks, look at the Page indexing report for new 404s, soft 404s, and redirect errors. Compare the Performance report with the numbers you saved. Some movement is normal. A page that vanished is worth a look the same day, starting with its redirect and any leftover <code>noindex</code>.</p>
+<p>Then update the links you control. Google mentions profile links and ad campaigns. For a window company, that includes the website link on your Google Business Profile, your social pages, and any manufacturer dealer page that points to you. Our <a href="https://impactwindowsseo.com/google-business-profile-playbook-window-companies/">Google Business Profile playbook</a> covers the rest of that profile.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="changing-your-domain-name-too">Changing your domain name too?</h2>
+<p>Google's advice is to change one thing at a time. Its own example is moving to a new domain first, then changing the layout, instead of doing both at once.</p>
+<p>When you change domains, there is one extra step: the Change of Address tool in Search Console, used after the site has moved and the redirects are on. You do not need it if you are only changing page addresses on the same domain, or moving from HTTP to HTTPS.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="five-questions-to-ask-your-web-designer">Five questions to ask your web designer</h2>
+<ol>
+<li>Which page addresses will change, and can we keep the good ones?</li>
+<li>Who builds the URL map, and will I see it before launch?</li>
+<li>Will the redirects be permanent, server-side, and page to page?</li>
+<li>Who removes the <code>noindex</code> settings, and who double-checks it?</li>
+<li>Who watches Search Console after launch, and for how long?</li>
+</ol>
+<p>A good designer will have ready answers. If the reply is "we just redirect everything to the home page," show them the graphic above.</p>
+
+<aside class="iws-takeaways"><strong>Key takeaways</strong>
+<ul>
+<li>Keep page addresses the same wherever you reasonably can.</li>
+<li>Export your Search Console data before the old site is gone.</li>
+<li>Map every old page: keep, move, merge, or retire.</li>
+<li>Use permanent, page-to-page redirects and keep them for at least a year.</li>
+<li>Remove <code>noindex</code> and robots.txt blocks on launch day, then test.</li>
+<li>Expect some movement in search, and check for errors while it settles.</li>
+</ul></aside>
+
+<p class="iws-author">Written by Impact Windows SEO, sister company of RankLogic SEO. We work with impact window contractors and window and door installation companies. Google facts were checked on Google's own pages on December 24, 2026.</p>
+
+</section>
+<section class="iws-reveal">
+<h2 id="sources">Sources</h2>
+<ul class="iws-sources">
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes">How to move a site</a></li>
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes">Changing your hosting</a></li>
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects">Redirects and Google Search</a></li>
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing">Block Search indexing with noindex</a></li>
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro">Introduction to robots.txt</a></li>
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops">Debugging drops in Google Search traffic</a></li>
+<li>Search Console Help, <a href="https://support.google.com/webmasters/answer/9370220">Change of Address tool</a></li>
+</ul></section>
+
+<section class="iws-faq iws-reveal">
+<h2 id="faq">Frequently asked questions</h2>
+<details open><summary>Will I lose my Google rankings if I redesign my website?</summary>
+<p>Nobody can tell you for certain. Google says rankings may fluctuate while it recrawls a site after a significant change. Keeping page addresses the same, redirecting the ones that change, and removing any noindex settings at launch all avoid common mistakes.</p></details>
+<details><summary>How long should I keep 301 redirects after a redesign?</summary>
+<p>Google says to keep them as long as possible, generally at least 1 year, and suggests considering keeping them indefinitely for visitors.</p></details>
+<details><summary>Can I redirect all my old pages to the home page?</summary>
+<p>Google advises against sending many old pages to one irrelevant page such as the home page. It can confuse visitors and may be treated as a soft 404 error. Send each page to its closest match, and let pages with no replacement return a 404 or 410.</p></details>
+<details><summary>Do I need the Change of Address tool for a redesign?</summary>
+<p>Only if you are moving to a different domain or subdomain. Google says you do not need it for new page addresses on the same domain, for a move from HTTP to HTTPS, or for switching between www and non-www.</p></details>
+</section>
+<section class="iws-cta iws-reveal"><div class="iws-cta-inner">
+<h2>Want to see where your window company stands?</h2>
+<p>Request a free SEO audit. We review your Google Business Profile, your website, and your top local competitors, then send you a written report.</p>
+<div class="iws-cta-actions"><a class="iws-btn" href="https://impactwindowsseo.com/contact/">Request my free audit</a><span class="iws-cta-or">Or call <a class="iws-tel" href="tel:+19547066785">(954) 706-6785</a></span></div>
+<p class="iws-cta-addr">Impact Windows SEO &middot; 5840 Lakeshore Drive, Fort Lauderdale, FL 33312</p>
+</div></section>
+</article>
+<script>
+(function(){
+  var a=document.querySelector('article.iws-post'); if(!a) return;
+  a.classList.add('iws-js');
+  var items=a.querySelectorAll('.iws-reveal');
+  var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(still||!('IntersectionObserver' in window)){for(var i=0;i<items.length;i++){items[i].classList.add('is-in');}}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    for(var j=0;j<items.length;j++){io.observe(items[j]);}}
+  var bar=a.querySelector('.iws-progress span');
+  function prog(){if(!bar)return;var r=a.getBoundingClientRect();var h=r.height-window.innerHeight;var v=h>0?Math.min(1,Math.max(0,-r.top/h)):1;bar.style.transform='scaleX('+v+')';}
+  window.addEventListener('scroll',prog,{passive:true}); prog();
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://impactwindowsseo.com/#organization",
+      "name": "Impact Windows SEO",
+      "url": "https://impactwindowsseo.com/",
+      "telephone": "+1-954-706-6785",
+      "description": "SEO agency for impact window contractors and window and door installation companies.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5840 Lakeshore Drive",
+        "addressLocality": "Fort Lauderdale",
+        "addressRegion": "FL",
+        "postalCode": "33312",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "State",
+        "name": "Florida"
+      },
+      "knowsAbout": [
+        "Local SEO",
+        "Google Business Profile optimization",
+        "SEO for window and door contractors",
+        "Impact window marketing"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://impactwindowsseo.com/website-redesign-seo-checklist-window-companies/#webpage",
+      "url": "https://impactwindowsseo.com/website-redesign-seo-checklist-window-companies/",
+      "name": "Website Redesign SEO Checklist: Protect the Pages That Bring Calls",
+      "isPartOf": {
+        "@id": "https://impactwindowsseo.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://impactwindowsseo.com/website-redesign-seo-checklist-window-companies/#breadcrumb"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://impactwindowsseo.com/website-redesign-seo-checklist-window-companies/#article",
+      "mainEntityOfPage": {
+        "@id": "https://impactwindowsseo.com/website-redesign-seo-checklist-window-companies/#webpage"
+      },
+      "headline": "Website Redesign SEO Checklist: Protect the Pages That Bring Calls",
+      "description": "Planning a new website for your window company? Use this SEO checklist to map old pages, set up redirects, and launch without leaving good pages behind.",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "author": {
+        "@id": "https://impactwindowsseo.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://impactwindowsseo.com/#organization"
+      },
+      "inLanguage": "en-US",
+      "keywords": "website redesign seo checklist, website redesign seo, 301 redirects website redesign, website migration checklist, window company website design"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://impactwindowsseo.com/website-redesign-seo-checklist-window-companies/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://impactwindowsseo.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://impactwindowsseo.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Website Redesign SEO Checklist: Protect the Pages That Bring Calls",
+          "item": "https://impactwindowsseo.com/website-redesign-seo-checklist-window-companies/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://impactwindowsseo.com/website-redesign-seo-checklist-window-companies/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will I lose my Google rankings if I redesign my website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nobody can tell you for certain. Google says rankings may fluctuate while it recrawls a site after a significant change. Keeping page addresses the same, redirecting the ones that change, and removing any noindex settings at launch all avoid common mistakes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should I keep 301 redirects after a redesign?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google says to keep them as long as possible, generally at least 1 year, and suggests considering keeping them indefinitely for visitors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I redirect all my old pages to the home page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google advises against sending many old pages to one irrelevant page such as the home page. It can confuse visitors and may be treated as a soft 404 error. Send each page to its closest match, and let pages with no replacement return a 404 or 410."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need the Change of Address tool for a redesign?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if you are moving to a different domain or subdomain. Google says you do not need it for new page addresses on the same domain, for a move from HTTP to HTTPS, or for switching between www and non-www."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>

@@ -382,3 +382,52 @@ Advice, not fact: the keep-a-file list, the sample appeal wording, and the openi
 | Source of Sources | Free; up to three query emails a day; off-topic replies lead to removal | sourceofsources.com | Opened |
 | NGA Affiliate | $540/year flat; companies with a professional interest "such as architects, engineers and consultants"; member directory exists | glass.org/membership | Opened. \*Eligibility of an SEO agency and the website link not confirmed |
 | Zyppy List, DAN, HARO, The Manifest | Not used; reasons in the packet | Opened, except The Manifest (403) | n/a |
+
+---
+
+# Run 2026-12-24
+
+**Tools this session:** WebSearch, plus direct page downloads (Google's pages, impactwindowsseo.com and the backlink sites). Semrush and Google Drive tools were **not** available, so the topic has no demand data.
+
+| Keyword | Volume | Difficulty | Status |
+|---|---|---|---|
+| website redesign seo checklist | not checked | not checked | \*Semrush unavailable. HubSpot, Search Engine Land and Search Engine Journal all have pages on this phrase, so the broad term is likely competitive. The window-company angle is the narrow part. Check before promoting. |
+
+## New post (`website-redesign-seo-checklist-window-companies`)
+
+All rows: official Google page opened and read today.
+
+| Claim | Source | Status |
+|---|---|---|
+| "you may experience ranking fluctuations while Google recrawls and reindexes your site"; small to medium-sized site can take a few weeks for most pages to move | developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes | Opened, quoted |
+| Find important URLs through sitemaps, server logs or analytics, Links report, CMS; include images and other embedded files | same | Opened |
+| Merged content: redirect older URLs to the consolidated page. Content not moved: return 404 or 410 | same | Opened |
+| Use HTTP permanent redirects (301, 308), server side if possible; permanent redirects "don't cause a loss in PageRank" | same | Opened |
+| Don't redirect many old URLs to one irrelevant destination "such as the home page of the new site"; might be treated as a soft 404 | same | Opened, quoted |
+| Avoid chains; redirect to the final destination directly | same | Opened |
+| Keep redirects "generally at least 1 year"; consider indefinitely for users | same | Opened, quoted. The Change of Address help page says at least 180 days; the post uses the longer figure. |
+| Leftover noindex or robots.txt blocks listed under common mistakes; update canonicals and internal links; test with URL Inspection; submit new sitemap; update profile links and ad campaigns | same | Opened |
+| Change one thing at a time (domain, then layout); time the move for lower traffic | same | Opened |
+| Carry over the Search Console verification file or tag | same, and site-move-no-url-changes | Opened |
+| Temporary redirects: "Show the source page in search results" | crawling-indexing/301-redirects | Opened |
+| noindex must not be combined with a robots.txt block, or the crawler never sees it | crawling-indexing/block-indexing | Opened |
+| robots.txt "is not a mechanism for keeping a web page out of Google"; use noindex or a password | crawling-indexing/robots/intro | Opened, quoted |
+| Set the Performance report to the last 16 months to see whether a drop happens every year | monitor-debug/debugging-search-traffic-drops | Opened |
+| Change of Address tool only for domain or subdomain moves, used after moving and redirecting | support.google.com/webmasters/answer/9370220, and the site move page | Opened |
+
+**Left out on purpose:** any figure for how much traffic redesigns lose, how often they go wrong, or what a redesign costs. No primary source.
+
+Advice, not fact: the four-decision map labels, testing forms and phone links, avoiding a Friday launch, the designer questions, and the opening scenario (hypothetical, not a client story).
+
+## Graphics
+
+`images/make_redesign_graphics.py` generates 4 original illustrations (featured PNG + SVG, 3 in-body SVGs inlined by build.py). All page addresses are invented. Each is labeled "Illustration". No logo, screenshot, client or result.
+
+## Backlinks (day-09 packet)
+
+| Target | What was confirmed | How | Strength |
+|---|---|---|---|
+| DWM Buyers' Guide | Registration form and fields; Consulting Services category; listings show a website | buyersguide.dwmmag.com | Opened. \*Cost and eligibility of an SEO agency not confirmed |
+| SelectedFirms | Listing free; most reviews within 2 business days; badge is on the Premium listing | selectedfirms.co/get-listed | Opened. \*Premium price not found |
+| MentionMatch | Free for sources; SEO is a topic; link credit recommended to writers, not required | mentionmatch.com | Opened. \*"Launching soon" banner still showing |
+| Window + Door Buying Guide, Agency Vista, BASF, Gold Coast Builders, IHPA | Not used; reasons in the packet | mixed, see packet | n/a |

@@ -14,6 +14,163 @@ Internal links use {{LINK:slug}}.
 """
 
 POSTS = [
+    # ------------------------------------------------------------------ 17 (Run 2026-12-24)
+    {
+        "slug": "website-redesign-seo-checklist-window-companies",
+        "date": "2026-12-24",
+        "kicker": "Website redesign",
+        "title": "Website Redesign SEO Checklist: Protect the Pages That Bring Calls",
+        "meta": "Planning a new website for your window company? Use this SEO checklist to map old pages, set up redirects, and launch without leaving good pages behind.",
+        "primary_kw": "website redesign seo checklist",
+        "secondary_kw": ["website redesign seo", "301 redirects website redesign", "website migration checklist", "window company website design"],
+        "alt_titles": [
+            "New Website for Your Window Company? Do These Things Before Launch",
+            "The Redesign Mistake That Hides Your Best Window Pages",
+            "Website Redesign SEO Checklist for Window and Door Companies",
+        ],
+        "images": [
+            {"src": "images/redesign-url-map.svg",
+             "alt": "Illustration of a URL map with four decisions for old pages: keep the same address, move with a 301 redirect, merge two pages into one, or retire with a 404 or 410.",
+             "caption": "Illustration: a simple URL map. The addresses are made-up examples."},
+            {"src": "images/redesign-redirects.svg",
+             "alt": "Illustration comparing two redirect plans: three old pages all sent to the home page, marked wrong, and each old page sent to its matching new page, marked right.",
+             "caption": "Illustration: match each old page to the closest new one."},
+            {"src": "images/redesign-timeline.svg",
+             "alt": "Illustration of a launch plan in three parts: save numbers and map pages before launch, turn on redirects and remove blocks on launch day, then watch reports and fix errors after launch.",
+             "caption": "Illustration: the launch plan on one page."},
+        ],
+        "featured_image": {
+            "src": "images/redesign-featured.png",
+            "alt": "Illustration: pages on an old window company website, each with an arrow to its place on the new website.",
+        },
+        "body": """
+<p>The new website looks great. The trucks are parked just right in the hero photo, the logo is crisp, and everyone in the office has clicked through it twice. Then someone searches for the sliding door page that used to bring in estimate requests, taps the result, and gets "Page not found."</p>
+<p>Nobody meant to delete it. The page got a new address, and no one told Google or the people still clicking the old one. That is the part of a redesign that rarely shows up in the design mockups, and it is very fixable if you plan for it before launch.</p>
+<aside class="iws-steps"><strong>Quick steps</strong>
+<ol>
+<li>Save your Search Console numbers before anything changes.</li>
+<li>List every page on the current site.</li>
+<li>Decide what happens to each one: keep, move, merge, or retire.</li>
+<li>Redirect moved pages to their closest match, not to the home page.</li>
+<li>On launch day, remove the "do not index" settings from the new site.</li>
+<li>Submit the new sitemap, then watch for errors.</li>
+</ol></aside>
+
+<h2>Does a redesign hurt SEO?</h2>
+<p>It can move things around. Google says that with any significant change to a site, "you may experience ranking fluctuations while Google recrawls and reindexes your site." As a general rule, it says a small to medium-sized website can take a few weeks for most pages to move.</p>
+<p>A new look on the same addresses is the simpler job. The work grows when page addresses (URLs) change, when pages disappear, or when you switch domain names. So the first question for your web designer is not about colors. It is: "Which of our page addresses are going to change?"</p>
+<p>If the answer is "none," you can skip most of the redirect work below. Keeping a good address is often the easiest choice you can make.</p>
+
+<h2>Step 1: Save a "before" picture</h2>
+<p>You cannot tell whether something slipped if you never wrote down where it was. Before the old site goes away, open the Performance report in Google Search Console, set the date range to the last 16 months, and export the pages and queries.</p>
+<p>Why 16 months? Google suggests that range for reviewing traffic drops because it shows whether a dip happens every year. That matters in a business with busy and slow seasons.</p>
+<p>If that report is new to you, start with <a href="{{LINK:search-console-performance-report-for-contractors}}">how to read the Performance report</a>. Then write down, for the same period, how many calls and form requests came from the website.</p>
+
+<h2>Step 2: List every page you have now</h2>
+<p>Do not work from the menu. Menus leave out old city pages, blog posts, and landing pages. Google suggests a few places to look for your important URLs:</p>
+<ul>
+<li><strong>Your sitemap,</strong> the file that lists the pages you submitted to Google.</li>
+<li><strong>Your analytics or server logs,</strong> for the pages that get the most traffic.</li>
+<li><strong>The Links report</strong> in Search Console, for pages that other sites link to.</li>
+<li><strong>Your website system,</strong> such as WordPress, which can usually list everything it holds.</li>
+</ul>
+<p>Include images and PDFs too. Google says embedded files need to be moved the same way as the rest of your content. For a window company, that can mean product brochures and project photos.</p>
+
+<h2>Step 3: Give every page one of four decisions</h2>
+<p>Put the list in a spreadsheet, one row per page, and add a column for the decision. This is your URL map.</p>
+{{IMAGE:1}}
+<ul>
+<li><strong>Keep.</strong> Same topic, same address. Nothing to redirect.</li>
+<li><strong>Move.</strong> Same topic, new address. It needs a redirect.</li>
+<li><strong>Merge.</strong> Two or three thin pages become one better page. Google says you can redirect the older URLs to the new, combined page.</li>
+<li><strong>Retire.</strong> The page is gone and nothing replaces it. Google says to make sure those addresses return a 404 or 410 error code.</li>
+</ul>
+<p>Before you retire a page, check it against your "before" numbers. A plain page about casement windows may look dated and still be the one people find. That is a page to rewrite, not remove. The same goes for city pages with real local detail. Our guide to <a href="{{LINK:impact-window-company-city-pages}}">building city pages</a> covers what makes one worth keeping.</p>
+<p class="iws-quote"><strong>A redesign is a move. You would not empty the old showroom without a list of what goes on which truck.</strong></p>
+
+<h2>Step 4: Set up the redirects</h2>
+<p>A redirect sends anyone who asks for the old address to the new one. Google recommends a permanent redirect, such as a 301, set up on the server when that is possible. It also says 301s and other permanent redirects do not cause a loss in PageRank, one of its measures of links.</p>
+{{IMAGE:2}}
+<p>Three rules to hand to whoever builds the site:</p>
+<ul>
+<li><strong>Match the topic.</strong> Google says not to send many old URLs to one irrelevant page, "such as the home page of the new site." It can confuse visitors and may be treated as a soft 404 error.</li>
+<li><strong>Go in one hop.</strong> Google advises redirecting straight to the final page instead of chaining one redirect to another.</li>
+<li><strong>Leave them on.</strong> Google says to keep redirects as long as possible, "generally at least 1 year," and to consider keeping them indefinitely for the sake of your visitors.</li>
+</ul>
+<p>Ask for permanent redirects by name. With a temporary redirect, such as a 302, Google's documentation says search results keep showing the old address.</p>
+
+<h2>Step 5: Hide the draft site the right way</h2>
+<p>While the new site is being built on a test address, you do not want it in Google. A password works. So does a <code>noindex</code> rule on the pages.</p>
+<p>A robots.txt block alone is the wrong tool for this. Google says robots.txt "is not a mechanism for keeping a web page out of Google." And if a page is blocked in robots.txt, Google cannot see the <code>noindex</code> rule on it.</p>
+<p>Whichever you use, write it on the launch list in big letters. Google includes leftover <code>noindex</code> and robots.txt blocks in its list of common site move mistakes. If the block goes live with the site, you are asking Google to leave your new pages out.</p>
+
+<h2>Step 6: Plan launch day</h2>
+{{IMAGE:3}}
+<p>Google suggests timing a move for a period of lower traffic if you can. Your own 16-month chart shows when that is. We would also avoid a Friday afternoon, so there is someone around to fix what turns up.</p>
+<p>On the day:</p>
+<ul>
+<li>Turn on the redirects and click through your top old addresses yourself.</li>
+<li>Remove every <code>noindex</code> rule and robots.txt block that was only there for the build.</li>
+<li>Check that internal links and canonical tags use the new addresses.</li>
+<li>Test your main pages with the URL Inspection tool in Search Console.</li>
+<li>Submit the new sitemap.</li>
+<li>Send a test through every form, and tap every phone number on a real phone.</li>
+</ul>
+<p>That last one is our own rule, not Google's. A page can be perfectly indexed and still send estimate requests to an inbox nobody reads.</p>
+<p>One more check: if Search Console was verified with a file or a tag on the old site, Google says to carry it over to the new one. Lose it and you may lose sight of the reports just when you need them.</p>
+
+<h2>Step 7: Watch, fix, and update your links</h2>
+<p>For the first few weeks, look at the Page indexing report for new 404s, soft 404s, and redirect errors. Compare the Performance report with the numbers you saved. Some movement is normal. A page that vanished is worth a look the same day, starting with its redirect and any leftover <code>noindex</code>.</p>
+<p>Then update the links you control. Google mentions profile links and ad campaigns. For a window company, that includes the website link on your Google Business Profile, your social pages, and any manufacturer dealer page that points to you. Our <a href="{{LINK:google-business-profile-playbook-window-companies}}">Google Business Profile playbook</a> covers the rest of that profile.</p>
+
+<h2>Changing your domain name too?</h2>
+<p>Google's advice is to change one thing at a time. Its own example is moving to a new domain first, then changing the layout, instead of doing both at once.</p>
+<p>When you change domains, there is one extra step: the Change of Address tool in Search Console, used after the site has moved and the redirects are on. You do not need it if you are only changing page addresses on the same domain, or moving from HTTP to HTTPS.</p>
+
+<h2>Five questions to ask your web designer</h2>
+<ol>
+<li>Which page addresses will change, and can we keep the good ones?</li>
+<li>Who builds the URL map, and will I see it before launch?</li>
+<li>Will the redirects be permanent, server-side, and page to page?</li>
+<li>Who removes the <code>noindex</code> settings, and who double-checks it?</li>
+<li>Who watches Search Console after launch, and for how long?</li>
+</ol>
+<p>A good designer will have ready answers. If the reply is "we just redirect everything to the home page," show them the graphic above.</p>
+
+<aside class="iws-takeaways"><strong>Key takeaways</strong>
+<ul>
+<li>Keep page addresses the same wherever you reasonably can.</li>
+<li>Export your Search Console data before the old site is gone.</li>
+<li>Map every old page: keep, move, merge, or retire.</li>
+<li>Use permanent, page-to-page redirects and keep them for at least a year.</li>
+<li>Remove <code>noindex</code> and robots.txt blocks on launch day, then test.</li>
+<li>Expect some movement in search, and check for errors while it settles.</li>
+</ul></aside>
+
+<p class="iws-author">Written by Impact Windows SEO, sister company of RankLogic SEO. We work with impact window contractors and window and door installation companies. Google facts were checked on Google's own pages on December 24, 2026.</p>
+
+<h2>Sources</h2>
+<ul>
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes">How to move a site</a></li>
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes">Changing your hosting</a></li>
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects">Redirects and Google Search</a></li>
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing">Block Search indexing with noindex</a></li>
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro">Introduction to robots.txt</a></li>
+<li>Google Search Central, <a href="https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops">Debugging drops in Google Search traffic</a></li>
+<li>Search Console Help, <a href="https://support.google.com/webmasters/answer/9370220">Change of Address tool</a></li>
+</ul>
+""",
+        "faq": [
+            ("Will I lose my Google rankings if I redesign my website?",
+             "Nobody can tell you for certain. Google says rankings may fluctuate while it recrawls a site after a significant change. Keeping page addresses the same, redirecting the ones that change, and removing any noindex settings at launch all avoid common mistakes."),
+            ("How long should I keep 301 redirects after a redesign?",
+             "Google says to keep them as long as possible, generally at least 1 year, and suggests considering keeping them indefinitely for visitors."),
+            ("Can I redirect all my old pages to the home page?",
+             "Google advises against sending many old pages to one irrelevant page such as the home page. It can confuse visitors and may be treated as a soft 404 error. Send each page to its closest match, and let pages with no replacement return a 404 or 410."),
+            ("Do I need the Change of Address tool for a redesign?",
+             "Only if you are moving to a different domain or subdomain. Google says you do not need it for new page addresses on the same domain, for a move from HTTP to HTTPS, or for switching between www and non-www."),
+        ],
+    },
     # ------------------------------------------------------------------ 16 (Run 2026-12-22)
     {
         "slug": "google-business-profile-suspended-window-installers",

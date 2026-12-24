@@ -1,0 +1,314 @@
+IMPACT WINDOWS SEO: DAILY CONTENT, 2026-12-24
+
+Drafts and prepared packets only. Nothing here is published or submitted unless a line says so.
+Starred (*) facts in SOURCES.md (repo: impactwindowsseo-content) need a human check before publishing.
+
+============================================================
+PART 1: NEW BLOG POSTS
+============================================================
+
+TITLE: Website Redesign SEO Checklist: Protect the Pages That Bring Calls
+SLUG: website-redesign-seo-checklist-window-companies
+META DESCRIPTION: Planning a new website for your window company? Use this SEO checklist to map old pages, set up redirects, and launch without leaving good pages behind.
+PRIMARY KEYWORD: website redesign seo checklist
+WORDPRESS DRAFT: not created yet
+FEATURED IMAGE: images/redesign-featured.png (in impactwindowsseo-content/)
+
+The new website looks great. The trucks are parked just right in the hero photo, the logo is crisp, and everyone in the office has clicked through it twice. Then someone searches for the sliding door page that used to bring in estimate requests, taps the result, and gets "Page not found."
+
+Nobody meant to delete it. The page got a new address, and no one told Google or the people still clicking the old one. That is the part of a redesign that rarely shows up in the design mockups, and it is very fixable if you plan for it before launch.
+
+Quick steps
+
+- Save your Search Console numbers before anything changes.
+
+- List every page on the current site.
+
+- Decide what happens to each one: keep, move, merge, or retire.
+
+- Redirect moved pages to their closest match, not to the home page.
+
+- On launch day, remove the "do not index" settings from the new site.
+
+- Submit the new sitemap, then watch for errors.
+
+## Does a redesign hurt SEO?
+
+It can move things around. Google says that with any significant change to a site, "you may experience ranking fluctuations while Google recrawls and reindexes your site." As a general rule, it says a small to medium-sized website can take a few weeks for most pages to move.
+
+A new look on the same addresses is the simpler job. The work grows when page addresses (URLs) change, when pages disappear, or when you switch domain names. So the first question for your web designer is not about colors. It is: "Which of our page addresses are going to change?"
+
+If the answer is "none," you can skip most of the redirect work below. Keeping a good address is often the easiest choice you can make.
+
+## Step 1: Save a "before" picture
+
+You cannot tell whether something slipped if you never wrote down where it was. Before the old site goes away, open the Performance report in Google Search Console, set the date range to the last 16 months, and export the pages and queries.
+
+Why 16 months? Google suggests that range for reviewing traffic drops because it shows whether a dip happens every year. That matters in a business with busy and slow seasons.
+
+If that report is new to you, start with how to read the Performance report. Then write down, for the same period, how many calls and form requests came from the website.
+
+## Step 2: List every page you have now
+
+Do not work from the menu. Menus leave out old city pages, blog posts, and landing pages. Google suggests a few places to look for your important URLs:
+
+- Your sitemap, the file that lists the pages you submitted to Google.
+
+- Your analytics or server logs, for the pages that get the most traffic.
+
+- The Links report in Search Console, for pages that other sites link to.
+
+- Your website system, such as WordPress, which can usually list everything it holds.
+
+Include images and PDFs too. Google says embedded files need to be moved the same way as the rest of your content. For a window company, that can mean product brochures and project photos.
+
+## Step 3: Give every page one of four decisions
+
+Put the list in a spreadsheet, one row per page, and add a column for the decision. This is your URL map.
+
+[Graphic 1: Illustration of a URL map with four decisions for old pages: keep the same address, move with a 301 redirect, merge two pages into one, or retire with a 404 or 410.]
+
+- Keep. Same topic, same address. Nothing to redirect.
+
+- Move. Same topic, new address. It needs a redirect.
+
+- Merge. Two or three thin pages become one better page. Google says you can redirect the older URLs to the new, combined page.
+
+- Retire. The page is gone and nothing replaces it. Google says to make sure those addresses return a 404 or 410 error code.
+
+Before you retire a page, check it against your "before" numbers. A plain page about casement windows may look dated and still be the one people find. That is a page to rewrite, not remove. The same goes for city pages with real local detail. Our guide to building city pages covers what makes one worth keeping.
+
+A redesign is a move. You would not empty the old showroom without a list of what goes on which truck.
+
+## Step 4: Set up the redirects
+
+A redirect sends anyone who asks for the old address to the new one. Google recommends a permanent redirect, such as a 301, set up on the server when that is possible. It also says 301s and other permanent redirects do not cause a loss in PageRank, one of its measures of links.
+
+[Graphic 2: Illustration comparing two redirect plans: three old pages all sent to the home page, marked wrong, and each old page sent to its matching new page, marked right.]
+
+Three rules to hand to whoever builds the site:
+
+- Match the topic. Google says not to send many old URLs to one irrelevant page, "such as the home page of the new site." It can confuse visitors and may be treated as a soft 404 error.
+
+- Go in one hop. Google advises redirecting straight to the final page instead of chaining one redirect to another.
+
+- Leave them on. Google says to keep redirects as long as possible, "generally at least 1 year," and to consider keeping them indefinitely for the sake of your visitors.
+
+Ask for permanent redirects by name. With a temporary redirect, such as a 302, Google's documentation says search results keep showing the old address.
+
+## Step 5: Hide the draft site the right way
+
+While the new site is being built on a test address, you do not want it in Google. A password works. So does a noindex rule on the pages.
+
+A robots.txt block alone is the wrong tool for this. Google says robots.txt "is not a mechanism for keeping a web page out of Google." And if a page is blocked in robots.txt, Google cannot see the noindex rule on it.
+
+Whichever you use, write it on the launch list in big letters. Google includes leftover noindex and robots.txt blocks in its list of common site move mistakes. If the block goes live with the site, you are asking Google to leave your new pages out.
+
+## Step 6: Plan launch day
+
+[Graphic 3: Illustration of a launch plan in three parts: save numbers and map pages before launch, turn on redirects and remove blocks on launch day, then watch reports and fix errors after launch.]
+
+Google suggests timing a move for a period of lower traffic if you can. Your own 16-month chart shows when that is. We would also avoid a Friday afternoon, so there is someone around to fix what turns up.
+
+On the day:
+
+- Turn on the redirects and click through your top old addresses yourself.
+
+- Remove every noindex rule and robots.txt block that was only there for the build.
+
+- Check that internal links and canonical tags use the new addresses.
+
+- Test your main pages with the URL Inspection tool in Search Console.
+
+- Submit the new sitemap.
+
+- Send a test through every form, and tap every phone number on a real phone.
+
+That last one is our own rule, not Google's. A page can be perfectly indexed and still send estimate requests to an inbox nobody reads.
+
+One more check: if Search Console was verified with a file or a tag on the old site, Google says to carry it over to the new one. Lose it and you may lose sight of the reports just when you need them.
+
+## Step 7: Watch, fix, and update your links
+
+For the first few weeks, look at the Page indexing report for new 404s, soft 404s, and redirect errors. Compare the Performance report with the numbers you saved. Some movement is normal. A page that vanished is worth a look the same day, starting with its redirect and any leftover noindex.
+
+Then update the links you control. Google mentions profile links and ad campaigns. For a window company, that includes the website link on your Google Business Profile, your social pages, and any manufacturer dealer page that points to you. Our Google Business Profile playbook covers the rest of that profile.
+
+## Changing your domain name too?
+
+Google's advice is to change one thing at a time. Its own example is moving to a new domain first, then changing the layout, instead of doing both at once.
+
+When you change domains, there is one extra step: the Change of Address tool in Search Console, used after the site has moved and the redirects are on. You do not need it if you are only changing page addresses on the same domain, or moving from HTTP to HTTPS.
+
+## Five questions to ask your web designer
+
+- Which page addresses will change, and can we keep the good ones?
+
+- Who builds the URL map, and will I see it before launch?
+
+- Will the redirects be permanent, server-side, and page to page?
+
+- Who removes the noindex settings, and who double-checks it?
+
+- Who watches Search Console after launch, and for how long?
+
+A good designer will have ready answers. If the reply is "we just redirect everything to the home page," show them the graphic above.
+
+Key takeaways
+
+- Keep page addresses the same wherever you reasonably can.
+
+- Export your Search Console data before the old site is gone.
+
+- Map every old page: keep, move, merge, or retire.
+
+- Use permanent, page-to-page redirects and keep them for at least a year.
+
+- Remove noindex and robots.txt blocks on launch day, then test.
+
+- Expect some movement in search, and check for errors while it settles.
+
+Written by Impact Windows SEO, sister company of RankLogic SEO. We work with impact window contractors and window and door installation companies. Google facts were checked on Google's own pages on December 24, 2026.
+
+## Sources
+
+- Google Search Central, How to move a site
+
+- Google Search Central, Changing your hosting
+
+- Google Search Central, Redirects and Google Search
+
+- Google Search Central, Block Search indexing with noindex
+
+- Google Search Central, Introduction to robots.txt
+
+- Google Search Central, Debugging drops in Google Search traffic
+
+- Search Console Help, Change of Address tool
+
+## Frequently asked questions
+
+Q: Will I lose my Google rankings if I redesign my website?
+A: Nobody can tell you for certain. Google says rankings may fluctuate while it recrawls a site after a significant change. Keeping page addresses the same, redirecting the ones that change, and removing any noindex settings at launch all avoid common mistakes.
+
+Q: How long should I keep 301 redirects after a redesign?
+A: Google says to keep them as long as possible, generally at least 1 year, and suggests considering keeping them indefinitely for visitors.
+
+Q: Can I redirect all my old pages to the home page?
+A: Google advises against sending many old pages to one irrelevant page such as the home page. It can confuse visitors and may be treated as a soft 404 error. Send each page to its closest match, and let pages with no replacement return a 404 or 410.
+
+Q: Do I need the Change of Address tool for a redesign?
+A: Only if you are moving to a different domain or subdomain. Google says you do not need it for new page addresses on the same domain, for a move from HTTP to HTTPS, or for switching between www and non-www.
+
+------------------------------------------------------------
+
+============================================================
+PART 2: BACKLINK TARGETS (prepared, not submitted)
+============================================================
+
+Backlink batch: Day 9 (2026-12-24)
+
+Status: prepared, not submitted. Nothing below is live. No account was created and no form was submitted. This packet does not repeat any earlier target (see ../backlink-log.csv, plus BBB Southeast Florida, UpCity, Greater Fort Lauderdale Alliance, FGIA and the Focus Digital list).
+
+Use the exact text in ../business-profile.txt on every form.
+
+How these were checked. Each official page was opened and read directly on 2026-12-24 (marked "opened"). Anything not marked that way is listed as not confirmed.
+
+Read this first. Target 1 is the one closest to your customers: a window and door trade magazine's directory. Target 2 is a free agency listing. Target 3 is a source list for writers: they may or may not quote you or link to you. No link is promised by any of them.
+
+| # | Target | Cost | Acceptance | Why this one |
+|---|---|---|---|---|
+| 1 | DWM (Door and Window Market) Buyers' Guide | Not stated on the form (opened) | Registration form ending in "Submit Request"; review process not described | Directory run by a door and window trade magazine, with a Consulting Services category |
+| 2 | SelectedFirms | Free listing (opened); paid Premium tier is optional | "Most submissions are reviewed within 2 business days" (opened) | Agency directory that welcomes specialized agencies; its site lists a Miramar, FL address |
+| 3 | MentionMatch (formerly Help a B2B Writer) | Free for sources (opened) | Sign-up by email; anyone with expertise in one area of B2B | Writer requests sent by topic, and SEO is one of the topics |
+
+---
+
+1. DWM Buyers' Guide
+
+- Start: buyersguide.dwmmag.com, "Register your company" (opened).
+- Confirmed on the form (opened): it asks for company name, website, phone, address, a logo image, contact names and emails, and product or service categories. It ends with optional advertising questions, a verification step and "Submit Request."
+- Category that fits: "Consulting Services" is in the guide's category list (opened). "Market Research Services" and "Training" are also there; do not pick them unless they are true.
+- Does a listing show the website? Yes on the listings read today, and the one checked in detail had a normal link with no nofollow tag. That is one example, not a rule.
+- Not confirmed: whether the basic listing is free; whether an SEO agency is accepted; how long review takes.
+- Ask first: "Is a basic Buyers' Guide listing free, and do you accept a marketing agency that works with window and door companies under Consulting Services?" Contact shown on the site: info@dwmmag.com or 540-720-5584.
+- Do not: tick the advertising or sponsorship boxes unless you want a sales call.
+
+2. SelectedFirms
+
+- Start: selectedfirms.co/get-listed (opened). Sign-up asks for name, company name, email and a password.
+- Confirmed (opened): "Listing your agency is completely free." Agencies, marketing firms and "consultants / specialized agencies" can join.
+- What they ask for (opened): company overview, services, case studies, industry focus, team size and location, contact details, website and social links, and client details.
+- Free or Premium: the free listing has basic ranking signals. The verified badge sits with the Premium listing. The price of Premium was not found. SelectedFirms itself says verification does not guarantee top ranking.
+- Do not: fill the case study or client fields with anything the owner has not approved. Leave them blank if there is nothing real to add.
+- Not confirmed: whether the website link is followed; the Premium price; whether a profile with no case studies is approved.
+
+3. MentionMatch
+
+- Start: mentionmatch.com/register, "Register as a Source" (opened).
+- Confirmed (opened): same platform as Help a B2B Writer under a new name; free for sources and writers; you get an email only when a request matches your chosen topics; you can unsubscribe or change topics at any time.
+- About links (opened): the site says writers "are recommended to give credit in the form of a link to your site." Recommended is not required.
+- Odd detail: the page still shows a "We're launching soon" banner next to a working registration page. If the first email does not arrive, it may not be fully running.
+- For agencies: the site points people who do this on behalf of clients to its API. Register as Impact Windows SEO, to speak for yourself.
+- Not confirmed: how many SEO or contractor requests go out each week.
+- Note: similar to Qwoted, Featured.com (day 07) and Source of Sources (day 08). Someone has to answer the emails. If those are already going unread, skip this one.
+
+---
+
+Considered and not used today
+
+- Window + Door Buying Guide (National Glass Association). The best fit found, but the 2027 online form is closed (opened today). The 2026 form gave each company one free directory location and non-advertisers up to 10 free supplier listings, with a "Consulting | Marketing" category and an October 17 deadline. Watch for the 2028 form around late summer 2027. Contact on the 2026 form: toconnell@glass.org, 703-442-4890 ext. 129.
+- Agency Vista. Free Starter profile (opened), but a search summary says sign-up needs a Facebook or LinkedIn business page. Revisit once those pages (day 02) exist.
+- Builders Association of South Florida. Has a membership application and business directory; no dues found. Also a paid membership, and NGA (day 08) is still waiting for a decision.
+- Gold Coast Builders Association. Application page is behind a bot check; could not be read.
+- International Hurricane Protection Association. The addresses tried did not load; no current application or dues found.
+
+After you submit
+
+| # | Target | Date submitted | Status | Live URL |
+|---|---|---|---|---|
+| 1 | DWM Buyers' Guide | | prepared, not submitted (ask about cost first) | |
+| 2 | SelectedFirms | | prepared, not submitted | |
+| 3 | MentionMatch | | prepared, not submitted | |
+
+Sources (2026-12-24)
+
+- DWM: buyersguide.dwmmag.com, its registration form, and one sample listing (opened).
+- SelectedFirms: selectedfirms.co/get-listed (opened).
+- MentionMatch: mentionmatch.com and mentionmatch.com/register (opened).
+- Window + Door: windowanddoor.com/window-door-buying-guide, the 2026 listing form PDF, and the closed 2027 form (opened).
+- Agency Vista: agencyvista.com/pricing (opened); sign-up requirement via search only. BASF: basfonline.org (opened).
+
+
+============================================================
+BUSINESS DETAILS TO USE ON EVERY FORM
+============================================================
+
+IMPACT WINDOWS SEO: MASTER NAP PROFILE
+Use this EXACT data on every directory. Keep it identical everywhere.
+========================================================================
+
+BUSINESS NAME:      Impact Windows SEO
+PHONE:              (954) 706-6785
+ADDRESS:            5840 Lakeshore Drive, Fort Lauderdale, FL 33312
+WEBSITE:            https://impactwindowsseo.com
+EMAIL:              [enter your business email]
+HOURS:              [NOT PROVIDED. Enter real hours or leave blank.]
+CATEGORY:           SEO Agency. (Pick the closest option from each platform's own category list.)
+
+Only facts you gave me are used below. No guarantees, no exclusivity claims, no
+performance promises, no list of cities served. Add anything else only if it is true.
+
+DESCRIPTION: SHORT (about 35 words)
+Impact Windows SEO is a Fort Lauderdale, Florida SEO agency for impact window
+contractors and window and door installation companies. It is a sister company of
+RankLogic SEO.
+
+DESCRIPTION: MEDIUM (about 50 words)
+Impact Windows SEO is an SEO agency based in Fort Lauderdale, Florida. We work with
+impact window contractors and window and door installation companies on local search
+engine optimization, including Google Business Profile, website pages, and reviews.
+It is a sister company of RankLogic SEO.
+
+[CONFIRM] The medium description names three services (Google Business Profile,
+website pages, reviews). You did not list services, so delete any that do not apply.
